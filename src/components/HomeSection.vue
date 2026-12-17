@@ -6,6 +6,7 @@ import { ref, computed, onMounted, onUnmounted } from 'vue'
 import Icon from './Icon.vue'
 import { c, head, fmt } from '../composables/useCopy.js'
 import { openDemo } from '../composables/useDemo.js'
+import { logo } from '../logos.js'
 
 const MODES = ['commercial', 'hybrid', 'cloud', 'local']
 const mode = ref('local')
@@ -95,8 +96,11 @@ onUnmounted(() => clearInterval(timer))
             <!-- COMMERCIAL AI -->
             <div class="eb-bub ai" :class="{ dim: cfg.dimAi }">
               <span class="eb-tag"><Icon name="cloud" raw /> {{ c.hm_bub[2] }}</span>
-              <ul>
-                <li v-for="t in c.hm_ai" :key="t">{{ t }}</li>
+              <ul class="eb-logos">
+                <li v-for="t in c.hm_ai" :key="t" :class="{ lg: logo(t) }">
+                  <template v-if="logo(t)"><img :src="logo(t).src" :alt="logo(t).alt"><span v-if="logo(t).label">{{ logo(t).label }}</span></template>
+                  <template v-else>{{ t }}</template>
+                </li>
               </ul>
               <small v-if="cfg.dimAi" class="eb-none">{{ c.hm_nodata }}</small>
             </div>

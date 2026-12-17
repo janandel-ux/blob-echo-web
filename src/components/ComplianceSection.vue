@@ -1,6 +1,7 @@
 <script setup>
 import Icon from './Icon.vue'
 import { c, fmt, head } from '../composables/useCopy.js'
+import { logo } from '../logos.js'
 </script>
 
 <template>
@@ -22,7 +23,7 @@ import { c, fmt, head } from '../composables/useCopy.js'
       </div>
       <div class="integr" v-reveal>
         <h4>{{ c.c_int }}</h4>
-        <div class="logos"><span v-for="l in c.logos" :key="l">{{ l }}</span><span class="more">{{ c.logos_more }}</span></div>
+        <div class="logos"><span v-for="l in c.logos" :key="l" :class="{ lg: logo(l) }"><template v-if="logo(l)"><img :src="logo(l).src" :alt="logo(l).alt"><b v-if="logo(l).label">{{ logo(l).label }}</b></template><template v-else>{{ l }}</template></span><span class="more">{{ c.logos_more }}</span></div>
       </div>
     </div>
   </section>

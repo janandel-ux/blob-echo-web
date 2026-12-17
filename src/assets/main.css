@@ -1298,3 +1298,15 @@ section[id],div[id="start"]{scroll-margin-top:84px}
 .seal-min .seal b{font-size:14px;text-align:center;line-height:1.1;padding:0 6px}
 .seal-min small{font:600 10.5px var(--head);letter-spacing:.06em;text-transform:uppercase;color:var(--ink3);text-align:center}
 @media(max-width:900px){.seals-min{display:grid;grid-template-columns:repeat(4,1fr);gap:16px 8px}.seal-min{width:auto}.seal-min .seal{width:62px;height:62px}.seal-min .seal b{font-size:12px}}
+
+/* v28: loga místo názvů */
+.eb-logos li.lg{background:#fff;justify-content:flex-start;min-height:34px;padding:6px 10px}
+.eb-logos li.lg img{height:18px;width:auto;max-width:96px;display:block}
+.eb-logos li.lg span{font-size:13px;font-weight:600;color:var(--ink)}
+.eb-logos li:not(.lg){background:transparent;color:var(--ink3);font-size:12px;padding:2px 10px}
+.eb-bub.dim .eb-logos li.lg{opacity:.4}
+.logos span.lg{display:inline-flex;align-items:center;gap:7px;background:#fff;padding:8px 14px;min-height:40px}
+.logos span.lg img{height:20px;width:auto;max-width:110px;display:block}
+.logos span.lg b{font-weight:600;font-size:13px;color:var(--ink)}
+@media(max-width:900px){.logos span.lg img{height:17px}.eb-logos li.lg img{height:16px}}
+.logos span{min-height:40px;display:inline-flex;align-items:center}

@@ -1,130 +1,130 @@
 {
   "meta_title": "echo od blob.team – AI zaměstnanec, kterému svěříte klíče od firmy",
   "lang_label": "CZ",
-  "close": "Zavřít",
+  "close": "zavřít",
   "by": "od blob.team",
   "n_setup": "crew",
   "n_how": "inside echo",
-  "n_why": "Proč echo",
-  "n_safe": "Bezpečnost",
-  "n_start": "Jak začít",
+  "n_why": "proč echo",
+  "n_safe": "bezpečnost",
+  "n_start": "jak začít",
   "n_us": "O nás",
-  "demo": "Domluvit ukázku",
-  "demo_arrow": "Domluvit ukázku →",
+  "demo": "domluvit ukázku",
+  "demo_arrow": "domluvit ukázku →",
   "h_pill": "AI zaměstnanci pro rostoucí firmy",
   "h_title": "AI zaměstnanec, kterému svěříte <span class=\"hl\">klíče od firmy.</span>",
   "h_lead": "echo si jen nepovídá. Dělá práci: zaplatí faktury, objedná servis, opraví chybu v kódu a před čímkoli riskantním se zeptá. Jedno echo na celou firmu, nebo celá crew od marketingu po programování. V našem cloudu, nebo celé u vás v kanceláři.",
-  "h_cta2": "Jak to funguje",
+  "h_cta2": "jak to funguje",
   "proof": [
-    "Práci udělá, nejen poradí",
-    "Běží kdekoli, klidně i na ranči",
-    "Za týden zmapujeme vaši firmu"
+    "práci udělá, nejen poradí",
+    "běží kdekoli, klidně i na ranči",
+    "za týden zmapujeme vaši firmu"
   ],
   "msg": [
     [
-      "Faktury",
+      "faktury",
       "14 faktur zkontrolováno. 12 je zaúčtovaných, 2 čekají na vás."
     ],
     [
-      "Banka",
+      "banka",
       "Alfa s.r.o. má nový bankovní účet. Nezaplatím, dokud to nepotvrdíte.",
       1
     ],
     [
-      "Vozový park",
-      "Dodávka má za 3 týdny STK. Mám ji objednat?",
+      "vozový park",
+      "dodávka má za 3 týdny STK. Mám ji objednat?",
       1
     ],
     [
-      "Kancelář",
-      "Káva a čisticí prostředky dorazí v pondělí."
+      "kancelář",
+      "káva a čisticí prostředky dorazí v pondělí."
     ],
     [
-      "Vývoj",
-      "Chyba v košíku je opravená a otestovaná. Podívá se na to někdo?",
+      "vývoj",
+      "chyba v košíku je opravená a otestovaná. Podívá se na to někdo?",
       1
     ],
     [
-      "Smlouvy",
-      "Fixace elektřiny končí 31. 3. Mám pro vás 3 lepší nabídky."
+      "smlouvy",
+      "fixace elektřiny končí 31. 3. Mám pro vás 3 lepší nabídky."
     ]
   ],
-  "yes": "Ano",
-  "notnow": "Teď ne",
+  "yes": "ano",
+  "notnow": "teď ne",
   "done": [
-    "Zaplaceno 12 faktur",
-    "Dodávka objednaná na STK",
-    "Spárováno 48 plateb",
-    "Odpovězeno 23 zákazníkům",
-    "Objednané čisticí prostředky",
-    "Nalezená levnější energie",
-    "Podklady odeslané účetní",
-    "Zápis z pondělní porady",
-    "Zachycená podezřelá faktura",
-    "Opravená chyba na webu",
-    "Připravené podklady pro mzdy",
-    "Ověřené zálohy serverů"
+    "zaplaceno 12 faktur",
+    "dodávka objednaná na STK",
+    "spárováno 48 plateb",
+    "odpovězeno 23 zákazníkům",
+    "objednané čisticí prostředky",
+    "nalezená levnější energie",
+    "podklady odeslané účetní",
+    "zápis z pondělní porady",
+    "zachycená podezřelá faktura",
+    "opravená chyba na webu",
+    "připravené podklady pro mzdy",
+    "ověřené zálohy serverů"
   ],
-  "p_pill": "Znáte to?",
-  "p_title": "Už vás nebaví držet celou firmu v hlavě?",
-  "p_lead": "Faktury, smlouvy, dodávka, rozpis úklidu, chyba na webu. Nic z toho není těžké. Dohromady to ale zabere spoustu času. echo vám to sundá z hlavy, abyste se mohli soustředit na to, co firmu posouvá.",
+  "p_pill": "znáte to?",
+  "p_title": "už vás nebaví držet celou firmu v hlavě?",
+  "p_lead": "faktury, smlouvy, dodávka, rozpis úklidu, chyba na webu. Nic z toho není těžké. Dohromady to ale zabere spoustu času. echo vám to sundá z hlavy, abyste se mohli soustředit na to, co firmu posouvá.",
   "tasks": [
     [
-      "Zaplatit faktury dodavatelům za tento týden",
+      "zaplatit faktury dodavatelům za tento týden",
       "d"
     ],
     [
-      "Poslat podklady účetní",
+      "poslat podklady účetní",
       "d"
     ],
     [
-      "Smlouva na energie končí 31. 3.",
+      "smlouva na energie končí 31. 3.",
       "n"
     ],
     [
-      "Objednat dodávku na STK",
+      "objednat dodávku na STK",
       "d"
     ],
     [
-      "Opravit nefunkční odkaz na webu",
+      "opravit nefunkční odkaz na webu",
       "d"
     ]
   ],
   "t_done": "echo · hotovo",
   "t_needs": "echo · potřebuje vás",
   "s_pill": "echo solo a echo crew",
-  "s_title": "Jedno echo na všechno.<br>Nebo celá crew.",
-  "s_lead": "Menší firma? echo solo se naučí, jak všechno funguje, a postará se o to. Rostete? Přizvěte echo crew, specialistu na každou část firmy. Nebo si nadefinujte vlastní členy crew a vyberte jim skilly.",
+  "s_title": "jedno echo na všechno.<br>Nebo celá crew.",
+  "s_lead": "menší firma? echo solo se naučí, jak všechno funguje, a postará se o to. Rostete? Přizvěte echo crew, specialistu na každou část firmy. Nebo si nadefinujte vlastní členy crew a vyberte jim skilly.",
   "s_solo_k": "echo solo · pro menší firmy",
-  "s_solo_t": "Jako recepční, která ve firmě je odjakživa.",
-  "s_solo_p": "Každá firma má jednoho člověka, který ví úplně všechno: kdo v úterý uklízí, kdy dojde káva, které faktury jsou splatné a kde je náhradní klíč. Přesně tím se echo stane. Stačí se zeptat.",
+  "s_solo_t": "jako recepční, která ve firmě je odjakživa.",
+  "s_solo_p": "každá firma má jednoho člověka, který ví úplně všechno: kdo v úterý uklízí, kdy dojde káva, které faktury jsou splatné a kde je náhradní klíč. Přesně tím se echo stane. Stačí se zeptat.",
   "s_team_k": "echo crew · pro rostoucí týmy",
   "s_team_t": "echo crew, od marketingu po kód.",
-  "s_team_p": "Každý člen crew má svou práci a svá pravidla. Úkoly si předávají mezi sebou, a když jde o něco důležitého, předají je vašim lidem.",
+  "s_team_p": "každý člen crew má svou práci a svá pravidla. Úkoly si předávají mezi sebou, a když jde o něco důležitého, předají je vašim lidem.",
   "qa": [
     [
-      "Kdo tento týden uklízí?",
+      "kdo tento týden uklízí?",
       "Jana, v úterý a v pátek. Připomínku už má."
     ],
     [
-      "Zaplatila nám už Alfa?",
-      "Včera, 48 200 Kč. Je to spárované s fakturou."
+      "zaplatila nám už Alfa?",
+      "včera, 48 200 Kč. Je to spárované s fakturou."
     ],
     [
-      "Máme ještě kávu?",
-      "Zbývají dvě balení. Nová objednávka přijde v pondělí."
+      "máme ještě kávu?",
+      "zbývají dvě balení. Nová objednávka přijde v pondělí."
     ],
     [
-      "Kdy má dodávka STK?",
+      "kdy má dodávka STK?",
       "12. března v 9:00. Objednáno a Petr o tom ví."
     ],
     [
-      "Kde je smlouva s pronajímatelem?",
-      "Ve Smlouvách › Kancelář. Výpovědní lhůta končí 30. června."
+      "kde je smlouva s pronajímatelem?",
+      "ve Smlouvách › Kancelář. Výpovědní lhůta končí 30. června."
     ],
     [
-      "Kdo zná heslo k serveru?",
-      "To do chatu napsat nemůžu. Pomůže vám Karel."
+      "kdo zná heslo k serveru?",
+      "to do chatu napsat nemůžu. Pomůže vám Karel."
     ]
   ],
   "crew": [
@@ -169,16 +169,16 @@
       "úklid, zásoby, opravy"
     ]
   ],
-  "f_pill": "Jak to funguje",
-  "f_title": "Ne jednotlivé úkoly. Celé procesy.",
-  "f_lead": "Od prvního e-mailu po zaplacení. Od nahlášené chyby po funkční kód. echo se zastaví jen tam, kde má rozhodnout člověk.",
-  "f_foot": "Každý krok se <b>zaznamená</b>, takže ho můžete kdykoli zkontrolovat.",
+  "f_pill": "jak to funguje",
+  "f_title": "ne jednotlivé úkoly. Celé procesy.",
+  "f_lead": "od prvního e-mailu po zaplacení. Od nahlášené chyby po funkční kód. echo se zastaví jen tam, kde má rozhodnout člověk.",
+  "f_foot": "každý krok se <b>zaznamená</b>, takže ho můžete kdykoli zkontrolovat.",
   "f_pause": "<b>echo se zastaví</b> a počká na člověka.",
   "f_go": "<b>echo pokračuje</b> samo, v mezích vašich pravidel.",
   "f_tag": "rozhoduje člověk",
   "cats": [
     {
-      "k": "Finance",
+      "k": "finance",
       "i": "receipt",
       "s": "od faktury po platbu",
       "t": "Z e-mailu až do banky",
@@ -186,290 +186,290 @@
       "steps": [
         [
           "mail",
-          "Přijde e-mail",
-          "Faktura dorazí do schránky."
+          "přijde e-mail",
+          "faktura dorazí do schránky."
         ],
         [
           "search",
           "echo ji přečte",
-          "Dodavatel, částky, DPH, účet."
+          "dodavatel, částky, DPH, účet."
         ],
         [
           "scale",
-          "Kontrola objednávky",
-          "Nesedí cena? Zeptá se vás.",
+          "kontrola objednávky",
+          "nesedí cena? Zeptá se vás.",
           1
         ],
         [
           "book",
-          "Zaúčtuje",
-          "Rovnou do ABRA nebo Pohody."
+          "zaúčtuje",
+          "rovnou do ABRA nebo Pohody."
         ],
         [
           "bank",
-          "Připraví platbu",
+          "připraví platbu",
           "V bance čeká na vaše OK."
         ],
         [
           "check",
-          "Hotovo",
-          "Uzavřeno a zapsáno."
+          "hotovo",
+          "uzavřeno a zapsáno."
         ]
       ]
     },
     {
-      "k": "Komunikace",
+      "k": "komunikace",
       "i": "chat",
       "s": "porady, e-maily, zákazníci",
-      "t": "Nic se neztratí",
+      "t": "nic se neztratí",
       "d": "echo se připojí k poradám, roztřídí poštu a odpovídá zákazníkům. Rozhodnutí a úkoly skončí u správných lidí.",
       "steps": [
         [
           "video",
-          "Připojí se k poradě",
-          "Rovnou z kalendáře."
+          "připojí se k poradě",
+          "rovnou z kalendáře."
         ],
         [
           "mic",
-          "Poslouchá",
-          "Ví, kdo co řekl."
+          "poslouchá",
+          "ví, kdo co řekl."
         ],
         [
           "pen",
-          "Zapíše to",
-          "Poznámky, rozhodnutí, otázky."
+          "zapíše to",
+          "poznámky, rozhodnutí, otázky."
         ],
         [
           "users",
-          "Rozdá úkoly",
+          "rozdá úkoly",
           "S odpovědným a termínem."
         ],
         [
           "hand",
-          "Ověří si to",
-          "Něco citlivého? Zeptá se.",
+          "ověří si to",
+          "něco citlivého? Zeptá se.",
           1
         ],
         [
           "send",
-          "Připomene",
-          "Ozve se včas."
+          "připomene",
+          "ozve se včas."
         ]
       ]
     },
     {
-      "k": "Vývoj",
+      "k": "vývoj",
       "i": "code",
       "s": "kód, chyby, servery",
       "t": "echo umí i programovat",
-      "d": "Od nahlášené chyby po funkční kód: echo najde příčinu, napíše opravu, otestuje ji a předá vývojáři.",
+      "d": "od nahlášené chyby po funkční kód: echo najde příčinu, napíše opravu, otestuje ji a předá vývojáři.",
       "steps": [
         [
           "bug",
-          "Nahlášená chyba",
-          "Od zákazníka, z ticketu, z logu."
+          "nahlášená chyba",
+          "od zákazníka, z ticketu, z logu."
         ],
         [
           "search",
-          "Najde příčinu",
-          "Projde kód a logy."
+          "najde příčinu",
+          "projde kód a logy."
         ],
         [
           "code",
-          "Napíše opravu",
-          "Ve vlastní větvi."
+          "napíše opravu",
+          "ve vlastní větvi."
         ],
         [
           "check",
-          "Otestuje ji",
-          "Dřív, než se kdo podívá."
+          "otestuje ji",
+          "dřív, než se kdo podívá."
         ],
         [
           "eye",
-          "Kontrola vývojáře",
-          "Nic nejde ven bez kontroly.",
+          "kontrola vývojáře",
+          "nic nejde ven bez kontroly.",
           1
         ],
         [
           "rocket",
-          "Jde do provozu",
-          "Nasazené a zdokumentované."
+          "jde do provozu",
+          "nasazené a zdokumentované."
         ]
       ]
     },
     {
-      "k": "Provoz",
+      "k": "provoz",
       "i": "sparkle",
       "s": "kancelář, auta, smlouvy",
-      "t": "Firma běží hladce",
-      "d": "Úklid, zásoby, opravy, auta, energie a smlouvy. echo jedná dřív, než se něco pokazí.",
+      "t": "firma běží hladce",
+      "d": "úklid, zásoby, opravy, auta, energie a smlouvy. echo jedná dřív, než se něco pokazí.",
       "steps": [
         [
           "sparkle",
-          "Zná kancelář",
-          "Úklid, zásoby, opravy."
+          "zná kancelář",
+          "úklid, zásoby, opravy."
         ],
         [
           "car",
-          "Zná auta",
+          "zná auta",
           "STK, servis, pojištění."
         ],
         [
           "clock",
-          "Hlídá termíny",
-          "Smlouvy, prodloužení, ceny."
+          "hlídá termíny",
+          "smlouvy, prodloužení, ceny."
         ],
         [
           "coins",
-          "Najde lepší cenu",
+          "najde lepší cenu",
           "U vašich dodavatelů."
         ],
         [
           "hand",
-          "Zeptá se vás",
-          "Větší nákupy schvalujete vy.",
+          "zeptá se vás",
+          "větší nákupy schvalujete vy.",
           1
         ],
         [
           "check",
-          "Vyřízeno",
-          "Objednané, domluvené, zapsané."
+          "vyřízeno",
+          "objednané, domluvené, zapsané."
         ]
       ]
     },
     {
-      "k": "Bezpečnost",
+      "k": "bezpečnost",
       "i": "shield",
       "s": "audit AI, data, pravidla",
-      "t": "Bezpečně od prvního dne",
-      "d": "Zjistíme, jaké AI nástroje už ve firmě používáte a kam tečou data. Pak nastavíme jasná pravidla a zabezpečíme celé řešení.",
+      "t": "bezpečně od prvního dne",
+      "d": "zjistíme, jaké AI nástroje už ve firmě používáte a kam tečou data. Pak nastavíme jasná pravidla a zabezpečíme celé řešení.",
       "steps": [
         [
           "search",
-          "Audit AI",
-          "Jaké AI nástroje se používají?"
+          "audit AI",
+          "jaké AI nástroje se používají?"
         ],
         [
           "file",
-          "Mapa dat",
-          "Kam tečou vaše data?"
+          "mapa dat",
+          "kam tečou vaše data?"
         ],
         [
           "alert",
-          "Nalezená rizika",
-          "Úniky, slabá místa, stínová AI."
+          "nalezená rizika",
+          "úniky, slabá místa, stínová AI."
         ],
         [
           "hand",
-          "Rozhodnete vy",
-          "Co opravit a co echo smí.",
+          "rozhodnete vy",
+          "co opravit a co echo smí.",
           1
         ],
         [
           "lock",
-          "Zabezpečíme to",
-          "Síť, servery, přístupy."
+          "zabezpečíme to",
+          "síť, servery, přístupy."
         ],
         [
           "eye",
-          "Hlídáme dál",
-          "Každá akce pod dohledem."
+          "hlídáme dál",
+          "každá akce pod dohledem."
         ]
       ]
     }
   ],
-  "w_pill": "Proč echo",
-  "w_title": "Pět věcí, které jinde dohromady nedostanete.",
+  "w_pill": "proč echo",
+  "w_title": "pět věcí, které jinde dohromady nedostanete.",
   "w_lead": "AI nástrojů je dnes spousta. Většina si s vámi popovídá, něco navrhne a skutečnou práci nechá na vás. Tady se echo liší.",
   "why": [
     [
       "big",
-      "Práci dotáhne.",
+      "práci dotáhne.",
       "echo zapisuje do ABRA, Pohody i banky, ne jen čte. Proces dotáhne od prvního e-mailu po platbu. Vaši lidé jen schvalují výjimky.",
-      "Většina AI nástrojů skončí u rady nebo data jen čte."
+      "většina AI nástrojů skončí u rady nebo data jen čte."
     ],
     [
       "big",
-      "Bydlí tam, kde jste vy.",
+      "bydlí tam, kde jste vy.",
       "V kanceláři, doma, nebo na ranči. Hardware navrhneme, postavíme a nainstalujeme a echo běží přímo u vás. Data zůstávají u vás: ani v USA, ani v Číně, ani v cizím cloudu.",
-      "Většina AI nástrojů běží jen v cizím cloudu."
+      "většina AI nástrojů běží jen v cizím cloudu."
     ],
     [
       "",
-      "Zvládne celou firmu.",
+      "zvládne celou firmu.",
       "echo solo pro malou firmu, od rozpisu úklidu po faktury. echo crew pro větší, od marketingu po kód.",
-      "Jiní prodávají jednu roli nebo jeden nástroj."
+      "jiní prodávají jednu roli nebo jeden nástroj."
     ],
     [
       "",
-      "Jeden partner na všechno kolem.",
-      "Software, servery, sítě, bezpečnost i NIS2. Jeden tým, žádné přehazování mezi dodavateli.",
-      "Obvykle: AI nástroj, integrátor a IT firma zvlášť."
+      "jeden partner na všechno kolem.",
+      "software, servery, sítě, bezpečnost i NIS2. Jeden tým, žádné přehazování mezi dodavateli.",
+      "obvykle: AI nástroj, integrátor a IT firma zvlášť."
     ],
     [
       "",
-      "Začíná vašimi procesy.",
-      "Za týden zmapujeme, jak vaše firma opravdu funguje, a navrhneme řešení. Žádný registrační formulář.",
-      "Obvykle: zaregistrujte se a poraďte si sami."
+      "začíná vašimi procesy.",
+      "za týden zmapujeme, jak vaše firma opravdu funguje, a navrhneme řešení. Žádný registrační formulář.",
+      "obvykle: zaregistrujte se a poraďte si sami."
     ]
   ],
-  "w_cmp": "Srovnání echa s jinými AI nástroji",
-  "w_c1": "Chatboti a AI asistenti",
-  "w_c2": "Nástroje na vlastní agenty",
+  "w_cmp": "srovnání echa s jinými AI nástroji",
+  "w_c1": "chatboti a AI asistenti",
+  "w_c2": "nástroje na vlastní agenty",
   "cmp": [
     [
-      "Dotáhne celou práci",
-      "Zapisuje do účetnictví i banky",
+      "dotáhne celou práci",
+      "zapisuje do účetnictví i banky",
       "n",
       "p",
       "y"
     ],
     [
-      "Zná vaše systémy",
+      "zná vaše systémy",
       "ABRA, Pohoda, banky",
       "n",
       "n",
       "y"
     ],
     [
-      "Běží tam, kde jste",
-      "Kancelář, dům nebo ranč, na našem hardwaru",
+      "běží tam, kde jste",
+      "kancelář, dům nebo ranč, na našem hardwaru",
       "n",
       "n",
       "y"
     ],
     [
-      "Pravidla, schvalování, záznam",
-      "Nic riskantního bez člověka",
+      "pravidla, schvalování, záznam",
+      "nic riskantního bez člověka",
       "p",
       "p",
       "y"
     ],
     [
-      "Nastaví a podporují lidé",
-      "Týden na zmapování firmy",
+      "nastaví a podporují lidé",
+      "týden na zmapování firmy",
       "n",
       "n",
       "y"
     ],
     [
-      "Solo na všechno, nebo celá crew",
-      "Od úklidu po kód",
+      "solo na všechno, nebo celá crew",
+      "od úklidu po kód",
       "n",
       "p",
       "y"
     ],
     [
-      "Pevná měsíční cena",
-      "Bez kreditů",
+      "pevná měsíční cena",
+      "bez kreditů",
       "p",
       "n",
       "y"
     ]
   ],
   "cl": [
-    "Chatboti",
-    "Vlastní agenti",
+    "chatboti",
+    "vlastní agenti",
     "echo"
   ],
   "leg": [
@@ -477,29 +477,29 @@
     "částečně",
     "obvykle ne"
   ],
-  "d_pill": "Den s echem",
-  "d_title": "Od ranní kávy po poslední e-mail.",
-  "d_lead": "Takhle vypadá běžný den, když je echo součástí týmu. V práci, na poradách, v kódu i doma.",
+  "d_pill": "den s echem",
+  "d_title": "od ranní kávy po poslední e-mail.",
+  "d_lead": "takhle vypadá běžný den, když je echo součástí týmu. V práci, na poradách, v kódu i doma.",
   "dfeat": [
     [
       "video",
-      "Chodí na porady",
-      "Ví, kdo co řekl, a rozdá úkoly."
+      "chodí na porady",
+      "ví, kdo co řekl, a rozdá úkoly."
     ],
     [
       "moon",
-      "Dreaming",
+      "dreaming",
       "V noci si uklidí paměť a nechá si to důležité."
     ],
     [
       "bulb",
-      "Learning",
-      "Přečte si zítřejší kalendář a připraví se."
+      "learning",
+      "přečte si zítřejší kalendář a připraví se."
     ],
     [
       "lock",
-      "Soukromé zůstane soukromé",
-      "Co mu řeknete mezi čtyřma očima, zůstane mezi vámi."
+      "soukromé zůstane soukromé",
+      "co mu řeknete mezi čtyřma očima, zůstane mezi vámi."
     ]
   ],
   "tl": [
@@ -546,62 +546,62 @@
       "night"
     ]
   ],
-  "sf_pill": "Bezpečné od základu",
+  "sf_pill": "bezpečné od základu",
   "sf_title": "echo nic neudělá potichu.",
   "sf_lead": "AI chybuje, stejně jako lidé. Proto má echo jasná pravidla, důležitá rozhodnutí kontroluje dvakrát, před čímkoli riskantním se zeptá a každý krok zapíše.",
-  "sf1_t": "Jasné limity",
-  "sf1_p": "Vy určíte, na co echo smí sáhnout a jak daleko může jít.",
+  "sf1_t": "jasné limity",
+  "sf1_p": "vy určíte, na co echo smí sáhnout a jak daleko může jít.",
   "limits": [
     [
-      "Číst faktury",
+      "číst faktury",
       "smí",
       "ok"
     ],
     [
-      "Platit do 20 000 Kč",
+      "platit do 20 000 Kč",
       "smí",
       "ok"
     ],
     [
-      "Platit víc",
+      "platit víc",
       "schvalují dva",
       "wait"
     ],
     [
-      "Nový bankovní účet",
+      "nový bankovní účet",
       "nikdy samo",
       "no"
     ]
   ],
-  "sf2_t": "Nejdřív se zeptá",
-  "sf2_p": "Nesedí cena, objeví se nový účet, někdo nezvykle spěchá: echo se zastaví a zeptá.",
+  "sf2_t": "nejdřív se zeptá",
+  "sf2_p": "nesedí cena, objeví se nový účet, někdo nezvykle spěchá: echo se zastaví a zeptá.",
   "sf2_when": "echo · právě teď",
-  "sf2_msg": "Faktura 118 je o 18 % vyšší než objednávka. Mám ji zaplatit?",
-  "approve": "Schválit",
-  "sendback": "Vrátit",
-  "sf3_t": "Každý krok v záznamu",
-  "sf3_p": "Kdo co udělal, kdy a proč. Připravené pro auditora i pojišťovnu.",
+  "sf2_msg": "faktura 118 je o 18 % vyšší než objednávka. Mám ji zaplatit?",
+  "approve": "schválit",
+  "sendback": "vrátit",
+  "sf3_t": "každý krok v záznamu",
+  "sf3_p": "kdo co udělal, kdy a proč. Připravené pro auditora i pojišťovnu.",
   "log": [
     [
       "09:12",
-      "Přečten e-mail od Alfa s.r.o."
+      "přečten e-mail od Alfa s.r.o."
     ],
     [
       "09:12",
-      "Zkontrolována faktura 118"
+      "zkontrolována faktura 118"
     ],
     [
       "09:13",
-      "Nalezen rozdíl 18 %"
+      "nalezen rozdíl 18 %"
     ],
     [
       "09:13",
-      "Odesláno Janě ke schválení"
+      "odesláno Janě ke schválení"
     ]
   ],
-  "c_pill": "Bezpečnost a soulad s předpisy",
-  "c_title": "Připravené na pravidla, která musíte dodržet.",
-  "c_lead": "Váš auditor, pojišťovna i IT se zeptají. Odpovědi máme připravené.",
+  "c_pill": "bezpečnost a soulad s předpisy",
+  "c_title": "připravené na pravidla, která musíte dodržet.",
+  "c_lead": "váš auditor, pojišťovna i IT se zeptají. Odpovědi máme připravené.",
   "seals": [
     [
       "SOC 2",
@@ -639,22 +639,22 @@
   "trust": [
     [
       "cpu",
-      "Běží u vás: v kanceláři, doma, na ranči"
+      "běží u vás: v kanceláři, doma, na ranči"
     ],
     [
       "lock",
-      "Data každého zákazníka zvlášť"
+      "data každého zákazníka zvlášť"
     ],
     [
       "shield",
-      "Nikdy se na nich netrénuje AI"
+      "nikdy se na nich netrénuje AI"
     ],
     [
       "file",
-      "Bezpečnostní dokumentace na vyžádání"
+      "bezpečnostní dokumentace na vyžádání"
     ]
   ],
-  "c_int": "Napojí se na to, co ve firmě máte",
+  "c_int": "napojí se na to, co ve firmě máte",
   "logos": [
     "ABRA",
     "Pohoda",
@@ -670,90 +670,90 @@
   ],
   "logos_more": "+ vaše vlastní systémy",
   "todo_list": "ověřit seznam",
-  "pa_pill": "Jeden partner",
-  "pa_title": "Od hardwaru po podporu.",
+  "pa_pill": "jeden partner",
+  "pa_title": "od hardwaru po podporu.",
   "pa_lead": "AI může působit jako černá skříňka. Nemusí. echo nastavíme, provozujeme, zabezpečíme, a když se něco pokazí, opravíme to.",
   "runs": [
     [
       "cloud",
-      "Servery blob.team",
-      "Nejrychlejší start. Naše vlastní infrastruktura, spuštění během pár dní.",
+      "servery blob.team",
+      "nejrychlejší start. Naše vlastní infrastruktura, spuštění během pár dní.",
       ""
     ],
     [
       "server",
-      "Váš vlastní server",
+      "váš vlastní server",
       "echo se nastěhuje k vašim systémům, podle vašich pravidel.",
       ""
     ],
     [
       "cpu",
-      "Tam, kde jste",
-      "Kancelář, dům nebo ranč. Hardware postavíme a nainstalujeme, data nikdy neodejdou.",
+      "tam, kde jste",
+      "kancelář, dům nebo ranč. Hardware postavíme a nainstalujeme, data nikdy neodejdou.",
       "hi"
     ]
   ],
   "sup": [
     [
       "thumb",
-      "Nastaví ho lidé",
-      "Zůstaneme, dokud echo opravdu nefunguje."
+      "nastaví ho lidé",
+      "zůstaneme, dokud echo opravdu nefunguje."
     ],
     [
       "buoy",
-      "Pomoc, když je potřeba",
-      "Podpora po telefonu, chat, znalostní báze."
+      "pomoc, když je potřeba",
+      "podpora po telefonu, chat, znalostní báze."
     ],
     [
       "shield",
-      "Zabezpečení kolem",
-      "Sítě, servery, firewally, NIS2."
+      "zabezpečení kolem",
+      "sítě, servery, firewally, NIS2."
     ],
     [
       "search",
-      "Audit AI",
-      "Jaké AI nástroje používáte a kam jdou data."
+      "audit AI",
+      "jaké AI nástroje používáte a kam jdou data."
     ],
     [
       "code",
-      "Vývoj na míru",
-      "Jsme softwarová firma."
+      "vývoj na míru",
+      "jsme softwarová firma."
     ],
     [
       "clock",
-      "Dohled 24/7",
-      "Monitoring, který nespí."
+      "dohled 24/7",
+      "monitoring, který nespí."
     ]
   ],
-  "st_pill": "Jak začít",
-  "st_title": "Za týden známe vaši firmu.",
-  "st_lead": "Všechno uděláme s vámi: od zmapování procesů přes postavení hardwaru až po zapojení echa do týmu.",
+  "st_pill": "jak začít",
+  "st_title": "za týden známe vaši firmu.",
+  "st_lead": "všechno uděláme s vámi: od zmapování procesů přes postavení hardwaru až po zapojení echa do týmu.",
   "steps": [
     [
       "1. týden",
-      "Zmapujeme všechny procesy",
-      "Sedneme si s vašimi lidmi: finance, kancelář, obchod, IT a všechno mezi tím."
+      "zmapujeme všechny procesy",
+      "sedneme si s vašimi lidmi: finance, kancelář, obchod, IT a všechno mezi tím."
     ],
     [
       "2. krok",
-      "Navrhneme řešení",
-      "Jedno echo, nebo tým, čím začít a kde má echo běžet."
+      "navrhneme řešení",
+      "jedno echo, nebo tým, čím začít a kde má echo běžet."
     ],
     [
       "3. krok",
-      "Postavíme a zapojíme",
-      "Hardware, když je potřeba, napojení, pravidla a představení týmu."
+      "postavíme a zapojíme",
+      "hardware, když je potřeba, napojení, pravidla a představení týmu."
     ],
     [
-      "Každý měsíc",
-      "Zůstáváme s vámi",
-      "Podpora, aktualizace a měsíční účtenka toho, co echo udělalo a ušetřilo."
+      "každý měsíc",
+      "zůstáváme s vámi",
+      "podpora, aktualizace a měsíční účtenka toho, co echo udělalo a ušetřilo."
     ]
   ],
   "u_pill": "O nás",
-  "u_title": "Nejsme AI startup.",
+  "u_title": "nejsme AI startup.",
   "u_lead": "blob.team staví software a provozuje servery, sítě a zabezpečení pro firmy, jako je ta vaše. Sami navíc provozujeme celou skupinu firem. Tam echo vzniklo: potřebovali jsme ho sami.",
-  "u_card_t": "Víme, co rostoucí firma potřebuje. Sami jsme jedna z nich.",
+  "u_card_t": "víme, co rostoucí firma potřebuje. Sami jsme jedna z nich.",
   "u_card_p": "echo vzniklo nad našimi fakturami, našimi auty, naším kódem a našimi dlouhými večery. Co nepomáhá skutečné firmě, do echa nepatří.",
   "ustats": [
     [
@@ -772,115 +772,115 @@
   "diffs": [
     [
       "server",
-      "Vaše systémy známe",
+      "vaše systémy známe",
       "ABRA, banky, e-shopy, servery. Integrace jsou naše denní práce, ne pokus."
     ],
     [
       "cpu",
       "AI dáme tam, kde jste",
-      "Kancelář, dům nebo ranč. Hardware stavíme a provozujeme. Většina AI firem nabídne jen svůj cloud."
+      "kancelář, dům nebo ranč. Hardware stavíme a provozujeme. Většina AI firem nabídne jen svůj cloud."
     ],
     [
       "shield",
-      "Bezpečnost je náš obor",
-      "Sítě, firewally, NIS2. Zabezpečíme echo i všechno kolem něj."
+      "bezpečnost je náš obor",
+      "sítě, firewally, NIS2. Zabezpečíme echo i všechno kolem něj."
     ],
     [
       "users",
-      "Používáme ho dřív než vy",
-      "Každá funkce nejdřív běží v našich firmách. Dostanete, co už funguje."
+      "používáme ho dřív než vy",
+      "každá funkce nejdřív běží v našich firmách. Dostanete, co už funguje."
     ]
   ],
-  "q_pill": "Otázky",
-  "q_title": "Krátké odpovědi na férové otázky.",
-  "q_lead": "Nenašli jste tu svou? Zeptejte se nás rovnou.",
-  "q_btn": "Zeptat se →",
+  "q_pill": "otázky",
+  "q_title": "krátké odpovědi na férové otázky.",
+  "q_lead": "nenašli jste tu svou? Zeptejte se nás rovnou.",
+  "q_btn": "zeptat se →",
   "faq": [
     [
-      "Co přesně je echo?",
+      "co přesně je echo?",
       "AI zaměstnanec, který pracuje přímo ve vašich systémech: e-mailu, kalendáři, účetnictví, bance i kódu. Dotáhne celé procesy a zeptá se člověka, kdykoli je potřeba rozhodnout."
     ],
     [
       "echo solo, nebo echo crew?",
-      "Menší firmy obvykle začínají s echo solo, které ví všechno. Jak rostete, přizvete echo crew: specialisty na marketing, obchod, finance nebo vývoj, každého s vlastní prací a pravidly."
+      "menší firmy obvykle začínají s echo solo, které ví všechno. Jak rostete, přizvete echo crew: specialisty na marketing, obchod, finance nebo vývoj, každého s vlastní prací a pravidly."
     ],
     [
-      "Nahradí echo moje lidi?",
-      "Ne. Vezme jim opakovanou práci a vaši lidé rozhodují o tom podstatném. Pracuje za vás, ne místo vás."
+      "nahradí echo moje lidi?",
+      "ne. Vezme jim opakovanou práci a vaši lidé rozhodují o tom podstatném. Pracuje za vás, ne místo vás."
     ],
     [
-      "Je bezpečné pustit echo k bance?",
+      "je bezpečné pustit echo k bance?",
       "echo smí jen to, co mu dovolíte. Platby nad limit a každou změnu bankovního účtu vždy schvaluje člověk a každý krok se zaznamená."
     ],
     [
-      "Kam jdou naše data?",
-      "Jen tam, kam určíte. echo může běžet na serverech blob.team, na vašem serveru, nebo na hardwaru, který postavíme a nainstalujeme tam, kde jste: v kanceláři, doma nebo na ranči. Data nikdy nejdou do USA ani Číny a nikdy se na nich netrénuje AI."
+      "kam jdou naše data?",
+      "jen tam, kam určíte. echo může běžet na serverech blob.team, na vašem serveru, nebo na hardwaru, který postavíme a nainstalujeme tam, kde jste: v kanceláři, doma nebo na ranči. Data nikdy nejdou do USA ani Číny a nikdy se na nich netrénuje AI."
     ],
     [
-      "Umí echo opravdu programovat?",
-      "Ano. Píše a kontroluje kód, opravuje chyby a hlídá servery. Než cokoli půjde do provozu, výsledek vždy zkontroluje vývojář."
+      "umí echo opravdu programovat?",
+      "ano. Píše a kontroluje kód, opravuje chyby a hlídá servery. Než cokoli půjde do provozu, výsledek vždy zkontroluje vývojář."
     ],
     [
-      "Jak začneme?",
-      "První týden s vašimi lidmi zmapujeme všechny procesy. Pak navrhneme řešení, postavíme, co je potřeba, a echo zapojíme do týmu. [doplnit obvyklou délku]"
+      "jak začneme?",
+      "první týden s vašimi lidmi zmapujeme všechny procesy. Pak navrhneme řešení, postavíme, co je potřeba, a echo zapojíme do týmu. [doplnit obvyklou délku]"
     ],
     [
-      "Kolik to stojí?",
-      "Pevná měsíční cena za proces. Bez kreditů a bez překvapení. [doplnit ceník]"
+      "kolik to stojí?",
+      "pevná měsíční cena za proces. Bez kreditů a bez překvapení. [doplnit ceník]"
     ]
   ],
   "ho_k": "echo doma",
-  "ho_p": "Stejné echo může pohlídat i domácnost: ceny energií, předplatná, STK. Mluví česky a ušetří víc, než stojí.",
-  "ho_btn": "Chci vědět víc →",
-  "cta_title": "Napište nám.<br>echo se ozve.",
-  "cta_lead": "Ukážeme vám echo na jednom z vašich procesů. Zabere to hodinu.",
+  "ho_p": "stejné echo může pohlídat i domácnost: ceny energií, předplatná, STK. Mluví česky a ušetří víc, než stojí.",
+  "ho_btn": "chci vědět víc →",
+  "cta_title": "napište nám.<br>echo se ozve.",
+  "cta_lead": "ukážeme vám echo na jednom z vašich procesů. Zabere to hodinu.",
   "foot": "produkt blob team a.s. · we solve challenges",
-  "m_title": "Seznamte se s echem.",
-  "m_lead": "Napište nám pár slov o firmě. Ozveme se do jednoho pracovního dne.",
+  "m_title": "seznamte se s echem.",
+  "m_lead": "napište nám pár slov o firmě. Ozveme se do jednoho pracovního dne.",
   "m_steps": [
-    "Krátký hovor o tom, co potřebujete",
-    "Ukázka naživo na vašem procesu",
-    "Týden na zmapování firmy",
-    "Návrh řešení přímo pro vás"
+    "krátký hovor o tom, co potřebujete",
+    "ukázka naživo na vašem procesu",
+    "týden na zmapování firmy",
+    "návrh řešení přímo pro vás"
   ],
-  "m_name": "Jméno",
-  "m_company": "Firma",
+  "m_name": "jméno",
+  "m_company": "firma",
   "m_email": "E-mail",
-  "m_phone": "Telefon",
-  "m_size": "Velikost firmy",
+  "m_phone": "telefon",
+  "m_size": "velikost firmy",
   "m_area": "S čím má echo pomoct?",
   "m_areas": [
     [
       "finance",
-      "Finance"
+      "finance"
     ],
     [
       "office",
-      "Kancelář a provoz"
+      "kancelář a provoz"
     ],
     [
       "communication",
-      "Porady a e-maily"
+      "porady a e-maily"
     ],
     [
       "sales",
-      "Obchod a marketing"
+      "obchod a marketing"
     ],
     [
       "dev",
-      "Vývoj"
+      "vývoj"
     ],
     [
       "onsite",
-      "Provoz u nás"
+      "provoz u nás"
     ]
   ],
-  "m_msg": "Ještě něco?",
-  "m_ph": "Napište, co vám dnes zabírá nejvíc času…",
-  "m_consent": "Souhlasím, aby mě blob team a.s. kontaktovala ohledně mé poptávky.",
-  "m_send": "Odeslat poptávku →",
-  "m_thx": "Děkujeme!",
-  "m_thx_p": "Poptávku máme. echo se vám ozve do jednoho pracovního dne.",
+  "m_msg": "ještě něco?",
+  "m_ph": "napište, co vám dnes zabírá nejvíc času…",
+  "m_consent": "souhlasím, aby mě blob team a.s. kontaktovala ohledně mé poptávky.",
+  "m_send": "odeslat poptávku →",
+  "m_thx": "děkujeme!",
+  "m_thx_p": "poptávku máme. echo se vám ozve do jednoho pracovního dne.",
   "todo_num": "doplnit skutečné číslo",
   "ck_title": "Cookies, stručně",
   "ck_text": "Používáme jen to, co web potřebuje, třeba zapamatování jazyka. Analytiku jen s vaším souhlasem. Nic neprodáváme.",
@@ -968,7 +968,7 @@
     ]
   ],
   "po_rc_paid": "echo se zaplatilo",
-  "h_phone_head": "Dnes",
+  "h_phone_head": "dnes",
   "sc": [
     {
       "key": "office",
@@ -1133,62 +1133,62 @@
       ]
     }
   ],
-  "sc_scroll": "Dolů",
+  "sc_scroll": "dolů",
   "sc_render": "render",
   "h_claim": "AI zaměstnanec, kterému svěříte klíče od firmy.",
-  "hero_claim": "Soustřeďte se na podstatné.",
+  "hero_claim": "soustřeďte se na podstatné.",
   "hero_mute": "O zbytek se postaráme.",
   "hero_sub": "AI zaměstnanec, kterému svěříte klíče od firmy.",
   "scan": [
     [
-      "Zaplatila se vůbec ta faktura?",
-      "Spárováno 48 plateb s fakturami",
+      "zaplatila se vůbec ta faktura?",
+      "spárováno 48 plateb s fakturami",
       "receipt"
     ],
     [
-      "Kdy nám končí smlouva na energie?",
-      "Nalezena levnější energie ještě před dubnem",
+      "kdy nám končí smlouva na energie?",
+      "nalezena levnější energie ještě před dubnem",
       "folder"
     ],
     [
-      "Dodávka potřebuje STK…",
-      "Dodávka objednaná na úterý 9:00",
+      "dodávka potřebuje STK…",
+      "dodávka objednaná na úterý 9:00",
       "car"
     ],
     [
-      "Kdo tento týden uklízí?",
+      "kdo tento týden uklízí?",
       "Jana má připomínku na úterní úklid",
       "sparkle"
     ],
     [
-      "Ještě jsem nezapsal pondělní poradu",
-      "Zápis z porady a 8 úkolů odesláno",
+      "ještě jsem nezapsal pondělní poradu",
+      "zápis z porady a 8 úkolů odesláno",
       "video"
     ],
     [
-      "Na webu je zase chyba",
-      "Chyba v košíku opravená, testy prošly",
+      "na webu je zase chyba",
+      "chyba v košíku opravená, testy prošly",
       "code"
     ],
     [
       "V pátek se odevzdávají podklady na mzdy",
-      "Podklady pro mzdy jsou připravené",
+      "podklady pro mzdy jsou připravené",
       "users"
     ],
     [
-      "Odpověděl někdo tomu zákazníkovi?",
-      "Přes noc vyřízeno 23 zákazníků",
+      "odpověděl někdo tomu zákazníkovi?",
+      "přes noc vyřízeno 23 zákazníků",
       "chat"
     ]
   ],
-  "tx_pill": "Pravidlo 10X",
-  "tx_title": "Miřte 10× výš.<br>echo udělá 10× víc.",
-  "tx_lead": "Masivní akce je jediná cesta k plnému potenciálu. Dosud 10X víc akce znamenalo 10X víc lidí. Teď to znamená echo. Pracuje i v noci, pamatuje si každý detail a roste s vámi bez jediného nového náboru.",
+  "tx_pill": "pravidlo 10X",
+  "tx_title": "miřte 10× výš.<br>echo udělá 10× víc.",
+  "tx_lead": "masivní akce je jediná cesta k plnému potenciálu. Dosud 10X víc akce znamenalo 10X víc lidí. Teď to znamená echo. Pracuje i v noci, pamatuje si každý detail a roste s vámi bez jediného nového náboru.",
   "tx_stats": [
     [
       "10×",
       "cíle",
-      "Cíl výš, než je vám pohodlné."
+      "cíl výš, než je vám pohodlné."
     ],
     [
       "10×",
@@ -1198,7 +1198,7 @@
     [
       "100×",
       "s crew",
-      "Každý člen echo crew to znásobí znovu."
+      "každý člen echo crew to znásobí znovu."
     ]
   ],
   "now": "teď",
@@ -1206,8 +1206,8 @@
   "p_log": "dnes hotovo s echem",
   "po_rc_note": "Ilustrační čísla",
   "hm_pill": "vaše data zůstávají vaše",
-  "hm_title": "Mozek vaší firmy bydlí u vás.",
-  "hm_lead": "Většina AI nástrojů posílá vaše faktury, smlouvy i soukromí do cizího cloudu. echo může běžet na hardwaru ve vaší kanceláři, doma nebo na ranči. Ten hardware vám postavíme a podle toho, co potřebuje vaše firma i vaše rodina, doporučíme přesně ty AI modely, které na něm mají běžet. Nic neodejde, dokud to sami nedovolíte.",
+  "hm_title": "mozek vaší firmy bydlí u vás.",
+  "hm_lead": "většina AI nástrojů posílá vaše faktury, smlouvy i soukromí do cizího cloudu. echo může běžet na hardwaru ve vaší kanceláři, doma nebo na ranči. Ten hardware vám postavíme a podle toho, co potřebuje vaše firma i vaše rodina, doporučíme přesně ty AI modely, které na něm mají běžet. Nic neodejde, dokud to sami nedovolíte.",
   "hm_in": "u vás",
   "hm_out": "cloud",
   "hm_items": [
@@ -1220,68 +1220,68 @@
     [
       "cloud",
       "nejrychlejší start",
-      "Cloudová AI.",
+      "cloudová AI.",
       "echo běží na naší infrastruktuře a používá nejsilnější cloudové modely. Nic neinstalujete, spuštění během pár dní.",
       "šifrované spojení",
       [
-        "Spuštění do pár dní, bez hardwaru",
-        "Nejschopnější dostupné modely",
-        "Provoz, zabezpečení i aktualizace řešíme my"
+        "spuštění do pár dní, bez hardwaru",
+        "nejschopnější dostupné modely",
+        "provoz, zabezpečení i aktualizace řešíme my"
       ],
-      "Na vyzkoušení nebo pro firmy bez citlivých dat."
+      "na vyzkoušení nebo pro firmy bez citlivých dat."
     ],
     [
       "hybrid",
       "to nejlepší z obou",
-      "Lokál + cloud.",
+      "lokál + cloud.",
       "echo, jeho paměť i vaše data bydlí u vás. Do cloudového modelu odchází jen konkrétní úkol, nikdy celý archiv.",
       "jen úkol, nikdy archiv",
       [
-        "Data i paměť zůstávají v budově",
-        "Velké modely na vyžádání pro nejtěžší úkoly",
-        "Menší hardware než plně lokální řešení"
+        "data i paměť zůstávají v budově",
+        "velké modely na vyžádání pro nejtěžší úkoly",
+        "menší hardware než plně lokální řešení"
       ],
-      "Většina firem: soukromí tam, kde je potřeba, výkon, když ho chcete."
+      "většina firem: soukromí tam, kde je potřeba, výkon, když ho chcete."
     ],
     [
       "local",
       "maximální soukromí",
-      "Jen u vás.",
-      "Všechno běží na hardwaru, který vám postavíme: echo, modely i data. Funguje i bez internetu.",
+      "jen u vás.",
+      "všechno běží na hardwaru, který vám postavíme: echo, modely i data. Funguje i bez internetu.",
       "bez připojení",
       [
-        "Žádná data neopustí vaše zdi",
-        "Funguje i offline",
-        "Jednodušší NIS2, GDPR i audity"
+        "žádná data neopustí vaše zdi",
+        "funguje i offline",
+        "jednodušší NIS2, GDPR i audity"
       ],
-      "Rodinné kanceláře, ranče a sídla, finance, právo, zdravotnictví, každý, kdo chce mít jistotu."
+      "rodinné kanceláře, ranče a sídla, finance, právo, zdravotnictví, každý, kdo chce mít jistotu."
     ]
   ],
-  "hw_title": "Postavíme vám ho.",
-  "hw_lead": "Nemusíte vědět, co je GPU. Vybereme správné modely pro vaši firmu i domácnost a správný hardware, na kterém poběží. Pak ho postavíme, nainstalujeme a staráme se o něj.",
+  "hw_title": "postavíme vám ho.",
+  "hw_lead": "nemusíte vědět, co je GPU. Vybereme správné modely pro vaši firmu i domácnost a správný hardware, na kterém poběží. Pak ho postavíme, nainstalujeme a staráme se o něj.",
   "hw_steps": [
     [
       "search",
-      "Zjistíme, co potřebujete",
-      "Vaše procesy, objemy a jak citlivá jsou vaše data."
+      "zjistíme, co potřebujete",
+      "vaše procesy, objemy a jak citlivá jsou vaše data."
     ],
     [
       "cpu",
-      "Vybereme modely a hardware",
-      "Od malé krabičky pod stůl po GPU server. Nic navíc."
+      "vybereme modely a hardware",
+      "od malé krabičky pod stůl po GPU server. Nic navíc."
     ],
     [
       "key",
-      "Postavíme a nainstalujeme",
+      "postavíme a nainstalujeme",
       "V kanceláři, doma nebo na ranči. Zapojené, zabezpečené, otestované."
     ],
     [
       "shield",
-      "Postaráme se o něj",
-      "Aktualizace, dohled a podpora. Vy echo jen používáte."
+      "postaráme se o něj",
+      "aktualizace, dohled a podpora. Vy echo jen používáte."
     ]
   ],
-  "hw_cta": "Najít správné řešení",
+  "hw_cta": "najít správné řešení",
   "tl_s": [
     "faktury připravené, 2 k vaší kontrole",
     "zápis z porady, 8 úkolů rozdáno",
@@ -1295,63 +1295,63 @@
   "q_open": "„",
   "q_close": "“",
   "of_pill": "rutinu odbaví echo",
-  "of_title": "Rutinu nechte na echu.<br>Vašim lidem zbude čas na to podstatné.",
-  "of_lead": "Faktury, reporty, urgence, tikety, přepisování dat: v běžné firmě padne většina týdne na opakovanou práci. echo ji převezme. A pak je to na vás: stejný tým zvládne mnohem víc, nebo se část lidí přesune k práci, která firmu posouvá.",
+  "of_title": "rutinu nechte na echu.<br>Vašim lidem zbude čas na to podstatné.",
+  "of_lead": "faktury, reporty, urgence, tikety, přepisování dat: v běžné firmě padne většina týdne na opakovanou práci. echo ji převezme. A pak je to na vás: stejný tým zvládne mnohem víc, nebo se část lidí přesune k práci, která firmu posouvá.",
   "of_modes": [
     [
-      "Běžná kancelář",
+      "běžná kancelář",
       "dnes",
       "100 lidí, většinou na rutině.",
-      "Přepisování dat, honění faktur, pořád stejné reporty a stejné odpovědi. Musí se to udělat, ale firmu to dál neposune."
+      "přepisování dat, honění faktur, pořád stejné reporty a stejné odpovědi. Musí se to udělat, ale firmu to dál neposune."
     ],
     [
-      "Víc výkonu",
+      "víc výkonu",
       "stejných 100 lidí",
-      "Rutinu dělá echo. Tým zvládne skoro 3× víc.",
-      "Bez opakované práce zrychlí každé oddělení: 2× obchod a podpora, 3× vývoj a design, 5× back office a marketing."
+      "rutinu dělá echo. Tým zvládne skoro 3× víc.",
+      "bez opakované práce zrychlí každé oddělení: 2× obchod a podpora, 3× vývoj a design, 5× back office a marketing."
     ],
     [
-      "Přesměrovat",
+      "přesměrovat",
       "lidé uvolnění pro strategii",
-      "Rutinu dělá echo. 58 lidí firmu staví.",
+      "rutinu dělá echo. 58 lidí firmu staví.",
       "42 lidí s echem udrží vše v chodu. Zbylých 58 se přesune ke strategické práci: nové produkty, nové trhy, klíčoví zákazníci."
     ]
   ],
   "of_depts": [
-    "Vývoj softwaru",
-    "Výroba",
-    "Back office",
-    "Design",
-    "Marketing",
-    "Obchod",
-    "Zákaznická podpora",
-    "Vedoucí týmů",
-    "Projektové řízení",
-    "Management"
+    "vývoj softwaru",
+    "výroba",
+    "back office",
+    "design",
+    "marketing",
+    "obchod",
+    "zákaznická podpora",
+    "vedoucí týmů",
+    "projektové řízení",
+    "management"
   ],
   "of_leg": [
     "drží každodenní provoz",
     "přechází ke strategické práci"
   ],
-  "of_note": "Ilustrační model podle našich odhadů. Skutečná čísla závisí na vašich procesech, spočítáme je s vámi.",
+  "of_note": "ilustrační model podle našich odhadů. Skutečná čísla závisí na vašich procesech, spočítáme je s vámi.",
   "of_dec": ",",
   "u_short": "V IT byznysu jsme od roku 1997. Vybudovali jsme a prodali úspěšné IT firmy a dnes provozujeme vlastní skupinu firem. Tam echo vzniklo: potřebovali jsme ho sami.",
   "u_pts": [
     [
-      "Vaše systémy známe",
+      "vaše systémy známe",
       "ABRA, banky, e-shopy, servery."
     ],
     [
       "AI tam, kde jste",
-      "Hardware stavíme a provozujeme."
+      "hardware stavíme a provozujeme."
     ],
     [
-      "Bezpečnost je náš obor",
-      "Sítě, firewally, NIS2."
+      "bezpečnost je náš obor",
+      "sítě, firewally, NIS2."
     ],
     [
-      "Používáme ho první",
-      "Každá funkce nejdřív běží v našich firmách."
+      "používáme ho první",
+      "každá funkce nejdřív běží v našich firmách."
     ]
   ],
   "u_since": "v IT byznysu od roku 1997",
@@ -1361,59 +1361,60 @@
   "hm_bub": [
     "U vás",
     "echo brain",
-    "Komerční AI"
+    "komerční AI"
   ],
   "hm_tabs": [
     [
-      "Komerční AI",
-      "Nejrychlejší, nejchytřejší, nejdražší",
-      "Komerční AI.",
+      "komerční AI",
+      "nejrychlejší, nejchytřejší, nejdražší",
+      "komerční AI.",
       "echo brain spravuje vaše požadavky, optimalizuje data a ke zpracování používá komerční AI modely."
     ],
     [
-      "Hybrid",
-      "To nejlepší z obou",
-      "Hybrid.",
+      "hybrid",
+      "to nejlepší z obou",
+      "hybrid.",
       "echo brain spravuje vaše požadavky a optimalizuje data. Běžné úkoly řeší na vlastních lokálních modelech, do komerční AI jdou jen ty složité."
     ],
     [
       "echo cloud",
-      "Bezpečný a výhodný",
+      "bezpečný a výhodný",
       "echo cloud.",
       "echo brain spravuje vaše požadavky, optimalizuje data a vše, jednoduché i složité, zpracuje na vlastních modelech. Do komerční AI nejdou žádná data."
     ],
     [
-      "Lokálně",
-      "Maximální soukromí",
-      "Lokálně.",
+      "lokálně",
+      "maximální soukromí",
+      "lokálně.",
       "echo brain běží celý u vás. Nepotřebuje externí modely, cloud ani připojení k internetu. Vaše data nikdy neopustí vaši firmu ani domov."
     ]
   ],
   "hm_place": [
-    "Vy",
-    "Kancelář",
-    "Chat",
-    "Hlas",
-    "Video"
+    "vy",
+    "kancelář",
+    "chat",
+    "hlas",
+    "video"
   ],
   "hm_brain": [
     "echo brain portal",
-    "Komunikace",
-    "Hierarchická paměť",
-    "Reporting",
-    "Lokální základní modely",
-    "Lokální základní i pokročilé modely"
+    "komunikace",
+    "hierarchická paměť",
+    "reporting",
+    "lokální základní modely",
+    "lokální základní i pokročilé modely"
   ],
   "hm_ai": [
     "Claude",
     "GPT",
     "Grok",
-    "Gemini a další"
+    "Gemini",
+    "+ další"
   ],
   "hm_nodata": "sem data nejdou",
   "hm_onsite": "echo brain",
-  "s_own_t": "Vlastní crew. Vlastní skilly.",
-  "s_own_p": "Nadefinujte si vlastní členy crew a každému přidělte skilly, které potřebuje, ze sady skillů echa.",
+  "s_own_t": "vlastní crew. Vlastní skilly.",
+  "s_own_p": "nadefinujte si vlastní členy crew a každému přidělte skilly, které potřebuje, ze sady skillů echa.",
   "s_skills": [
     "fakturace",
     "párování plateb",
