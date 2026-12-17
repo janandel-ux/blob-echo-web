@@ -4,7 +4,7 @@ import { c, fmt, head } from '../composables/useCopy.js'
 </script>
 
 <template>
-  <section id="day" style="padding-top:40px">
+  <section id="day">
     <div class="wrap day">
       <div class="daystick">
         <span class="pill" v-reveal>{{ c.d_pill }}</span>

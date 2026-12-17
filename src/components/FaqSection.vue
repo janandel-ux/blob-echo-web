@@ -4,7 +4,7 @@ import { openDemo } from '../composables/useDemo.js'
 </script>
 
 <template>
-  <section id="faq" style="padding-top:30px">
+  <section id="faq">
     <div class="wrap faqwrap">
       <div class="faqhead">
         <span class="pill" v-reveal>{{ c.q_pill }}</span>

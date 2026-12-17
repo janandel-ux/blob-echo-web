@@ -23,7 +23,7 @@ onUnmounted(() => clearInterval(timer))
 </script>
 
 <template>
-  <section id="setup" style="padding-top:20px">
+  <section id="setup">
     <div class="wrap">
       <div class="center">
         <span class="pill" v-reveal>{{ c.s_pill }}</span>

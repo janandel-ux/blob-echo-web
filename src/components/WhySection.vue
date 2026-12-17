@@ -5,7 +5,7 @@ const MK = { y: ['y', '✓'], p: ['p', '~'], n: ['n', '–'] }
 </script>
 
 <template>
-  <section id="why" style="padding-top:40px">
+  <section id="why" class="band">
     <div class="wrap">
       <div class="center">
         <span class="pill" v-reveal>{{ c.w_pill }}</span>

@@ -12,7 +12,7 @@ onMounted(() => onceVisible(stack.value, () => {
 </script>
 
 <template>
-  <section>
+  <section class="band">
     <div class="wrap split">
       <div>
         <span class="pill" v-reveal>{{ c.p_pill }}</span>

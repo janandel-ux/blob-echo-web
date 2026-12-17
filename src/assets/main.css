@@ -359,3 +359,11 @@ footer .logo{font-size:18px}
 button.lang{cursor:pointer;font-family:var(--body)}
 .x{color:var(--ink)}
 .mode.team p{color:#c1cbd6}
+
+/* Rytmus stránky: bílé pruhy přes celou šířku střídají krémové pozadí */
+section{padding:76px 0}
+.band{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.band .task,.band .wc:not(.big),.band .seal-card,.band .diff,.band .logos span:not(.more),.band details.cmpbox,.band .pill{background:var(--paper)}
+.band #cmpRows .cmp-row:nth-child(odd){background:var(--white)}
+.marquee{padding-bottom:28px}
+@media(max-width:900px){section{padding:60px 0}}
