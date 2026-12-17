@@ -1073,3 +1073,13 @@ footer .wm{color:var(--ink)}
 .of-seats{grid-template-columns:repeat(5,22px);gap:5px}
 .of-seats.wide{grid-template-columns:repeat(10,22px)}
 @media(max-width:900px){.of-seats{grid-template-columns:repeat(5,20px);gap:4px}.of-seats.wide{grid-template-columns:repeat(10,20px)}}
+
+/* v21: „o nás“ tmavě – váha pro „we are not a start-up“ */
+.us-dark{margin-top:8px!important;margin-bottom:8px!important}
+.us-dark .blobcard{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);backdrop-filter:blur(6px)}
+.us-dark .blobcard .orb{opacity:.9}
+.us-dark .diff{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.1);color:#fff}
+.us-dark .diff b{color:#fff}
+.us-dark .diff p{color:#c1cbd6}
+.us-dark .diff .ico{background:rgba(255,255,255,.08);color:var(--amber)}
+.us-dark h2{color:#fff}

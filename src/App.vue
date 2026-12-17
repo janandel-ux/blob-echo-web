@@ -35,10 +35,10 @@ import { locale } from './composables/useCopy.js'
     <PocketSection />
     <HowSection />
     <WhySection />
-    <SafeSection />
     <ComplianceSection />
-    <AboutSection />
+    <SafeSection />
     <FaqSection />
+    <AboutSection />
     <CtaSection />
   </main>
   <DemoModal />

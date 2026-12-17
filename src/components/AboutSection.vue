@@ -4,7 +4,7 @@ import { c, fmt, head } from '../composables/useCopy.js'
 </script>
 
 <template>
-  <section id="us" class="band">
+  <section id="us" class="dark us-dark">
     <div class="wrap">
       <span class="pill" v-reveal>{{ c.u_pill }}</span>
       <h2 v-reveal="1" v-html="head(c.u_title)" />
