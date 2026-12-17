@@ -1206,7 +1206,7 @@
   "po_rc_note": "Illustrative figures",
   "hm_pill": "your data stays yours",
   "hm_title": "Your company’s brain lives at your place.",
-  "hm_lead": "Most AI tools send your invoices, contracts and private life to someone else’s cloud. echo can run on hardware in your office, at home or on the ranch. We build that hardware for you and recommend exactly which AI models should run on it, based on what your company and your family need. Nothing leaves unless you decide it should.",
+  "hm_lead": "Most AI tools send your invoices, contracts and private life to someone else’s cloud. Echo can run on hardware in your office, at home or on the ranch. We build that hardware for you and recommend exactly which AI models should run on it, based on what your company and your family need. Nothing leaves unless you decide it should.",
   "hm_in": "at your place",
   "hm_out": "cloud",
   "hm_items": [
@@ -1277,7 +1277,7 @@
     [
       "shield",
       "We look after it",
-      "Updates, monitoring and support. You just use echo."
+      "Updates, monitoring and support. You just use Echo."
     ]
   ],
   "hw_cta": "Find the right setup",
@@ -1356,5 +1356,59 @@
   "u_since": "in the IT business since 1997",
   "f_five": "The 5 most painful processes we take over first",
   "f_more": "+ many more: HR, purchasing, reporting, onboarding…",
-  "menu": "menu"
+  "menu": "menu",
+  "hm_bub": [
+    "Your place",
+    "Echo Brain",
+    "Commercial AI"
+  ],
+  "hm_tabs": [
+    [
+      "Commercial AI",
+      "Fastest, smartest, priciest",
+      "Commercial AI.",
+      "Echo Brain manages your requests, optimizes the data, and uses commercial AI models to process them."
+    ],
+    [
+      "Hybrid",
+      "The best of both",
+      "Hybrid.",
+      "Echo Brain manages your requests and optimizes the data. Everyday tasks run on its own local models; only complex ones go to commercial AI."
+    ],
+    [
+      "Echo Cloud",
+      "Secure and cost-effective",
+      "Echo Cloud.",
+      "Echo Brain manages your requests, optimizes the data, and handles everything, simple or complex, on its own models. No data ever goes to commercial AI."
+    ],
+    [
+      "Local",
+      "Maximum privacy",
+      "Local.",
+      "Echo Brain runs entirely on-site. It needs no external models, no cloud, and no internet connection. Your data never leaves your place."
+    ]
+  ],
+  "hm_place": [
+    "You",
+    "Office",
+    "Chatting",
+    "Speaking",
+    "Video"
+  ],
+  "hm_brain": [
+    "Echo Brain Portal",
+    "Communication",
+    "Hierarchical Memory",
+    "Reporting",
+    "Local Basic Models",
+    "Local Basic & Advanced Models"
+  ],
+  "hm_ai": [
+    "Claude",
+    "GPT",
+    "Grok",
+    "Gemini & more"
+  ],
+  "hm_nodata": "no data goes here",
+  "hm_onsite": "Echo Brain"
 }

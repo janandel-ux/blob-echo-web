@@ -1,34 +1,31 @@
 <script setup>
-// Samostatný příběh: data zůstávají u vás. Tři varianty provozu (cloud / kombinace / jen u vás)
-// se schématem, kde se ukazuje, co je u vás doma a co v cloudu. Pod tím: postavíme vám HW.
+// Data zůstávají u vás: čtyři varianty provozu (Commercial AI / Hybrid / Echo Cloud / Local).
+// Diagram: tři bubliny YOUR PLACE · ECHO BRAIN · COMMERCIAL AI a animovaný tok dat mezi nimi.
+// Bublina, kam data nejdou, zůstane na místě ztlumená. Pod tím: postavíme vám HW.
 import { ref, computed, onMounted, onUnmounted } from 'vue'
 import Icon from './Icon.vue'
-import Wordmark from './Wordmark.vue'
-import { c, fmt, head } from '../composables/useCopy.js'
+import { c, fmtK, headK, head, fmt } from '../composables/useCopy.js'
 import { openDemo } from '../composables/useDemo.js'
 
-const MODES = ['cloud', 'hybrid', 'local']
+const MODES = ['commercial', 'hybrid', 'cloud', 'local']
 const mode = ref('local')
-const m = computed(() => c.value.hm_modes[MODES.indexOf(mode.value)])
+const mi = computed(() => MODES.indexOf(mode.value))
+const m = computed(() => c.value.hm_tabs[mi.value])
 
-// kde je který prvek schématu: 'in' = u vás, 'out' = v cloudu
-const PLACE = {
-  cloud: { you: 'in', echo: 'out', data: 'out', models: 'out' },
-  hybrid: { you: 'in', echo: 'in', data: 'in', models: 'out' },
-  local: { you: 'in', echo: 'in', data: 'in', models: 'in' },
+// co je v které bublině (indexy do c.hm_brain), které bubliny jsou ztlumené a kde teče tok
+const CFG = {
+  commercial: { brain: [0, 1, 2, 3], dimBrain: false, dimAi: false, l1: true, l2: true },
+  hybrid: { brain: [0, 1, 2, 4], dimBrain: false, dimAi: false, l1: true, l2: true },
+  cloud: { brain: [0, 1, 2, 5], dimBrain: false, dimAi: true, l1: true, l2: false, lock: true },
+  local: { brain: [], dimBrain: true, dimAi: true, l1: false, l2: false, onsite: true },
 }
-const ITEMS = [['you', 'users'], ['echo', 'cpu'], ['data', 'file'], ['models', 'sparkle']]
-const slotOf = (key) => {
-  const side = PLACE[mode.value][key]
-  const same = ITEMS.filter(([k]) => PLACE[mode.value][k] === side).map(([k]) => k)
-  return { side, i: same.indexOf(key), n: same.length }
-}
+const cfg = computed(() => CFG[mode.value])
+const PLACE_ICONS = ['users', 'bank', 'chat', 'mic', 'video']
 
-// dokud uživatel neklikne, varianty se samy pomalu střídají
 let timer, touched = false
 const pick = (k) => { touched = true; clearInterval(timer); mode.value = k }
 onMounted(() => {
-  timer = setInterval(() => { if (!touched) mode.value = MODES[(MODES.indexOf(mode.value) + 1) % 3] }, 5200)
+  timer = setInterval(() => { if (!touched) mode.value = MODES[(mi.value + 1) % MODES.length] }, 5600)
 })
 onUnmounted(() => clearInterval(timer))
 </script>
@@ -39,42 +36,76 @@ onUnmounted(() => clearInterval(timer))
       <div class="center">
         <span class="pill" v-reveal><Icon name="lock" raw /> {{ c.hm_pill }}</span>
         <h2 v-reveal="1" v-html="head(c.hm_title)" />
-        <p class="lead" v-reveal="2" v-html="fmt(c.hm_lead)" />
+        <p class="lead" v-reveal="2" v-html="fmtK(c.hm_lead)" />
       </div>
 
-      <div class="hm" v-reveal>
-        <div class="hm-tabs" role="tablist">
+      <div class="hm eb" v-reveal>
+        <div class="hm-tabs eb-tabs" role="tablist">
           <button
             v-for="(k, i) in MODES" :key="k" role="tab" :aria-selected="mode === k" :class="{ on: mode === k }"
             @click="pick(k)"
           >
-            <b>{{ c.hm_modes[i][0] }}</b><small>{{ c.hm_modes[i][1] }}</small>
+            <b>{{ c.hm_tabs[i][0] }}</b><small>{{ c.hm_tabs[i][1] }}</small>
           </button>
         </div>
 
-        <div class="hm-body">
-          <!-- schéma: vlevo „u vás“, vpravo „cloud“ -->
-          <div class="hm-map" :class="'m-' + mode" aria-hidden="true">
-            <div class="zone z-in"><span class="z-tag"><Icon name="key" raw /> {{ c.hm_in }}</span></div>
-            <div class="zone z-out"><span class="z-tag"><Icon name="cloud" raw /> {{ c.hm_out }}</span></div>
-            <div class="hm-link"><span>{{ m[4] }}</span></div>
-            <div
-              v-for="([k, ic], j) in ITEMS" :key="k" class="hm-item" :class="['it-' + k, slotOf(k).side]"
-              :style="{ '--i': slotOf(k).i, '--n': slotOf(k).n }"
-            >
-              <span class="hm-ico"><Icon :name="ic" raw /></span>
-              <span v-if="k === 'echo'"><Wordmark size="15px" /></span>
-              <span v-else>{{ c.hm_items[j === 0 ? 2 : j - 2] }}</span>
+        <div class="eb-body">
+          <!-- diagram: YOUR PLACE · ECHO BRAIN · COMMERCIAL AI -->
+          <div class="eb-map" :class="'m-' + mode" aria-hidden="true">
+            <!-- YOUR PLACE -->
+            <div class="eb-bub place" :class="{ fort: cfg.onsite }">
+              <span class="eb-tag"><Icon :name="cfg.onsite ? 'shield' : 'key'" raw /> {{ c.hm_bub[0] }}</span>
+              <ul>
+                <li v-for="(t, i) in c.hm_place" :key="t"><Icon :name="PLACE_ICONS[i]" raw />{{ t }}</li>
+              </ul>
+              <Transition name="eb-pop">
+                <div v-if="cfg.onsite" class="eb-nest">
+                  <span class="eb-flow v"><i /><i /><i /></span>
+                  <div class="eb-inner">
+                    <b><Icon name="cpu" raw /> {{ c.hm_onsite }}</b>
+                    <span>{{ c.hm_brain[5] }}</span>
+                  </div>
+                </div>
+              </Transition>
+            </div>
+
+            <!-- tok 1 -->
+            <div class="eb-link" :class="{ off: !cfg.l1 }">
+              <span class="eb-flow"><i /><i /><i /></span>
+              <span class="eb-flow back"><i /><i /><i /></span>
+            </div>
+
+            <!-- ECHO BRAIN -->
+            <div class="eb-bub brain" :class="{ dim: cfg.dimBrain }">
+              <span class="eb-tag"><Icon name="cpu" raw /> {{ c.hm_bub[1] }}</span>
+              <TransitionGroup tag="ul" name="eb-li">
+                <li v-for="j in cfg.brain" :key="j" :class="{ model: j >= 4 }">{{ c.hm_brain[j] }}</li>
+              </TransitionGroup>
+              <small v-if="cfg.dimBrain" class="eb-none">{{ c.hm_nodata }}</small>
+            </div>
+
+            <!-- tok 2 -->
+            <div class="eb-link" :class="{ off: !cfg.l2, lock: cfg.lock }">
+              <span class="eb-flow"><i /><i /><i /></span>
+              <span class="eb-flow back"><i /><i /><i /></span>
+              <span v-if="cfg.lock" class="eb-lock"><Icon name="lock" raw /></span>
+            </div>
+
+            <!-- COMMERCIAL AI -->
+            <div class="eb-bub ai" :class="{ dim: cfg.dimAi }">
+              <span class="eb-tag"><Icon name="cloud" raw /> {{ c.hm_bub[2] }}</span>
+              <TransitionGroup tag="ul" name="eb-li">
+                <template v-if="!cfg.dimAi"><li v-for="t in c.hm_ai" :key="t">{{ t }}</li></template>
+              </TransitionGroup>
+              <small v-if="cfg.dimAi" class="eb-none">{{ c.hm_nodata }}</small>
             </div>
           </div>
 
-          <!-- popis zvolené varianty -->
+          <!-- vysvětlení -->
           <Transition name="capfade" mode="out-in">
-            <div :key="mode" class="hm-text">
-              <h3 v-html="head(m[2])" />
-              <p v-html="fmt(m[3])" />
-              <ul><li v-for="t in m[5]" :key="t"><span class="sc-check">✓</span><span v-html="fmt(t)" /></li></ul>
-              <div class="hm-for"><small>{{ c.hm_for }}</small> {{ m[6] }}</div>
+            <div :key="mode" class="eb-text">
+              <h3 v-html="headK(m[2])" />
+              <p v-html="fmtK(m[3])" />
             </div>
           </Transition>
         </div>
@@ -84,12 +115,12 @@ onUnmounted(() => clearInterval(timer))
       <div id="start" class="hw">
         <div class="hw-head" v-reveal>
           <h3 v-html="head(c.hw_title)" />
-          <p v-html="fmt(c.hw_lead)" />
+          <p v-html="fmtK(c.hw_lead)" />
         </div>
         <ol class="hw-steps">
           <li v-for="([ic, t, d], i) in c.hw_steps" :key="t" v-reveal="i || undefined">
             <span class="hw-n">{{ i + 1 }}</span><Icon :name="ic" lite />
-            <b v-html="head(t)" /><p v-html="fmt(d)" />
+            <b v-html="head(t)" /><p v-html="fmtK(d)" />
           </li>
         </ol>
         <div class="hw-around" v-reveal>
