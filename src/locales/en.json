@@ -1359,7 +1359,7 @@
   "menu": "menu",
   "hm_bub": [
     "Your place",
-    "echo Brain",
+    "echo brain",
     "Commercial AI"
   ],
   "hm_tabs": [
@@ -1367,25 +1367,25 @@
       "Commercial AI",
       "Fastest, smartest, priciest",
       "Commercial AI.",
-      "echo Brain manages your requests, optimizes the data, and uses commercial AI models to process them."
+      "echo brain manages your requests, optimizes the data, and uses commercial AI models to process them."
     ],
     [
       "Hybrid",
       "The best of both",
       "Hybrid.",
-      "echo Brain manages your requests and optimizes the data. Everyday tasks run on its own local models; only complex ones go to commercial AI."
+      "echo brain manages your requests and optimizes the data. Everyday tasks run on its own local models; only complex ones go to commercial AI."
     ],
     [
-      "echo Cloud",
+      "echo cloud",
       "Secure and cost-effective",
-      "echo Cloud.",
-      "echo Brain manages your requests, optimizes the data, and handles everything, simple or complex, on its own models. No data ever goes to commercial AI."
+      "echo cloud.",
+      "echo brain manages your requests, optimizes the data, and handles everything, simple or complex, on its own models. No data ever goes to commercial AI."
     ],
     [
       "Local",
       "Maximum privacy",
       "Local.",
-      "echo Brain runs entirely on-site. It needs no external models, no cloud, and no internet connection. Your data never leaves your place."
+      "echo brain runs entirely on-site. It needs no external models, no cloud, and no internet connection. Your data never leaves your place."
     ]
   ],
   "hm_place": [
@@ -1396,7 +1396,7 @@
     "Video"
   ],
   "hm_brain": [
-    "echo Brain Portal",
+    "echo brain portal",
     "Communication",
     "Hierarchical Memory",
     "Reporting",
@@ -1410,5 +1410,5 @@
     "Gemini & more"
   ],
   "hm_nodata": "no data goes here",
-  "hm_onsite": "echo Brain"
+  "hm_onsite": "echo brain"
 }

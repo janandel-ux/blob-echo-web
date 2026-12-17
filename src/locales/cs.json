@@ -1359,7 +1359,7 @@
   "menu": "menu",
   "hm_bub": [
     "U vás",
-    "echo Brain",
+    "echo brain",
     "Komerční AI"
   ],
   "hm_tabs": [
@@ -1367,25 +1367,25 @@
       "Komerční AI",
       "Nejrychlejší, nejchytřejší, nejdražší",
       "Komerční AI.",
-      "echo Brain spravuje vaše požadavky, optimalizuje data a ke zpracování používá komerční AI modely."
+      "echo brain spravuje vaše požadavky, optimalizuje data a ke zpracování používá komerční AI modely."
     ],
     [
       "Hybrid",
       "To nejlepší z obou",
       "Hybrid.",
-      "echo Brain spravuje vaše požadavky a optimalizuje data. Běžné úkoly řeší na vlastních lokálních modelech, do komerční AI jdou jen ty složité."
+      "echo brain spravuje vaše požadavky a optimalizuje data. Běžné úkoly řeší na vlastních lokálních modelech, do komerční AI jdou jen ty složité."
     ],
     [
-      "echo Cloud",
+      "echo cloud",
       "Bezpečný a výhodný",
-      "echo Cloud.",
-      "echo Brain spravuje vaše požadavky, optimalizuje data a vše, jednoduché i složité, zpracuje na vlastních modelech. Do komerční AI nejdou žádná data."
+      "echo cloud.",
+      "echo brain spravuje vaše požadavky, optimalizuje data a vše, jednoduché i složité, zpracuje na vlastních modelech. Do komerční AI nejdou žádná data."
     ],
     [
       "Lokálně",
       "Maximální soukromí",
       "Lokálně.",
-      "echo Brain běží celý u vás. Nepotřebuje externí modely, cloud ani připojení k internetu. Vaše data nikdy neopustí vaši firmu ani domov."
+      "echo brain běží celý u vás. Nepotřebuje externí modely, cloud ani připojení k internetu. Vaše data nikdy neopustí vaši firmu ani domov."
     ]
   ],
   "hm_place": [
@@ -1396,7 +1396,7 @@
     "Video"
   ],
   "hm_brain": [
-    "echo Brain Portal",
+    "echo brain portal",
     "Komunikace",
     "Hierarchická paměť",
     "Reporting",
@@ -1410,5 +1410,5 @@
     "Gemini a další"
   ],
   "hm_nodata": "sem data nejdou",
-  "hm_onsite": "echo Brain"
+  "hm_onsite": "echo brain"
 }
