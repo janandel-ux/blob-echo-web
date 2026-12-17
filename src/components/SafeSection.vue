@@ -5,6 +5,7 @@ import { c, fmt, head } from '../composables/useCopy.js'
 
 <template>
   <section id="safe" class="dark">
+    <span class="dark-wm" aria-hidden="true">echo<span class="wm-dot" /></span>
     <div class="wrap" style="position:relative">
       <span class="pill" v-reveal>{{ c.sf_pill }}</span>
       <h2 v-reveal="1" v-html="head(c.sf_title)" />

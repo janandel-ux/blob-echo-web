@@ -3,8 +3,8 @@
   "lang_label": "EN",
   "close": "Close",
   "by": "by blob.team",
-  "n_setup": "One or a team",
-  "n_how": "How it works",
+  "n_setup": "crew",
+  "n_how": "inside echo",
   "n_why": "Why echo",
   "n_safe": "Safety",
   "n_start": "Getting started",
@@ -13,7 +13,7 @@
   "demo_arrow": "Book a demo →",
   "h_pill": "AI employees for growing companies",
   "h_title": "The AI employee you can trust with <span class=\"hl\">the keys.</span>",
-  "h_lead": "echo doesn't just chat. It does the work: pays the invoices, books the garage, fixes the bug, and asks you before anything risky. One echo for the whole company, or a team from marketing to code. In our cloud, or entirely in your office.",
+  "h_lead": "echo doesn't just chat. It does the work: pays the invoices, books the garage, fixes the bug, and asks you before anything risky. One echo for the whole company, or the whole crew from marketing to code. In our cloud, or entirely in your office.",
   "h_cta2": "See how it works",
   "proof": [
     "Does the work, not just the talk",
@@ -92,15 +92,15 @@
   ],
   "t_done": "echo · done",
   "t_needs": "echo · needs you",
-  "s_pill": "Your setup",
-  "s_title": "One echo for everything.<br>Or a whole team.",
-  "s_lead": "A small company gets one echo that learns how everything works. A bigger one gets a team, each echo an expert in its own field.",
-  "s_solo_k": "for smaller companies",
+  "s_pill": "echo solo & echo crew",
+  "s_title": "One echo for everything.<br>Or the whole crew.",
+  "s_lead": "Smaller company? echo solo learns how everything works and looks after all of it. Growing fast? Bring in the echo crew, a specialist for every part of the business.",
+  "s_solo_k": "echo solo · for smaller companies",
   "s_solo_t": "Like the receptionist who's been there forever.",
   "s_solo_p": "Every company has that one person who knows everything: who cleans on Tuesday, when the coffee runs out, which invoices are due and where the spare key is. One echo becomes exactly that. Just ask.",
-  "s_team_k": "for growing teams",
-  "s_team_t": "A team of echos, from marketing to code.",
-  "s_team_p": "Each echo has its own job and its own limits. They hand work to each other, and to your people when it matters.",
+  "s_team_k": "echo crew · for growing teams",
+  "s_team_t": "The echo crew, from marketing to code.",
+  "s_team_p": "Every member of the crew has its own job and its own limits. They hand work to each other, and to your people when it matters.",
   "qa": [
     [
       "Who's cleaning this week?",
@@ -397,7 +397,7 @@
     [
       "",
       "It runs the whole company.",
-      "One echo for a small company, from the cleaning rota to the invoices. A team for a bigger one, from marketing to code.",
+      "echo solo for a small company, from the cleaning rota to the invoices. The echo crew for a bigger one, from marketing to code.",
       "Others sell one role or one tool at a time."
     ],
     [
@@ -453,7 +453,7 @@
       "y"
     ],
     [
-      "One for everything, or a team",
+      "Solo for everything, or a crew",
       "From cleaning rota to code",
       "n",
       "p",
@@ -800,8 +800,8 @@
       "An AI employee that works inside your company's systems: email, calendar, accounting, bank and code. It finishes whole processes and asks a person whenever something needs a decision."
     ],
     [
-      "One echo or several?",
-      "Smaller companies usually start with one echo that knows everything. As you grow, you add echos for marketing, sales, finance or development, each with its own job and limits."
+      "echo solo or the echo crew?",
+      "Smaller companies usually start with echo solo, which knows everything. As you grow, you bring in the echo crew: specialists for marketing, sales, finance or development, each with its own job and limits."
     ],
     [
       "Will echo replace my people?",
@@ -897,5 +897,75 @@
   "ck_policy": "Privacy policy",
   "ck_policy_href": "#privacy",
   "ck_footer": "Cookie settings",
-  "w_cmp_hint": "7 points side by side · click to open"
+  "w_cmp_hint": "7 points side by side · click to open",
+  "po_pill": "echo in your pocket",
+  "po_title": "You approve from your phone.<br>echo does the rest.",
+  "po_lead": "No new system to learn. echo messages you when it needs you, and you answer with one tap. On your phone or your computer.",
+  "po_cap": [
+    "echo speaks up",
+    "You decide",
+    "A receipt every month"
+  ],
+  "po_time": "7:30",
+  "po_date": "Monday, 16 March",
+  "po_n": [
+    [
+      "Invoices",
+      "12 invoices ready to pay. 2 don't match the order.",
+      "now"
+    ],
+    [
+      "Fleet",
+      "The van's inspection is booked for Tuesday.",
+      "8 min"
+    ],
+    [
+      "Contracts",
+      "Your electricity price ends in April. I found a cheaper offer.",
+      "1 h"
+    ]
+  ],
+  "po_ap_t": "Needs your OK",
+  "po_ap_sup": "Alfa Ltd.",
+  "po_ap_inv": "Invoice 2026-118",
+  "po_ap_amt": "48,200 CZK",
+  "po_ap_warn": "18% more than the order",
+  "po_ap_rows": [
+    [
+      "Order",
+      "40,850 CZK"
+    ],
+    [
+      "Due",
+      "24 March"
+    ],
+    [
+      "Account",
+      "verified"
+    ]
+  ],
+  "po_ap_ok": "Approve",
+  "po_ap_no": "Send back",
+  "po_ap_done": "Approved by Jana · 7:42",
+  "po_rc_t": "Your March receipt",
+  "po_rc_rows": [
+    [
+      "Invoices handled",
+      "[--]"
+    ],
+    [
+      "Hours saved",
+      "[--]"
+    ],
+    [
+      "Mistakes caught",
+      "[--]"
+    ],
+    [
+      "Payments approved",
+      "[--]"
+    ]
+  ],
+  "po_rc_paid": "echo paid for itself",
+  "h_phone_head": "Today"
 }

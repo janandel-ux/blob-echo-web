@@ -1,22 +1,20 @@
 <script setup>
 import { ref, onMounted, onUnmounted } from 'vue'
+import PhoneMock from './PhoneMock.vue'
+import Wordmark from './Wordmark.vue'
 import { c, fmt, head } from '../composables/useCopy.js'
 import { openDemo } from '../composables/useDemo.js'
 
-// Tři bubliny se zprávami od echa se postupně střídají.
-const slots = ref([0, 1, 2])
-const hidden = ref(-1)
-let next = 3, timer
-onMounted(() => {
-  timer = setInterval(() => {
-    const i = next % 3
-    hidden.value = i
-    setTimeout(() => { slots.value[i] = next % c.value.msg.length; hidden.value = -1; next++ }, 500)
-  }, 3000)
-})
+// V telefonu přibývají zprávy od echa; nahoře vždy ta nejnovější.
+const feed = ref([])
+let n = 0, uid = 0, timer
+function push() {
+  const m = c.value.msg[n++ % c.value.msg.length]
+  feed.value.unshift({ id: uid++, m })
+  if (feed.value.length > 4) feed.value.pop()
+}
+onMounted(() => { push(); push(); push(); timer = setInterval(push, 3200) })
 onUnmounted(() => clearInterval(timer))
-
-const pos = ['top:10px;left:0', 'top:160px;right:0;animation-delay:-2s', 'bottom:10px;left:30px;animation-delay:-4s']
 </script>
 
 <template>
@@ -34,11 +32,18 @@ const pos = ['top:10px;left:0', 'top:160px;right:0;animation-delay:-2s', 'bottom
       </div>
       <div class="stage">
         <div class="ring" /><div class="ring" style="animation-delay:1.3s" /><div class="ring" style="animation-delay:2.6s" />
-        <div class="blob" />
-        <div v-for="(m, i) in slots" :key="i" class="bubble" :class="{ hide: hidden === i }" :style="pos[i]">
-          <small><i />echo · {{ c.msg[m][0] }}</small>{{ c.msg[m][1] }}
-          <div v-if="c.msg[m][2]" class="acts"><span class="y">{{ c.yes }}</span><span>{{ c.notnow }}</span></div>
-        </div>
+        <div class="blob hero-blob" />
+        <PhoneMock class="hero-phone" time="9:41">
+          <div class="app-head"><Wordmark size="20px" /><span>{{ c.h_phone_head }}</span></div>
+          <TransitionGroup name="feed" tag="div" class="feed">
+            <div v-for="f in feed" :key="f.id" class="msg">
+              <small><Wordmark size="11px" /> · {{ f.m[0] }}</small>
+              <p>{{ f.m[1] }}</p>
+              <div v-if="f.m[2]" class="acts"><span class="y">{{ c.yes }}</span><span>{{ c.notnow }}</span></div>
+            </div>
+          </TransitionGroup>
+        </PhoneMock>
+        <div class="float-ok"><span class="ok-dot">✓</span><span>{{ c.done[0] }}</span></div>
       </div>
     </div>
   </section>

@@ -3,7 +3,7 @@ import Logo from './Logo.vue'
 import { c, locale, setLocale } from '../composables/useCopy.js'
 import { openDemo } from '../composables/useDemo.js'
 
-const links = [['#setup', 'n_setup'], ['#how', 'n_how'], ['#why', 'n_why'], ['#safe', 'n_safe'], ['#start', 'n_start'], ['#us', 'n_us']]
+const links = [['#setup', 'n_setup'], ['#how', 'n_how'], ['#start', 'n_start'], ['#safe', 'n_safe'], ['#us', 'n_us']]
 const other = () => (locale.value === 'cs' ? 'en' : 'cs')
 </script>
 

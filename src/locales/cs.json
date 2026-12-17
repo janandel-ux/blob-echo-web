@@ -3,8 +3,8 @@
   "lang_label": "CZ",
   "close": "Zavřít",
   "by": "od blob.team",
-  "n_setup": "Jedno, nebo tým",
-  "n_how": "Jak to funguje",
+  "n_setup": "crew",
+  "n_how": "inside echo",
   "n_why": "Proč echo",
   "n_safe": "Bezpečnost",
   "n_start": "Jak začít",
@@ -13,7 +13,7 @@
   "demo_arrow": "Domluvit ukázku →",
   "h_pill": "AI zaměstnanci pro rostoucí firmy",
   "h_title": "AI zaměstnanec, kterému svěříte <span class=\"hl\">klíče od firmy.</span>",
-  "h_lead": "echo si jen nepovídá. Dělá práci: zaplatí faktury, objedná servis, opraví chybu v kódu a před čímkoli riskantním se zeptá. Jedno echo na celou firmu, nebo tým od marketingu po programování. V našem cloudu, nebo celé u vás v kanceláři.",
+  "h_lead": "echo si jen nepovídá. Dělá práci: zaplatí faktury, objedná servis, opraví chybu v kódu a před čímkoli riskantním se zeptá. Jedno echo na celou firmu, nebo celá crew od marketingu po programování. V našem cloudu, nebo celé u vás v kanceláři.",
   "h_cta2": "Jak to funguje",
   "proof": [
     "Práci udělá, nejen poradí",
@@ -92,15 +92,15 @@
   ],
   "t_done": "echo · hotovo",
   "t_needs": "echo · potřebuje vás",
-  "s_pill": "Jak to nastavit",
-  "s_title": "Jedno echo na všechno.<br>Nebo celý tým.",
-  "s_lead": "Menší firma dostane jedno echo, které se naučí, jak všechno funguje. Větší firma dostane tým, každé echo odborníkem na svůj obor.",
-  "s_solo_k": "pro menší firmy",
+  "s_pill": "echo solo a echo crew",
+  "s_title": "Jedno echo na všechno.<br>Nebo celá crew.",
+  "s_lead": "Menší firma? echo solo se naučí, jak všechno funguje, a postará se o to. Rostete? Přizvěte echo crew, specialistu na každou část firmy.",
+  "s_solo_k": "echo solo · pro menší firmy",
   "s_solo_t": "Jako recepční, která ve firmě je odjakživa.",
   "s_solo_p": "Každá firma má jednoho člověka, který ví úplně všechno: kdo v úterý uklízí, kdy dojde káva, které faktury jsou splatné a kde je náhradní klíč. Přesně tím se echo stane. Stačí se zeptat.",
-  "s_team_k": "pro rostoucí týmy",
-  "s_team_t": "Tým, od marketingu po kód.",
-  "s_team_p": "Každé echo má svou práci a svá pravidla. Úkoly si předávají mezi sebou, a když jde o něco důležitého, předají je vašim lidem.",
+  "s_team_k": "echo crew · pro rostoucí týmy",
+  "s_team_t": "echo crew, od marketingu po kód.",
+  "s_team_p": "Každý člen crew má svou práci a svá pravidla. Úkoly si předávají mezi sebou, a když jde o něco důležitého, předají je vašim lidem.",
   "qa": [
     [
       "Kdo tento týden uklízí?",
@@ -397,7 +397,7 @@
     [
       "",
       "Zvládne celou firmu.",
-      "Jedno echo pro malou firmu, od rozpisu úklidu po faktury. Tým pro větší, od marketingu po kód.",
+      "echo solo pro malou firmu, od rozpisu úklidu po faktury. echo crew pro větší, od marketingu po kód.",
       "Jiní prodávají jednu roli nebo jeden nástroj."
     ],
     [
@@ -453,7 +453,7 @@
       "y"
     ],
     [
-      "Jedno na všechno, nebo tým",
+      "Solo na všechno, nebo celá crew",
       "Od úklidu po kód",
       "n",
       "p",
@@ -800,8 +800,8 @@
       "AI zaměstnanec, který pracuje přímo ve vašich systémech: e-mailu, kalendáři, účetnictví, bance i kódu. Dotáhne celé procesy a zeptá se člověka, kdykoli je potřeba rozhodnout."
     ],
     [
-      "Jedno echo, nebo víc?",
-      "Menší firmy obvykle začínají s jedním echem, které ví všechno. Jak rostete, přidáte další pro marketing, obchod, finance nebo vývoj, každé s vlastní prací a pravidly."
+      "echo solo, nebo echo crew?",
+      "Menší firmy obvykle začínají s echo solo, které ví všechno. Jak rostete, přizvete echo crew: specialisty na marketing, obchod, finance nebo vývoj, každého s vlastní prací a pravidly."
     ],
     [
       "Nahradí echo moje lidi?",
@@ -897,5 +897,75 @@
   "ck_policy": "Zásady ochrany osobních údajů",
   "ck_policy_href": "#privacy",
   "ck_footer": "Nastavení cookies",
-  "w_cmp_hint": "7 bodů vedle sebe · klikněte pro rozbalení"
+  "w_cmp_hint": "7 bodů vedle sebe · klikněte pro rozbalení",
+  "po_pill": "echo v mobilu",
+  "po_title": "Vy schvalujete z mobilu.<br>echo dělá zbytek.",
+  "po_lead": "Žádný nový systém, který se musíte učit. echo vám napíše, když vás potřebuje, a vy odpovíte jedním klepnutím. Na mobilu i v počítači.",
+  "po_cap": [
+    "echo se ozve",
+    "Vy rozhodnete",
+    "Každý měsíc účtenka"
+  ],
+  "po_time": "7:30",
+  "po_date": "pondělí 16. března",
+  "po_n": [
+    [
+      "Faktury",
+      "12 faktur je připraveno k zaplacení. 2 nesedí s objednávkou.",
+      "teď"
+    ],
+    [
+      "Vozový park",
+      "Dodávka má STK objednanou na úterý.",
+      "8 min"
+    ],
+    [
+      "Smlouvy",
+      "V dubnu končí fixace elektřiny. Mám levnější nabídku.",
+      "1 h"
+    ]
+  ],
+  "po_ap_t": "Ke schválení",
+  "po_ap_sup": "Alfa s.r.o.",
+  "po_ap_inv": "Faktura 2026-118",
+  "po_ap_amt": "48 200 Kč",
+  "po_ap_warn": "o 18 % víc než objednávka",
+  "po_ap_rows": [
+    [
+      "Objednávka",
+      "40 850 Kč"
+    ],
+    [
+      "Splatnost",
+      "24. března"
+    ],
+    [
+      "Účet",
+      "ověřený"
+    ]
+  ],
+  "po_ap_ok": "Schválit",
+  "po_ap_no": "Vrátit",
+  "po_ap_done": "Schválila Jana · 7:42",
+  "po_rc_t": "Vaše účtenka za březen",
+  "po_rc_rows": [
+    [
+      "Zpracované faktury",
+      "[--]"
+    ],
+    [
+      "Ušetřené hodiny",
+      "[--]"
+    ],
+    [
+      "Zachycené chyby",
+      "[--]"
+    ],
+    [
+      "Schválené platby",
+      "[--]"
+    ]
+  ],
+  "po_rc_paid": "echo se zaplatilo",
+  "h_phone_head": "Dnes"
 }
