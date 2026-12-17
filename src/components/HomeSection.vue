@@ -17,7 +17,7 @@ const CFG = {
   commercial: { brain: [0, 1, 2, 3], dimBrain: false, dimAi: false, l1: true, l2: true },
   hybrid: { brain: [0, 1, 2, 4], dimBrain: false, dimAi: false, l1: true, l2: true },
   cloud: { brain: [0, 1, 2, 5], dimBrain: false, dimAi: true, l1: true, l2: false, lock: true },
-  local: { brain: [], dimBrain: true, dimAi: true, l1: false, l2: false, onsite: true },
+  local: { brain: [0, 1, 2, 3], dimBrain: true, dimAi: true, l1: false, l2: false, onsite: true, lock1: true, lock: true },
 }
 const cfg = computed(() => CFG[mode.value])
 const PLACE_ICONS = ['users', 'bank', 'chat', 'mic', 'video']
@@ -70,9 +70,10 @@ onUnmounted(() => clearInterval(timer))
             </div>
 
             <!-- tok 1 -->
-            <div class="eb-link" :class="{ off: !cfg.l1 }">
+            <div class="eb-link l1" :class="{ off: !cfg.l1 }">
               <span class="eb-flow"><i /><i /><i /></span>
               <span class="eb-flow back"><i /><i /><i /></span>
+              <span v-if="cfg.lock1" class="eb-lock"><Icon name="lock" raw /></span>
             </div>
 
             <!-- ECHO BRAIN -->
@@ -85,7 +86,7 @@ onUnmounted(() => clearInterval(timer))
             </div>
 
             <!-- tok 2 -->
-            <div class="eb-link" :class="{ off: !cfg.l2, lock: cfg.lock }">
+            <div class="eb-link l2" :class="{ off: !cfg.l2, lock: cfg.lock }">
               <span class="eb-flow"><i /><i /><i /></span>
               <span class="eb-flow back"><i /><i /><i /></span>
               <span v-if="cfg.lock" class="eb-lock"><Icon name="lock" raw /></span>
@@ -94,9 +95,9 @@ onUnmounted(() => clearInterval(timer))
             <!-- COMMERCIAL AI -->
             <div class="eb-bub ai" :class="{ dim: cfg.dimAi }">
               <span class="eb-tag"><Icon name="cloud" raw /> {{ c.hm_bub[2] }}</span>
-              <TransitionGroup tag="ul" name="eb-li">
-                <template v-if="!cfg.dimAi"><li v-for="t in c.hm_ai" :key="t">{{ t }}</li></template>
-              </TransitionGroup>
+              <ul>
+                <li v-for="t in c.hm_ai" :key="t">{{ t }}</li>
+              </ul>
               <small v-if="cfg.dimAi" class="eb-none">{{ c.hm_nodata }}</small>
             </div>
           </div>

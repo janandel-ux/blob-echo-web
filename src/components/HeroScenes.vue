@@ -13,7 +13,7 @@ const DURATION = 12000
 const POS = {
   office: { x: 71, y: 24 }, // vpravo od telefonu v ruce
   meeting: { x: 40.6, y: 24, pin: [48.4, 61] }, // panel porady mezi hlavami, „echo listening“ nad zařízením na stole
-  field: { x: 41.5, y: 33 }, // vlevo od telefonu u dodávky
+  field: { x: 41.5, y: 24 }, // vlevo od telefonu u dodávky
   home: { x: 72, y: 17 }, // nad tabletem
 }
 

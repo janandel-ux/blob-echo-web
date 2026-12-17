@@ -50,6 +50,11 @@ onUnmounted(() => clearInterval(timer))
           <div class="crew">
             <div v-for="[icon, name, what] in c.crew" :key="name"><Icon :name="icon" lite /><span><b>{{ name }}</b><span>{{ what }}</span></span></div>
           </div>
+          <div class="own">
+            <b v-html="head(c.s_own_t)" />
+            <p v-html="fmt(c.s_own_p)" />
+            <div class="skills"><span v-for="k in c.s_skills" :key="k" :class="{ add: k.startsWith('+') }">{{ k }}</span></div>
+          </div>
         </div>
       </div>
     </div>

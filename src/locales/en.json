@@ -94,7 +94,7 @@
   "t_needs": "echo · needs you",
   "s_pill": "echo solo & echo crew",
   "s_title": "One echo for everything.<br>Or the whole crew.",
-  "s_lead": "Smaller company? echo solo learns how everything works and looks after all of it. Growing fast? Bring in the echo crew, a specialist for every part of the business.",
+  "s_lead": "Smaller company? echo solo learns how everything works and looks after all of it. Growing fast? Bring in the echo crew, a specialist for every part of the business. Or define your own crew members and pick their skills.",
   "s_solo_k": "echo solo · for smaller companies",
   "s_solo_t": "Like the receptionist who's been there forever.",
   "s_solo_p": "Every company has that one person who knows everything: who cleans on Tuesday, when the coffee runs out, which invoices are due and where the spare key is. One echo becomes exactly that. Just ask.",
@@ -1294,7 +1294,7 @@
   "q_open": "“",
   "q_close": "”",
   "of_pill": "echo takes the routine",
-  "of_title": "All the routine goes to echo.<br>You choose what your people do.",
+  "of_title": "Let echo take the routine.<br>Your people get time for what matters.",
   "of_lead": "Invoices, reports, follow-ups, tickets, data entry: in a typical company most of the week is repetitive work. echo takes it over. Then it’s your call: the same team gets far more done, or part of it moves to the work that grows the business.",
   "of_modes": [
     [
@@ -1410,5 +1410,16 @@
     "Gemini & more"
   ],
   "hm_nodata": "no data goes here",
-  "hm_onsite": "echo brain"
+  "hm_onsite": "echo brain",
+  "s_own_t": "Your own crew. Your own skills.",
+  "s_own_p": "Define your own crew members and give each one the skills they need from the echo skill set.",
+  "s_skills": [
+    "invoicing",
+    "bank matching",
+    "meeting notes",
+    "customer replies",
+    "code review",
+    "reporting",
+    "+ your own skill"
+  ]
 }

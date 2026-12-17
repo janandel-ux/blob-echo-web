@@ -94,7 +94,7 @@
   "t_needs": "echo · potřebuje vás",
   "s_pill": "echo solo a echo crew",
   "s_title": "Jedno echo na všechno.<br>Nebo celá crew.",
-  "s_lead": "Menší firma? echo solo se naučí, jak všechno funguje, a postará se o to. Rostete? Přizvěte echo crew, specialistu na každou část firmy.",
+  "s_lead": "Menší firma? echo solo se naučí, jak všechno funguje, a postará se o to. Rostete? Přizvěte echo crew, specialistu na každou část firmy. Nebo si nadefinujte vlastní členy crew a vyberte jim skilly.",
   "s_solo_k": "echo solo · pro menší firmy",
   "s_solo_t": "Jako recepční, která ve firmě je odjakživa.",
   "s_solo_p": "Každá firma má jednoho člověka, který ví úplně všechno: kdo v úterý uklízí, kdy dojde káva, které faktury jsou splatné a kde je náhradní klíč. Přesně tím se echo stane. Stačí se zeptat.",
@@ -1294,7 +1294,7 @@
   "q_open": "„",
   "q_close": "“",
   "of_pill": "rutinu odbaví echo",
-  "of_title": "Veškerou rutinu převezme echo.<br>Vy rozhodnete, co budou dělat lidé.",
+  "of_title": "Rutinu nechte na echu.<br>Vašim lidem zbude čas na to podstatné.",
   "of_lead": "Faktury, reporty, urgence, tikety, přepisování dat: v běžné firmě padne většina týdne na opakovanou práci. echo ji převezme. A pak je to na vás: stejný tým zvládne mnohem víc, nebo se část lidí přesune k práci, která firmu posouvá.",
   "of_modes": [
     [
@@ -1410,5 +1410,16 @@
     "Gemini a další"
   ],
   "hm_nodata": "sem data nejdou",
-  "hm_onsite": "echo brain"
+  "hm_onsite": "echo brain",
+  "s_own_t": "Vlastní crew. Vlastní skilly.",
+  "s_own_p": "Nadefinujte si vlastní členy crew a každému přidělte skilly, které potřebuje, ze sady skillů echa.",
+  "s_skills": [
+    "fakturace",
+    "párování plateb",
+    "zápisy z porad",
+    "odpovědi zákazníkům",
+    "code review",
+    "reporting",
+    "+ vlastní skill"
+  ]
 }
