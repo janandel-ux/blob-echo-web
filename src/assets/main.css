@@ -993,3 +993,22 @@ footer .wm{color:var(--ink)}
   .sc-meeting .sc-stack{top:126px!important}
   .sc-meeting .sc-stack .ios-notif:nth-child(2){display:none}
 }
+
+/* v17: porada – věta ze schůzky → akce echa */
+.sc-talk{width:300px!important;min-width:0!important;display:flex;flex-direction:column;gap:8px}
+.sc-meeting .sc-anchor .sc-talk{scale:.81;transform-origin:0 0}
+.talk-head{align-self:flex-start}
+.talk-list{display:flex;flex-direction:column;gap:8px;position:relative}
+.talk-x{background:rgba(255,255,255,.9);backdrop-filter:blur(14px);border-radius:18px;padding:10px 12px;box-shadow:0 18px 40px -22px rgba(0,0,0,.6)}
+.said{margin:0;font-size:13px;line-height:1.4;color:var(--ink2);font-style:italic}
+.said b{display:block;font-style:normal;font:600 11px var(--head);color:var(--ink3);text-transform:uppercase;letter-spacing:.05em;margin-bottom:2px}
+.did{display:flex;gap:8px;align-items:flex-start;margin-top:8px;padding-top:8px;border-top:1px dashed rgba(15,29,51,.15);font-size:13px;color:var(--ink);line-height:1.35}
+.did .sc-check{width:18px;height:18px;font-size:10px;margin-top:1px}
+.did b{display:block;font:600 11px var(--head);color:#1f9d63;margin-bottom:1px}
+.talk-x:nth-child(2){opacity:.7}
+@media(max-width:900px){
+  .sc-talk{left:16px!important;right:16px;top:84px!important;width:auto!important}
+  .sc-meeting .sc-anchor .sc-talk{scale:1}
+  .talk-x:nth-child(2){display:none}
+}
+@media(max-width:1280px),(max-height:760px){.talk-x:nth-child(2){display:none}}

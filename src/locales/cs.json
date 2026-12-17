@@ -1020,31 +1020,36 @@
       "live": "poslouchá",
       "cap": "Rozhodnutí a úkoly jsou u správných lidí dřív, než porada skončí.",
       "mute": "echo poslouchá a píše zápis.",
-      "feed": [
+      "talk": [
         [
+          "Marek",
+          "Demo pro Alfu mám hotové do pátku.",
           "CRM · úkol pro Marka",
-          "Připravit ukázku pro Alfa s.r.o. Termín pátek.",
-          0
+          "Demo Alfa, termín pátek"
         ],
         [
-          "Kalendář",
-          "Navazující schůzka s Alfa s.r.o. ve čtvrtek v 10:00.",
-          0
-        ],
-        [
-          "CRM · obchod",
-          "Alfa s.r.o. posunuta do fáze „nabídka“. Hodnota upravena.",
-          0
-        ],
-        [
-          "Úkoly · Jana",
-          "Ještě dnes poslat ceník firmě Novák s.r.o.",
-          0
-        ],
-        [
+          "Jana",
+          "Pošle někdo Novákovi nový ceník?",
           "E-mail",
-          "Zápis z porady odeslán všem 4 účastníkům.",
-          0
+          "Ceník odeslán firmě Novák s.r.o."
+        ],
+        [
+          "Petr",
+          "S Alfou se sejdeme znovu příští týden.",
+          "Kalendář",
+          "Alfa s.r.o., čt 10:00, pozvánky odeslány"
+        ],
+        [
+          "Marek",
+          "Alfa chce nabídku, ne jen demo.",
+          "CRM · obchod",
+          "Alfa s.r.o. posunuta do fáze „nabídka“"
+        ],
+        [
+          "Eva",
+          "Dodávka se v pondělí zase porouchala.",
+          "Vozový park",
+          "Servis objednán na st 8:00"
         ]
       ]
     },
@@ -1285,5 +1290,7 @@
     "zítřek připravený přes noc"
   ],
   "hw_around": "a vše kolem",
-  "w_vs": "vs. zbytek trhu"
+  "w_vs": "vs. zbytek trhu",
+  "q_open": "„",
+  "q_close": "“"
 }

@@ -12,7 +12,7 @@ const DURATION = 12000
 // pin = místo pro ukazatel „echo poslouchá“ (nad zařízením echo na stole).
 const POS = {
   office: { x: 71, y: 24 }, // vpravo od telefonu v ruce
-  meeting: { x: 40.6, y: 27, pin: [48.4, 61] }, // úkoly mezi hlavami + „echo listening“ nad zařízením (fotka je přiblížená)
+  meeting: { x: 40.6, y: 24 }, // panel porady mezi hlavami (fotka je přiblížená)
   field: { x: 41.5, y: 33 }, // vlevo od telefonu u dodávky
   home: { x: 72, y: 17 }, // nad tabletem
 }
@@ -37,7 +37,20 @@ const stack = ref([])
 let fi = 0, uid = 0, feedTimer
 function feedStart() {
   clearInterval(feedTimer); stack.value = []; fi = 0
-  const feed = scenes.value[active.value].feed || []
+  const sc = scenes.value[active.value]
+  // porada: věta ze schůzky, za chvíli pod ní akce echa (max. 2 výměny naráz)
+  if (sc.talk && sc.talk.length) {
+    const say = () => {
+      const it = { id: uid++, m: sc.talk[fi++ % sc.talk.length], done: false }
+      stack.value.unshift(it)
+      if (stack.value.length > 2) stack.value.pop()
+      setTimeout(() => { const x = stack.value.find((y) => y.id === it.id); if (x) x.done = true }, 1300)
+    }
+    setTimeout(say, 600)
+    feedTimer = setInterval(say, 3800)
+    return
+  }
+  const feed = sc.feed || []
   if (!feed.length) return
   const push = () => {
     stack.value.unshift({ id: uid++, m: feed[fi++ % feed.length] })
@@ -111,8 +124,19 @@ onUnmounted(() => { clearTimeout(timer); clearInterval(feedTimer); document.remo
             </div>
           </div>
         </TransitionGroup>
-        <div v-if="s.live && POS[s.key].pin" class="live sc-pin" :style="{ '--x': POS[s.key].pin[0] + '%', '--y': POS[s.key].pin[1] + '%' }">
-          <i /><i /><i /><i /><i /><span><Wordmark size="12px" light /> {{ s.live }}</span>
+        <div
+          v-if="s.talk && s.talk.length" class="sc-note sc-talk"
+          :style="{ '--x': POS[s.key].x + '%', '--y': POS[s.key].y + '%' }"
+        >
+          <div class="talk-head live"><i /><i /><i /><i /><i /><span><Wordmark size="12px" light /> {{ s.live }}</span></div>
+          <TransitionGroup tag="div" name="nstack" class="talk-list">
+            <div v-for="t in (s.i === active ? stack : [])" :key="t.id" class="talk-x">
+              <p class="said"><b>{{ t.m[0] }}</b>{{ c.q_open }}{{ t.m[1] }}{{ c.q_close }}</p>
+              <Transition name="nstack">
+                <div v-if="t.done" class="did"><span class="sc-check">✓</span><span><b>{{ t.m[2] }}</b>{{ t.m[3] }}</span></div>
+              </Transition>
+            </div>
+          </TransitionGroup>
         </div>
       </div>
       </div>

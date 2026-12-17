@@ -1020,31 +1020,36 @@
       "live": "listening",
       "cap": "Decisions and tasks reach the right people before the meeting ends.",
       "mute": "echo listens and takes the notes.",
-      "feed": [
+      "talk": [
         [
+          "Marek",
+          "I can have the Alfa demo ready by Friday.",
           "CRM · task for Marek",
-          "Prepare the demo for Alfa Ltd. Due Friday.",
-          0
+          "Alfa demo, due Friday"
         ],
         [
-          "Calendar",
-          "Follow-up with Alfa Ltd. booked for Thursday 10:00.",
-          0
-        ],
-        [
-          "CRM · deal",
-          "Alfa Ltd. moved to “proposal”. Value updated.",
-          0
-        ],
-        [
-          "Tasks · Jana",
-          "Send the price list to Novák Ltd. today.",
-          0
-        ],
-        [
+          "Jana",
+          "Can someone send Novák the new price list?",
           "Email",
-          "Meeting notes sent to all 4 people.",
-          0
+          "Price list sent to Novák Ltd."
+        ],
+        [
+          "Petr",
+          "Let’s meet Alfa again next week.",
+          "Calendar",
+          "Alfa Ltd., Thu 10:00, invites sent"
+        ],
+        [
+          "Marek",
+          "Alfa wants a proposal, not just a demo.",
+          "CRM · deal",
+          "Alfa Ltd. moved to “proposal”"
+        ],
+        [
+          "Eva",
+          "The van broke down again on Monday.",
+          "Fleet",
+          "Service booked for Wed 8:00"
         ]
       ]
     },
@@ -1285,5 +1290,7 @@
     "tomorrow prepared overnight"
   ],
   "hw_around": "and everything around it",
-  "w_vs": "vs. the rest of the market"
+  "w_vs": "vs. the rest of the market",
+  "q_open": "“",
+  "q_close": "”"
 }
