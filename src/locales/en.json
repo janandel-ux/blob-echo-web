@@ -1334,7 +1334,7 @@
   ],
   "of_note": "Illustrative model based on our estimates. Real numbers depend on your processes; we work them out with you.",
   "of_dec": ".",
-  "u_short": "blob.team builds software and runs servers, networks and security for companies like yours. We run our own group of companies too. That is where echo was born: we needed it ourselves.",
+  "u_short": "We have been building software and running servers, networks and security for companies like yours since 1997. We run our own group of companies too. That is where echo was born: we needed it ourselves.",
   "u_pts": [
     [
       "We know your systems",
@@ -1352,5 +1352,6 @@
       "We use it first",
       "Every feature runs in our own companies first."
     ]
-  ]
+  ],
+  "u_since": "in IT since 1997"
 }

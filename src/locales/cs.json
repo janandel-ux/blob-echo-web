@@ -1334,7 +1334,7 @@
   ],
   "of_note": "Ilustrační model podle našich odhadů. Skutečná čísla závisí na vašich procesech, spočítáme je s vámi.",
   "of_dec": ",",
-  "u_short": "blob.team staví software a provozuje servery, sítě a zabezpečení pro firmy, jako je ta vaše. Sami provozujeme celou skupinu firem. Tam echo vzniklo: potřebovali jsme ho sami.",
+  "u_short": "Od roku 1997 stavíme software a provozujeme servery, sítě a zabezpečení pro firmy, jako je ta vaše. Sami provozujeme celou skupinu firem. Tam echo vzniklo: potřebovali jsme ho sami.",
   "u_pts": [
     [
       "Vaše systémy známe",
@@ -1352,5 +1352,6 @@
       "Používáme ho první",
       "Každá funkce nejdřív běží v našich firmách."
     ]
-  ]
+  ],
+  "u_since": "v IT od roku 1997"
 }

@@ -6,6 +6,7 @@ import { c, fmt, head } from '../composables/useCopy.js'
 <template>
   <section id="us" class="dark us-min">
     <div class="wrap">
+      <p class="us-since" v-reveal>{{ c.u_since }}</p>
       <h2 v-reveal v-html="head(c.u_title)" />
       <p class="us-lead" v-reveal="1" v-html="fmt(c.u_short)" />
       <ul class="us-pts">

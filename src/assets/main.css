@@ -1095,3 +1095,5 @@ footer .wm{color:var(--ink)}
 .us-pts span{font-size:14px;color:#9aa8b8;line-height:1.5}
 @media(max-width:900px){.us-pts{grid-template-columns:1fr 1fr;gap:22px}.us-min{margin:8px 6px!important}}
 @media(max-width:520px){.us-pts{grid-template-columns:1fr}}
+.us-since{margin:0 0 14px;font:600 clamp(15px,1.4vw,18px) var(--head);color:var(--amber);letter-spacing:.02em;text-transform:lowercase}
+.us-since{text-transform:none}
