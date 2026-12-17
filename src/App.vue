@@ -10,7 +10,6 @@ import OfficeSection from './components/OfficeSection.vue'
 import PocketSection from './components/PocketSection.vue'
 import HowSection from './components/HowSection.vue'
 import WhySection from './components/WhySection.vue'
-import DaySection from './components/DaySection.vue'
 import SafeSection from './components/SafeSection.vue'
 import ComplianceSection from './components/ComplianceSection.vue'
 import AboutSection from './components/AboutSection.vue'
@@ -40,7 +39,6 @@ import { locale } from './composables/useCopy.js'
     <ComplianceSection />
     <AboutSection />
     <FaqSection />
-    <DaySection />
     <CtaSection />
   </main>
   <DemoModal />
