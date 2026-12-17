@@ -1249,5 +1249,14 @@
       "Updates, monitoring and support. You just use echo."
     ]
   ],
-  "hw_cta": "Find the right setup"
+  "hw_cta": "Find the right setup",
+  "tl_s": [
+    "invoices ready, 2 flagged for you",
+    "meeting written up, 8 tasks handed out",
+    "checkout bug fixed, tests pass",
+    "van inspection booked",
+    "cheaper electricity found",
+    "tomorrow prepared overnight"
+  ],
+  "hw_around": "and everything around it"
 }

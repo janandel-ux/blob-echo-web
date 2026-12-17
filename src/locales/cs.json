@@ -1249,5 +1249,14 @@
       "Aktualizace, dohled a podpora. Vy echo jen používáte."
     ]
   ],
-  "hw_cta": "Najít správné řešení"
+  "hw_cta": "Najít správné řešení",
+  "tl_s": [
+    "faktury připravené, 2 k vaší kontrole",
+    "zápis z porady, 8 úkolů rozdáno",
+    "chyba v košíku opravená, testy prošly",
+    "STK dodávky objednaná",
+    "levnější elektřina nalezena",
+    "zítřek připravený přes noc"
+  ],
+  "hw_around": "a vše kolem"
 }

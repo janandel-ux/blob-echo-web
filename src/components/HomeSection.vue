@@ -81,7 +81,7 @@ onUnmounted(() => clearInterval(timer))
       </div>
 
       <!-- postavíme vám to -->
-      <div class="hw">
+      <div id="start" class="hw">
         <div class="hw-head" v-reveal>
           <h3 v-html="head(c.hw_title)" />
           <p v-html="fmt(c.hw_lead)" />
@@ -92,6 +92,10 @@ onUnmounted(() => clearInterval(timer))
             <b v-html="head(t)" /><p v-html="fmt(d)" />
           </li>
         </ol>
+        <div class="hw-around" v-reveal>
+          <small>{{ c.hw_around }}</small>
+          <span v-for="[ic, t] in c.sup" :key="t"><Icon :name="ic" raw />{{ t }}</span>
+        </div>
         <div class="hw-cta" v-reveal><button class="btn" @click="openDemo()">{{ c.hw_cta }} →</button></div>
       </div>
     </div>

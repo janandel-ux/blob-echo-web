@@ -16,15 +16,14 @@ const MK = {
       <div class="center">
         <span class="pill" v-reveal>{{ c.w_pill }}</span>
         <h2 v-reveal="1" v-html="head(c.w_title)" />
-        <p class="lead" v-reveal="2" v-html="fmt(c.w_lead)" />
+        
       </div>
-      <div class="why">
-        <div v-for="([size, title, text, vs], i) in c.why" :key="title" class="wc" :class="size" v-reveal="i % 3 || undefined">
-          <span class="n">0{{ i + 1 }}</span>
-          <h3 v-html="head(title)" />
+      <div class="why why-compact">
+        <details v-for="([size, title, text, vs], i) in c.why" :key="title" class="wc" :class="{ big: i < 2, dk: i < 2 }" v-reveal="i % 5 || undefined">
+          <summary><span class="n">0{{ i + 1 }}</span><h3 v-html="head(title)" /><span class="wc-plus" aria-hidden="true">+</span></summary>
           <p v-html="fmt(text)" />
           <div class="vs">{{ vs }}</div>
-        </div>
+        </details>
       </div>
       <details class="cmpbox" v-reveal>
         <summary><span class="cmp-sum"><Icon name="scale" lite /><span><b v-html="fmt(c.w_cmp)" /><small>{{ c.w_cmp_hint }}</small></span></span></summary>

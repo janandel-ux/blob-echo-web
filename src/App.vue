@@ -12,8 +12,6 @@ import WhySection from './components/WhySection.vue'
 import DaySection from './components/DaySection.vue'
 import SafeSection from './components/SafeSection.vue'
 import ComplianceSection from './components/ComplianceSection.vue'
-import PartnerSection from './components/PartnerSection.vue'
-import StartSection from './components/StartSection.vue'
 import AboutSection from './components/AboutSection.vue'
 import FaqSection from './components/FaqSection.vue'
 import CtaSection from './components/CtaSection.vue'
@@ -39,8 +37,6 @@ import { locale } from './composables/useCopy.js'
     <DaySection />
     <SafeSection />
     <ComplianceSection />
-    <PartnerSection />
-    <StartSection />
     <AboutSection />
     <FaqSection />
     <CtaSection />

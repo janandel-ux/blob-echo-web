@@ -909,3 +909,39 @@ footer .wm{color:var(--ink)}
 }
 .z-tag{white-space:nowrap}
 .yours .center .lead{max-width:720px;margin-left:auto;margin-right:auto}
+
+/* v15: why – kompaktní dlaždice na rozkliknutí */
+.why-compact{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:28px}
+.why-compact .wc{grid-column:auto!important;padding:16px 16px 14px;border-radius:18px;min-height:0;cursor:pointer}
+.why-compact .wc summary{list-style:none;display:flex;flex-direction:column;gap:6px;position:relative;padding-right:22px}
+.why-compact .wc summary::-webkit-details-marker{display:none}
+.why-compact .wc h3{font-size:15px;line-height:1.25;margin:0}
+.why-compact .wc .n{font-size:11px}
+.why-compact .wc p{font-size:13.5px;margin:10px 0 0}
+.why-compact .wc .vs{font-size:12px;margin-top:10px;padding-top:8px}
+.wc-plus{position:absolute;right:0;top:0;width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font-size:14px;line-height:1;background:rgba(243,147,47,.15);color:#c96a12;transition:transform .3s}
+.why-compact .wc[open] .wc-plus{transform:rotate(45deg)}
+.why-compact .wc.dk .wc-plus{background:rgba(255,255,255,.12);color:var(--amber,#f3932f)}
+#why .center h2{font-size:clamp(26px,3vw,38px)}
+@media(max-width:900px){.why-compact{grid-template-columns:1fr 1fr}.why-compact .wc:last-child{grid-column:1/-1!important}}
+
+/* v15: den s echem – svisle a stručně */
+.day-v .vline{list-style:none;margin:28px auto 0;padding:0;max-width:520px;position:relative}
+.day-v .vline::before{content:"";position:absolute;left:62px;top:10px;bottom:10px;width:2px;background:linear-gradient(180deg,var(--ink),var(--amber,#f3932f) 70%,#2b2f5a)}
+.day-v .vline li{display:grid;grid-template-columns:48px 28px 1fr;align-items:center;gap:0;padding:7px 0}
+.day-v time{font:600 13px var(--head);color:var(--ink3);text-align:right;padding-right:6px}
+.day-v .vdot{width:12px;height:12px;border-radius:50%;background:#fff;border:2.5px solid var(--ink);justify-self:center;position:relative;z-index:1;margin-left:1px}
+.day-v .vtxt{font-size:15px;color:var(--ink2)}
+.day-v .vtxt b{color:var(--ink);font-weight:600;margin-right:4px}
+.day-v .vtxt b::after{content:" ·";color:var(--ink3);font-weight:400}
+.day-v li.athome .vdot{border-color:var(--amber,#f3932f)}
+.day-v li.night .vdot{background:#2b2f5a;border-color:#2b2f5a}
+
+/* v15: „a vše kolem“ pod stavbou HW */
+.hw-around{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px;margin-top:18px}
+.hw-around small{width:100%;text-align:center;font:600 11px var(--head);text-transform:uppercase;letter-spacing:.06em;color:var(--ink3);margin-bottom:2px}
+.hw-around span{display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border:1px solid var(--line);border-radius:999px;background:#fff;font-size:13px;color:var(--ink2)}
+.hw-around .raw-ico{width:14px;height:14px;display:inline-flex;color:#c96a12}
+.hw-around .raw-ico svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.why-compact .wc.big{grid-column:auto!important}
+.why-compact .wc{display:block}
