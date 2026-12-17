@@ -73,29 +73,36 @@ cosy, calm and private,
 [společný styl]
 ```
 
-## Realistické telefony pro sekci „echo v mobilu“ (volitelné)
+## Realistické telefony pro sekci „echo v mobilu“
 
-Telefony v sekci „echo v mobilu“ jsou teď kreslené kódem (titanový rám, sklo, písmo iOS). Pro úplně fotografický vzhled vygenerujte tyto tři fotky. Obrazovku chceme **čistě zelenou**, web na ni přesně vloží skutečný obsah echa.
+Cíl: telefony mají vypadat jako skutečná fotka iPhonu, ne jako grafika. Referenční styl: **telefon v ruce, lehce natočený, rozmazané pozadí** a **telefon položený na dřevěné lavici, focený shora**. Obrazovku chceme **čistě zelenou** (#00FF00), web do ní přesně vloží skutečný obsah echa, včetně perspektivy.
 
-Uložte je jako `src/assets/phones/phone-1.webp` až `phone-3.webp` (formát 4:5, 1600 × 2000 px).
+Uložte jako `src/assets/phones/phone-1.webp` až `phone-3.webp` (formát 4:5, 1600 × 2000 px) a dejte vědět, nastavím přesné rohy obrazovky.
 
+**1 · v ruce (zamykací obrazovka s notifikacemi)**
 ```
-Top-down photograph of a modern titanium smartphone lying flat on a light oak desk, screen facing the
-camera perfectly front-on and centred, the screen is a solid flat chroma green #00FF00 with no reflections,
-a coffee cup and a notebook partly in frame, soft natural daylight from the left, realistic shadows,
-editorial product photography, no text, no logos --ar 4:5
-```
-
-```
-A hand holding a modern titanium smartphone upright, screen facing the camera straight on,
-the screen is solid flat chroma green #00FF00, blurred warm office background,
-soft daylight, realistic skin and reflections on the frame, editorial photography, no text, no logos --ar 4:5
+Close-up photograph of a hand holding a modern iPhone 16 Pro in deep titanium color, slightly tilted
+to the left and angled about 15 degrees away from the camera, thin black bezels and Dynamic Island visible,
+the entire display is a perfectly flat solid chroma green #00FF00 with no reflections and no icons,
+blurred warm beige living room background with soft bokeh, natural window light, realistic skin texture,
+sharp focus on the phone, shot on 50mm lens, product review photography style, no text, no logos --ar 4:5
 ```
 
+**2 · položený na dřevě (schválení faktury)**
 ```
-A smartphone lying on a sofa armrest next to a cup of tea in warm evening lamp light, top-down,
-screen facing the camera front-on, solid flat chroma green #00FF00, cosy textures, editorial photography,
+Top-down photograph of a modern iPhone 16 Pro in dark blue titanium lying perfectly flat and centred on
+weathered grey wooden bench slats outdoors, green grass visible between the slats, screen facing the camera
+straight on, the entire display is a perfectly flat solid chroma green #00FF00 with no reflections and no icons,
+soft overcast daylight, realistic shadows and wood texture, product review photography style,
 no text, no logos --ar 4:5
 ```
 
-Až budou fotky hotové, dejte vědět a zapojím je.
+**3 · v ruce v kanceláři (měsíční účtenka)**
+```
+A hand holding a modern iPhone 16 Pro in natural titanium upright, slightly tilted to the right,
+screen facing the camera, the entire display is a perfectly flat solid chroma green #00FF00 with no reflections,
+blurred bright modern office background with a desk and plants, soft daylight, realistic skin and metal reflections,
+product review photography style, no text, no logos --ar 4:5
+```
+
+Tip: když generátor zelenou obrazovku nezvládne čistě, stačí jakákoli rovná jednobarevná obrazovka. Hlavně ať na ní nejsou ikony ani text.
