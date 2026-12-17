@@ -4,7 +4,7 @@
 // Bublina, kam data nejdou, zůstane na místě ztlumená. Pod tím: postavíme vám HW.
 import { ref, computed, onMounted, onUnmounted } from 'vue'
 import Icon from './Icon.vue'
-import { c, fmtK, headK, head, fmt } from '../composables/useCopy.js'
+import { c, head, fmt } from '../composables/useCopy.js'
 import { openDemo } from '../composables/useDemo.js'
 
 const MODES = ['commercial', 'hybrid', 'cloud', 'local']
@@ -36,7 +36,7 @@ onUnmounted(() => clearInterval(timer))
       <div class="center">
         <span class="pill" v-reveal><Icon name="lock" raw /> {{ c.hm_pill }}</span>
         <h2 v-reveal="1" v-html="head(c.hm_title)" />
-        <p class="lead" v-reveal="2" v-html="fmtK(c.hm_lead)" />
+        <p class="lead" v-reveal="2" v-html="fmt(c.hm_lead)" />
       </div>
 
       <div class="hm eb" v-reveal>
@@ -104,8 +104,8 @@ onUnmounted(() => clearInterval(timer))
           <!-- vysvětlení -->
           <Transition name="capfade" mode="out-in">
             <div :key="mode" class="eb-text">
-              <h3 v-html="headK(m[2])" />
-              <p v-html="fmtK(m[3])" />
+              <h3 v-html="head(m[2])" />
+              <p v-html="fmt(m[3])" />
             </div>
           </Transition>
         </div>
@@ -115,12 +115,12 @@ onUnmounted(() => clearInterval(timer))
       <div id="start" class="hw">
         <div class="hw-head" v-reveal>
           <h3 v-html="head(c.hw_title)" />
-          <p v-html="fmtK(c.hw_lead)" />
+          <p v-html="fmt(c.hw_lead)" />
         </div>
         <ol class="hw-steps">
           <li v-for="([ic, t, d], i) in c.hw_steps" :key="t" v-reveal="i || undefined">
             <span class="hw-n">{{ i + 1 }}</span><Icon :name="ic" lite />
-            <b v-html="head(t)" /><p v-html="fmtK(d)" />
+            <b v-html="head(t)" /><p v-html="fmt(d)" />
           </li>
         </ol>
         <div class="hw-around" v-reveal>

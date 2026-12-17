@@ -32,6 +32,3 @@ export function setLocale(l) {
 export const fmt = (s) => String(s ?? '').replace(/\b[Ee]cho(s?)\b/g, (_, x) => `<span class="e">echo${x}</span>`)
 // Nadpisy: zvýraznění + bez tečky na konci.
 export const head = (s) => fmt(s).replace(/\.((?:\s|<\/[^>]+>)*)$/, '$1')
-// Varianta se zachovaným velkým „Echo“ (sekce o provozu Echo Brain).
-export const fmtK = (s) => String(s ?? '').replace(/\b([Ee])cho(s?)\b/g, (_, e, x) => `<span class="e">${e}cho${x}</span>`)
-export const headK = (s) => fmtK(s).replace(/\.((?:\s|<\/[^>]+>)*)$/, '$1')

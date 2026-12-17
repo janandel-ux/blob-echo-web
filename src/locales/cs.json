@@ -1206,7 +1206,7 @@
   "po_rc_note": "Ilustrační čísla",
   "hm_pill": "vaše data zůstávají vaše",
   "hm_title": "Mozek vaší firmy bydlí u vás.",
-  "hm_lead": "Většina AI nástrojů posílá vaše faktury, smlouvy i soukromí do cizího cloudu. Echo může běžet na hardwaru ve vaší kanceláři, doma nebo na ranči. Ten hardware vám postavíme a podle toho, co potřebuje vaše firma i vaše rodina, doporučíme přesně ty AI modely, které na něm mají běžet. Nic neodejde, dokud to sami nedovolíte.",
+  "hm_lead": "Většina AI nástrojů posílá vaše faktury, smlouvy i soukromí do cizího cloudu. echo může běžet na hardwaru ve vaší kanceláři, doma nebo na ranči. Ten hardware vám postavíme a podle toho, co potřebuje vaše firma i vaše rodina, doporučíme přesně ty AI modely, které na něm mají běžet. Nic neodejde, dokud to sami nedovolíte.",
   "hm_in": "u vás",
   "hm_out": "cloud",
   "hm_items": [
@@ -1277,7 +1277,7 @@
     [
       "shield",
       "Postaráme se o něj",
-      "Aktualizace, dohled a podpora. Vy Echo jen používáte."
+      "Aktualizace, dohled a podpora. Vy echo jen používáte."
     ]
   ],
   "hw_cta": "Najít správné řešení",
@@ -1359,7 +1359,7 @@
   "menu": "menu",
   "hm_bub": [
     "U vás",
-    "Echo Brain",
+    "echo Brain",
     "Komerční AI"
   ],
   "hm_tabs": [
@@ -1367,25 +1367,25 @@
       "Komerční AI",
       "Nejrychlejší, nejchytřejší, nejdražší",
       "Komerční AI.",
-      "Echo Brain spravuje vaše požadavky, optimalizuje data a ke zpracování používá komerční AI modely."
+      "echo Brain spravuje vaše požadavky, optimalizuje data a ke zpracování používá komerční AI modely."
     ],
     [
       "Hybrid",
       "To nejlepší z obou",
       "Hybrid.",
-      "Echo Brain spravuje vaše požadavky a optimalizuje data. Běžné úkoly řeší na vlastních lokálních modelech, do komerční AI jdou jen ty složité."
+      "echo Brain spravuje vaše požadavky a optimalizuje data. Běžné úkoly řeší na vlastních lokálních modelech, do komerční AI jdou jen ty složité."
     ],
     [
-      "Echo Cloud",
+      "echo Cloud",
       "Bezpečný a výhodný",
-      "Echo Cloud.",
-      "Echo Brain spravuje vaše požadavky, optimalizuje data a vše, jednoduché i složité, zpracuje na vlastních modelech. Do komerční AI nejdou žádná data."
+      "echo Cloud.",
+      "echo Brain spravuje vaše požadavky, optimalizuje data a vše, jednoduché i složité, zpracuje na vlastních modelech. Do komerční AI nejdou žádná data."
     ],
     [
       "Lokálně",
       "Maximální soukromí",
       "Lokálně.",
-      "Echo Brain běží celý u vás. Nepotřebuje externí modely, cloud ani připojení k internetu. Vaše data nikdy neopustí vaši firmu ani domov."
+      "echo Brain běží celý u vás. Nepotřebuje externí modely, cloud ani připojení k internetu. Vaše data nikdy neopustí vaši firmu ani domov."
     ]
   ],
   "hm_place": [
@@ -1396,7 +1396,7 @@
     "Video"
   ],
   "hm_brain": [
-    "Echo Brain Portal",
+    "echo Brain Portal",
     "Komunikace",
     "Hierarchická paměť",
     "Reporting",
@@ -1410,5 +1410,5 @@
     "Gemini a další"
   ],
   "hm_nodata": "sem data nejdou",
-  "hm_onsite": "Echo Brain"
+  "hm_onsite": "echo Brain"
 }
