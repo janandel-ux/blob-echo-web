@@ -1,0 +1,885 @@
+{
+  "meta_title": "echo by blob.team – the AI employee you can trust with the keys",
+  "lang_label": "EN",
+  "close": "Close",
+  "by": "by blob.team",
+  "n_setup": "One or a team",
+  "n_how": "How it works",
+  "n_why": "Why echo",
+  "n_safe": "Safety",
+  "n_start": "Getting started",
+  "n_us": "About us",
+  "demo": "Book a demo",
+  "demo_arrow": "Book a demo →",
+  "h_pill": "AI employees for growing companies",
+  "h_title": "The AI employee you can trust with <span class=\"hl\">the keys.</span>",
+  "h_lead": "echo doesn't just chat. It does the work: pays the invoices, books the garage, fixes the bug, and asks you before anything risky. One echo for the whole company, or a team from marketing to code. In our cloud, or entirely in your office.",
+  "h_cta2": "See how it works",
+  "proof": [
+    "Does the work, not just the talk",
+    "Can run entirely in your office",
+    "One week to map your company"
+  ],
+  "msg": [
+    [
+      "Invoices",
+      "14 invoices checked. 12 are booked, 2 are waiting for you."
+    ],
+    [
+      "Bank",
+      "Alfa Ltd. has a new bank account. I won't pay until you confirm it.",
+      1
+    ],
+    [
+      "Fleet",
+      "The van needs its inspection in 3 weeks. Shall I book it?",
+      1
+    ],
+    [
+      "Office",
+      "Coffee and cleaning supplies arrive on Monday."
+    ],
+    [
+      "Developer",
+      "The checkout bug is fixed and tested. Can someone review it?",
+      1
+    ],
+    [
+      "Contracts",
+      "Your electricity price ends on 31 March. I have 3 better offers."
+    ]
+  ],
+  "yes": "Yes",
+  "notnow": "Not now",
+  "done": [
+    "Paid 12 invoices",
+    "Booked the van inspection",
+    "Matched 48 bank payments",
+    "Answered 23 customers",
+    "Ordered cleaning supplies",
+    "Found a cheaper energy deal",
+    "Sent the accountant everything",
+    "Wrote up the Monday meeting",
+    "Flagged a suspicious invoice",
+    "Fixed a bug on the website",
+    "Prepared payroll data",
+    "Checked the server backups"
+  ],
+  "p_pill": "Sound familiar?",
+  "p_title": "How much of your company lives in your head?",
+  "p_lead": "Did that invoice get paid? When does the energy contract end? Is the van due for its inspection? None of it is hard. All of it adds up. echo handles it every day and only bothers you when it matters.",
+  "tasks": [
+    [
+      "Pay this week's supplier invoices",
+      "d"
+    ],
+    [
+      "Send the paperwork to the accountant",
+      "d"
+    ],
+    [
+      "The energy contract ends on 31 March",
+      "n"
+    ],
+    [
+      "Book the van in for its inspection",
+      "d"
+    ],
+    [
+      "Fix the broken link on the website",
+      "d"
+    ]
+  ],
+  "t_done": "echo · done",
+  "t_needs": "echo · needs you",
+  "s_pill": "Your setup",
+  "s_title": "One echo for everything.<br>Or a whole team.",
+  "s_lead": "A small company gets one echo that learns how everything works. A bigger one gets a team, each echo an expert in its own field.",
+  "s_solo_k": "for smaller companies",
+  "s_solo_t": "Like the receptionist who's been there forever.",
+  "s_solo_p": "Every company has that one person who knows everything: who cleans on Tuesday, when the coffee runs out, which invoices are due and where the spare key is. One echo becomes exactly that. Just ask.",
+  "s_team_k": "for growing teams",
+  "s_team_t": "A team of echos, from marketing to code.",
+  "s_team_p": "Each echo has its own job and its own limits. They hand work to each other, and to your people when it matters.",
+  "qa": [
+    [
+      "Who's cleaning this week?",
+      "Jana, on Tuesday and Friday. She's been reminded."
+    ],
+    [
+      "Did Alfa pay us yet?",
+      "Yesterday, 48,200 CZK. It's matched to the invoice."
+    ],
+    [
+      "Do we still have coffee?",
+      "Two packs left. A new order arrives on Monday."
+    ],
+    [
+      "When is the van's inspection?",
+      "12 March at 9:00. Booked, and Petr knows."
+    ],
+    [
+      "Where's the contract with our landlord?",
+      "In Contracts › Office. The notice period ends on 30 June."
+    ],
+    [
+      "Who knows the server password?",
+      "I can't share that in chat. Karel can help you."
+    ]
+  ],
+  "crew": [
+    [
+      "mega",
+      "Marketing",
+      "content, ads, social"
+    ],
+    [
+      "chart",
+      "Sales",
+      "leads, offers, CRM"
+    ],
+    [
+      "receipt",
+      "Finance",
+      "invoices, payments, VAT"
+    ],
+    [
+      "chat",
+      "Support",
+      "chat, email, phone 24/7"
+    ],
+    [
+      "users",
+      "People",
+      "timesheets, holidays, hiring"
+    ],
+    [
+      "code",
+      "Developer",
+      "code, bugs, servers"
+    ],
+    [
+      "car",
+      "Fleet",
+      "inspections, service, tolls"
+    ],
+    [
+      "sparkle",
+      "Office",
+      "cleaning, supplies, repairs"
+    ]
+  ],
+  "f_pill": "How it works",
+  "f_title": "Not just tasks. Whole processes.",
+  "f_lead": "From the first email to the payment. From a bug report to working code. echo only stops where a person should decide.",
+  "f_foot": "Every step is <b>recorded</b>, so you can check it any time.",
+  "f_pause": "<b>echo pauses</b> and waits for a person.",
+  "f_go": "<b>echo keeps going</b> on its own, within your limits.",
+  "f_tag": "a person decides",
+  "cats": [
+    {
+      "k": "Finance",
+      "i": "receipt",
+      "s": "invoice to payment",
+      "t": "From the inbox to the bank",
+      "d": "echo reads every invoice, checks it against the order, books it and prepares the payment for your OK.",
+      "steps": [
+        [
+          "mail",
+          "Email arrives",
+          "The invoice lands in your inbox."
+        ],
+        [
+          "search",
+          "echo reads it",
+          "Supplier, amounts, VAT, account."
+        ],
+        [
+          "scale",
+          "Checks the order",
+          "Price off? echo asks you.",
+          1
+        ],
+        [
+          "book",
+          "Books it",
+          "Straight into ABRA or Pohoda."
+        ],
+        [
+          "bank",
+          "Prepares payment",
+          "Waiting in the bank for your OK."
+        ],
+        [
+          "check",
+          "Done",
+          "Closed and recorded."
+        ]
+      ]
+    },
+    {
+      "k": "Communication",
+      "i": "chat",
+      "s": "meetings, email, customers",
+      "t": "Nothing gets lost",
+      "d": "echo joins your meetings, sorts the inbox and answers customers. Decisions and tasks end up with the right people.",
+      "steps": [
+        [
+          "video",
+          "Joins the meeting",
+          "Straight from your calendar."
+        ],
+        [
+          "mic",
+          "Listens",
+          "Knows who said what."
+        ],
+        [
+          "pen",
+          "Writes it up",
+          "Notes, decisions, questions."
+        ],
+        [
+          "users",
+          "Hands out tasks",
+          "With owners and deadlines."
+        ],
+        [
+          "hand",
+          "Checks with you",
+          "Anything sensitive? It asks.",
+          1
+        ],
+        [
+          "send",
+          "Follows up",
+          "Reminds people in time."
+        ]
+      ]
+    },
+    {
+      "k": "Development",
+      "i": "code",
+      "s": "code, bugs, servers",
+      "t": "echo writes code too",
+      "d": "From a bug report to working code: echo finds the cause, writes the fix, tests it and hands it to a developer.",
+      "steps": [
+        [
+          "bug",
+          "Bug reported",
+          "From a customer, ticket or log."
+        ],
+        [
+          "search",
+          "Finds the cause",
+          "Reads the code and the logs."
+        ],
+        [
+          "code",
+          "Writes the fix",
+          "In its own branch."
+        ],
+        [
+          "check",
+          "Tests it",
+          "Before anyone looks."
+        ],
+        [
+          "eye",
+          "Developer reviews",
+          "Nothing goes live unchecked.",
+          1
+        ],
+        [
+          "rocket",
+          "Goes live",
+          "Deployed and documented."
+        ]
+      ]
+    },
+    {
+      "k": "Operations",
+      "i": "sparkle",
+      "s": "office, cars, contracts",
+      "t": "The company runs smoothly",
+      "d": "Cleaning, supplies, repairs, cars, energy and contracts. echo acts before something goes wrong.",
+      "steps": [
+        [
+          "sparkle",
+          "Knows the office",
+          "Cleaning, supplies, repairs."
+        ],
+        [
+          "car",
+          "Knows the cars",
+          "Inspection, service, insurance."
+        ],
+        [
+          "clock",
+          "Watches deadlines",
+          "Contracts, renewals, prices."
+        ],
+        [
+          "coins",
+          "Finds a better deal",
+          "From your usual suppliers."
+        ],
+        [
+          "hand",
+          "Asks you",
+          "Bigger orders need your OK.",
+          1
+        ],
+        [
+          "check",
+          "Sorted",
+          "Ordered, booked, recorded."
+        ]
+      ]
+    },
+    {
+      "k": "Security",
+      "i": "shield",
+      "s": "AI audit, data, limits",
+      "t": "Safe from day one",
+      "d": "We find out which AI tools your team already uses and where your data goes. Then we set clear limits and secure the whole setup.",
+      "steps": [
+        [
+          "search",
+          "AI audit",
+          "Which AI tools are in use?"
+        ],
+        [
+          "file",
+          "Data map",
+          "Where does your data go?"
+        ],
+        [
+          "alert",
+          "Risks found",
+          "Leaks, weak spots, shadow AI."
+        ],
+        [
+          "hand",
+          "You decide",
+          "What to fix, what echo may do.",
+          1
+        ],
+        [
+          "lock",
+          "We secure it",
+          "Network, servers, access."
+        ],
+        [
+          "eye",
+          "Keep watching",
+          "Every action monitored."
+        ]
+      ]
+    }
+  ],
+  "w_pill": "Why echo",
+  "w_title": "Five things you won't find together anywhere else.",
+  "w_lead": "There's no shortage of AI tools. Most of them chat, suggest and leave the real work to you. Here's where echo is different.",
+  "why": [
+    [
+      "big",
+      "It finishes the job.",
+      "echo writes into ABRA, Pohoda and your bank, not just reads from them. It takes the process from the first email to the payment. Your people only approve the exceptions.",
+      "Most AI tools stop at advice or read-only access."
+    ],
+    [
+      "big",
+      "It can live in your office.",
+      "We design, build and install the hardware. echo runs locally and your data never leaves the building. Not to the US, not to China, not anywhere.",
+      "Most AI tools only run in someone else's cloud."
+    ],
+    [
+      "",
+      "It runs the whole company.",
+      "One echo for a small company, from the cleaning rota to the invoices. A team for a bigger one, from marketing to code.",
+      "Others sell one role or one tool at a time."
+    ],
+    [
+      "",
+      "One partner for everything around it.",
+      "Software, servers, networks, security and NIS2. One team, no vendor ping-pong.",
+      "Usually: an AI tool, an integrator and an IT company."
+    ],
+    [
+      "",
+      "It starts with your processes.",
+      "In one week we map how your company really works, then propose the right setup. Not a sign-up form.",
+      "Typically: sign up and figure it out yourself."
+    ]
+  ],
+  "w_cmp": "Compare echo with other AI tools",
+  "w_c1": "Chatbots & AI assistants",
+  "w_c2": "DIY AI agent tools",
+  "w_note": "Typical market offer in 2026, based on our research. Not a comparison with any specific product.",
+  "cmp": [
+    [
+      "Finishes the whole job",
+      "Writes into accounting and the bank",
+      "n",
+      "p",
+      "y"
+    ],
+    [
+      "Knows Czech systems",
+      "ABRA, Pohoda, Czech banks",
+      "n",
+      "n",
+      "y"
+    ],
+    [
+      "Can run entirely in your office",
+      "On hardware we build for you",
+      "n",
+      "n",
+      "y"
+    ],
+    [
+      "Limits, approvals, full record",
+      "Nothing risky without a person",
+      "p",
+      "p",
+      "y"
+    ],
+    [
+      "Set up and supported by people",
+      "One week to map your company",
+      "n",
+      "n",
+      "y"
+    ],
+    [
+      "One for everything, or a team",
+      "From cleaning rota to code",
+      "n",
+      "p",
+      "y"
+    ],
+    [
+      "Fixed monthly price",
+      "No credits",
+      "p",
+      "n",
+      "y"
+    ]
+  ],
+  "cl": [
+    "Chatbots",
+    "DIY agents",
+    "echo"
+  ],
+  "leg": [
+    "yes",
+    "partly",
+    "usually not"
+  ],
+  "d_pill": "A day with echo",
+  "d_title": "From the first coffee to the last email.",
+  "d_lead": "This is a normal day when echo is part of the team. At work, in meetings, in the code, and at home.",
+  "dfeat": [
+    [
+      "video",
+      "Joins your meetings",
+      "Knows who said what and hands out the tasks."
+    ],
+    [
+      "moon",
+      "Dreaming",
+      "At night it tidies its memory and keeps what matters."
+    ],
+    [
+      "bulb",
+      "Learning",
+      "It reads tomorrow's calendar and prepares in advance."
+    ],
+    [
+      "lock",
+      "Private stays private",
+      "What you tell echo alone stays between you."
+    ]
+  ],
+  "tl": [
+    [
+      "07:30",
+      "Invoices",
+      "12 invoices are ready to pay. 2 don't match the order. Approve the rest?",
+      1,
+      ""
+    ],
+    [
+      "09:00",
+      "Meeting",
+      "I joined the Monday meeting: 5 decisions, 8 tasks handed out with deadlines.",
+      0,
+      ""
+    ],
+    [
+      "11:20",
+      "Developer",
+      "The checkout bug is fixed and all tests pass. Waiting for a developer's review.",
+      0,
+      ""
+    ],
+    [
+      "14:00",
+      "Office",
+      "The van's inspection is booked for Tuesday. Coffee arrives Monday.",
+      0,
+      ""
+    ],
+    [
+      "19:00",
+      "At home",
+      "Your electricity price ends in April. I found a cheaper offer. Switch?",
+      1,
+      "athome"
+    ],
+    [
+      "22:40",
+      "Dreaming",
+      "Today is sorted. Tomorrow at 10:00 you meet Alfa Ltd. Their last emails and open invoices are ready for you.",
+      0,
+      "night"
+    ]
+  ],
+  "sf_pill": "Safe by design",
+  "sf_title": "echo never does anything quietly.",
+  "sf_lead": "AI makes mistakes, just like people. So echo has clear limits, double-checks important decisions, asks before anything risky and records every step.",
+  "sf1_t": "Clear limits",
+  "sf1_p": "You decide what echo may touch and how far it can go.",
+  "limits": [
+    [
+      "Read invoices",
+      "allowed",
+      "ok"
+    ],
+    [
+      "Pay up to 20,000 CZK",
+      "allowed",
+      "ok"
+    ],
+    [
+      "Pay more",
+      "two people approve",
+      "wait"
+    ],
+    [
+      "New bank account",
+      "never alone",
+      "no"
+    ]
+  ],
+  "sf2_t": "Asks first",
+  "sf2_p": "A price that doesn't match, a new account, an urgent tone: echo stops and asks.",
+  "sf2_when": "echo · just now",
+  "sf2_msg": "Invoice 118 is 18% higher than the order. Shall I pay it?",
+  "approve": "Approve",
+  "sendback": "Send back",
+  "sf3_t": "Every step on record",
+  "sf3_p": "Who did what, when and why. Ready for your auditor or insurer.",
+  "log": [
+    [
+      "09:12",
+      "Read email from Alfa Ltd."
+    ],
+    [
+      "09:12",
+      "Checked invoice 118"
+    ],
+    [
+      "09:13",
+      "Found an 18% difference"
+    ],
+    [
+      "09:13",
+      "Sent to Jana for approval"
+    ]
+  ],
+  "c_pill": "Security and compliance",
+  "c_title": "Ready for the rules you have to follow.",
+  "c_lead": "Your auditor, your insurer and your IT will ask. The answers are ready.",
+  "seals": [
+    [
+      "NIS2",
+      "compliant",
+      "NIS2",
+      "Meets the Czech Cybersecurity Act and NIS2."
+    ],
+    [
+      "GDPR",
+      "compliant",
+      "GDPR",
+      "Data protection by design, DPA available."
+    ],
+    [
+      "AI Act",
+      "ready",
+      "EU AI Act",
+      "Transparency, records, human oversight."
+    ],
+    [
+      "SSO",
+      "SAML · OIDC",
+      "SSO",
+      "Single sign-on and role-based access."
+    ],
+    [
+      "Audit",
+      "log",
+      "Full audit log",
+      "Every action and approval. Can't be deleted."
+    ]
+  ],
+  "trust": [
+    [
+      "cpu",
+      "Can run entirely on-site"
+    ],
+    [
+      "lock",
+      "Data separated per customer"
+    ],
+    [
+      "shield",
+      "Never used to train AI"
+    ],
+    [
+      "file",
+      "Security docs on request"
+    ]
+  ],
+  "c_int": "Connects to what you already use",
+  "logos": [
+    "ABRA",
+    "Pohoda",
+    "Money S3",
+    "Helios",
+    "Czech banks",
+    "Microsoft 365",
+    "Google Workspace",
+    "Slack",
+    "Shoptet",
+    "GitLab",
+    "GitHub",
+    "M.O.R.T."
+  ],
+  "logos_more": "+ your own systems",
+  "todo_list": "confirm the list",
+  "pa_pill": "One partner",
+  "pa_title": "From the hardware to the help desk.",
+  "pa_lead": "AI can feel like a black box. It doesn't have to. We set echo up, run it, secure it, and fix it if anything goes wrong.",
+  "runs": [
+    [
+      "cloud",
+      "blob.team servers",
+      "The fastest start. Our own infrastructure, live in days.",
+      ""
+    ],
+    [
+      "server",
+      "Your own server",
+      "echo moves in next to your systems, under your rules.",
+      ""
+    ],
+    [
+      "cpu",
+      "Entirely on-site",
+      "We design, build and install the hardware. Data never leaves the office.",
+      "hi"
+    ]
+  ],
+  "sup": [
+    [
+      "thumb",
+      "Set up by people",
+      "We stay until echo really works."
+    ],
+    [
+      "buoy",
+      "Help when you need it",
+      "Support line, chat, knowledge base."
+    ],
+    [
+      "shield",
+      "Security around it",
+      "Networks, servers, firewalls, NIS2."
+    ],
+    [
+      "search",
+      "AI audit",
+      "Which AI tools you use, where data goes."
+    ],
+    [
+      "code",
+      "Custom development",
+      "We are a software company."
+    ],
+    [
+      "clock",
+      "Watched 24/7",
+      "Monitoring that never sleeps."
+    ]
+  ],
+  "st_pill": "Getting started",
+  "st_title": "In one week, we know your company.",
+  "st_lead": "We do it all with you: from mapping your processes, through building the hardware, to bringing echo into your team.",
+  "steps": [
+    [
+      "Week 1",
+      "We map all your processes",
+      "We sit down with your people: finance, office, sales, IT and everything in between."
+    ],
+    [
+      "Step 2",
+      "We propose the right setup",
+      "One echo or a team, where to start, and where echo should run."
+    ],
+    [
+      "Step 3",
+      "We build it and bring echo in",
+      "Hardware if needed, connections, limits, and an introduction to your team."
+    ],
+    [
+      "Every month",
+      "We stay with you",
+      "Support, updates and a monthly receipt of what echo did and saved."
+    ]
+  ],
+  "u_pill": "About us",
+  "u_title": "We're not an AI startup.",
+  "u_lead": "blob.team builds software and runs servers, networks and security for companies like yours. We also run a whole group of our own companies. That's where echo was born: we needed it ourselves.",
+  "u_card_t": "We know what a growing company needs, because we are one.",
+  "u_card_p": "echo was shaped by our own invoices, our own cars, our own code and our own late nights. If it doesn't help a real company, it doesn't make it into echo.",
+  "ustats": [
+    [
+      "[--]",
+      "companies in our group run echo"
+    ],
+    [
+      "CZ + EN",
+      "text and voice"
+    ],
+    [
+      "24/7",
+      "weekends included"
+    ]
+  ],
+  "diffs": [
+    [
+      "server",
+      "We've touched your systems before",
+      "ABRA, banks, e-shops, servers. Integrations are our daily work, not an experiment."
+    ],
+    [
+      "cpu",
+      "We can put AI in your building",
+      "We build and run hardware. Most AI companies can only offer their cloud."
+    ],
+    [
+      "shield",
+      "Security is our home turf",
+      "Networks, firewalls, NIS2. We secure echo and everything around it."
+    ],
+    [
+      "users",
+      "We use it before you do",
+      "Every feature runs in our own companies first. You get what already works."
+    ]
+  ],
+  "q_pill": "Questions",
+  "q_title": "Short answers to fair questions.",
+  "q_lead": "Can't find yours? Ask us directly.",
+  "q_btn": "Ask a question →",
+  "faq": [
+    [
+      "What exactly is echo?",
+      "An AI employee that works inside your company's systems: email, calendar, accounting, bank and code. It finishes whole processes and asks a person whenever something needs a decision."
+    ],
+    [
+      "One echo or several?",
+      "Smaller companies usually start with one echo that knows everything. As you grow, you add echos for marketing, sales, finance or development, each with its own job and limits."
+    ],
+    [
+      "Will echo replace my people?",
+      "No. It takes the repetitive work off their plate, and your people make the decisions that matter. It works for you, not instead of you."
+    ],
+    [
+      "Is it safe to let echo near our bank?",
+      "echo can only do what you allow. Payments above your limit and any change of bank details always need a person, and every step is recorded."
+    ],
+    [
+      "Where does our data go?",
+      "Only where you choose: blob.team servers, your own server, or hardware we build in your office. Never to the US or China, and never used to train AI."
+    ],
+    [
+      "Can echo really write code?",
+      "Yes. It writes and reviews code, fixes bugs and watches servers. A developer always checks the result before it goes live."
+    ],
+    [
+      "How do we start?",
+      "In the first week we map all your processes with your people. Then we propose the setup, build what's needed and bring echo into your team. [add typical timeline]"
+    ],
+    [
+      "What does it cost?",
+      "A fixed monthly price per process. No credits, no surprises. [add pricing]"
+    ]
+  ],
+  "ho_k": "echo home",
+  "ho_p": "The same echo can look after your household too: energy prices, subscriptions, car inspections. It speaks Czech and saves more than it costs.",
+  "ho_btn": "Tell me more →",
+  "cta_title": "Message us.<br>echo will get back to you.",
+  "cta_lead": "We'll show you echo on one of your own processes. It takes an hour.",
+  "foot": "a product of blob team a.s. · we solve challenges",
+  "m_title": "Let's meet echo.",
+  "m_lead": "Tell us a bit about your company. We'll get back to you within one working day.",
+  "m_steps": [
+    "A short call about what you need",
+    "A live demo on one of your processes",
+    "One week to map your company",
+    "A proposal made for you"
+  ],
+  "m_name": "Your name",
+  "m_company": "Company",
+  "m_email": "Email",
+  "m_phone": "Phone",
+  "m_size": "Company size",
+  "m_area": "What should echo help with?",
+  "m_areas": [
+    [
+      "finance",
+      "Finance"
+    ],
+    [
+      "office",
+      "Office & operations"
+    ],
+    [
+      "communication",
+      "Meetings & email"
+    ],
+    [
+      "sales",
+      "Sales & marketing"
+    ],
+    [
+      "dev",
+      "Development"
+    ],
+    [
+      "onsite",
+      "Running on-site"
+    ]
+  ],
+  "m_msg": "Anything else?",
+  "m_ph": "Tell us what takes the most time today…",
+  "m_consent": "I agree that blob team a.s. may contact me about my request.",
+  "m_send": "Send request →",
+  "m_thx": "Thank you!",
+  "m_thx_p": "We've got your request. echo will get back to you within one working day.",
+  "todo_num": "add real number"
+}
