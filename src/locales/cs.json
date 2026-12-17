@@ -1175,7 +1175,7 @@
   "po_rc_note": "Ilustrační čísla",
   "hm_pill": "vaše data zůstávají vaše",
   "hm_title": "Mozek vaší firmy bydlí u vás.",
-  "hm_lead": "Většina AI nástrojů posílá vaše faktury, smlouvy a zákazníky do cizího cloudu. echo může běžet na hardwaru ve vaší kanceláři, doma nebo na ranči. Ten hardware vám postavíme a podle toho, co vaše firma potřebuje, doporučíme přesně ty AI modely, které na něm mají běžet. Nic neodejde, dokud to sami nedovolíte.",
+  "hm_lead": "Většina AI nástrojů posílá vaše faktury, smlouvy i soukromí do cizího cloudu. echo může běžet na hardwaru ve vaší kanceláři, doma nebo na ranči. Ten hardware vám postavíme a podle toho, co potřebuje vaše firma i vaše rodina, doporučíme přesně ty AI modely, které na něm mají běžet. Nic neodejde, dokud to sami nedovolíte.",
   "hm_in": "u vás",
   "hm_out": "cloud",
   "hm_items": [
@@ -1222,11 +1222,11 @@
         "Funguje i offline",
         "Jednodušší NIS2, GDPR i audity"
       ],
-      "Finance, právo, zdravotnictví, vývoj, každý, kdo chce mít jistotu."
+      "Rodinné kanceláře, ranče a sídla, finance, právo, zdravotnictví, každý, kdo chce mít jistotu."
     ]
   ],
   "hw_title": "Postavíme vám ho.",
-  "hw_lead": "Nemusíte vědět, co je GPU. Vybereme správné modely pro vaši práci a správný hardware, na kterém poběží. Pak ho postavíme, nainstalujeme a staráme se o něj.",
+  "hw_lead": "Nemusíte vědět, co je GPU. Vybereme správné modely pro vaši firmu i domácnost a správný hardware, na kterém poběží. Pak ho postavíme, nainstalujeme a staráme se o něj.",
   "hw_steps": [
     [
       "search",

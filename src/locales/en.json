@@ -1175,7 +1175,7 @@
   "po_rc_note": "Illustrative figures",
   "hm_pill": "your data stays yours",
   "hm_title": "Your company’s brain lives at your place.",
-  "hm_lead": "Most AI tools send your invoices, contracts and customers to someone else’s cloud. echo can run on hardware in your office, at home or on the ranch. We build that hardware for you and recommend exactly which AI models should run on it, based on what your company needs. Nothing leaves unless you decide it should.",
+  "hm_lead": "Most AI tools send your invoices, contracts and private life to someone else’s cloud. echo can run on hardware in your office, at home or on the ranch. We build that hardware for you and recommend exactly which AI models should run on it, based on what your company and your family need. Nothing leaves unless you decide it should.",
   "hm_in": "at your place",
   "hm_out": "cloud",
   "hm_items": [
@@ -1222,11 +1222,11 @@
         "Works offline",
         "Easier for NIS2, GDPR and audits"
       ],
-      "Finance, law, health, R&D, anyone who simply wants to be sure."
+      "Family offices, ranches and estates, finance, law, health, anyone who simply wants to be sure."
     ]
   ],
   "hw_title": "We build it for you.",
-  "hw_lead": "You don’t need to know what a GPU is. We pick the right models for your work and the right hardware to run them, then build, install and look after it.",
+  "hw_lead": "You don’t need to know what a GPU is. We pick the right models for your business and your household and the right hardware to run them, then build, install and look after it.",
   "hw_steps": [
     [
       "search",
