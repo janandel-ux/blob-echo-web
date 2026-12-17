@@ -11,10 +11,10 @@ import { c, fmt, head } from '../composables/useCopy.js'
         <h2 v-reveal="1" v-html="head(c.c_title)" />
         <p class="lead" v-reveal="2" v-html="fmt(c.c_lead)" />
       </div>
-      <div class="seals">
-        <div v-for="([seal, badge, title, text], i) in c.seals" :key="seal" class="seal-card" v-reveal="Math.min(i % 4, 3) || undefined">
-          <div class="seal"><b>{{ seal }}</b><small>{{ badge }}</small></div>
-          <h4>{{ title }}</h4><p>{{ text }}</p>
+      <div class="seals seals-min">
+        <div v-for="([seal, region], i) in c.seals" :key="seal" class="seal-min" v-reveal="Math.min(i % 4, 3) || undefined">
+          <div class="seal"><b>{{ seal }}</b></div>
+          <small>{{ region }}</small>
         </div>
       </div>
       <div class="trustrow" v-reveal>

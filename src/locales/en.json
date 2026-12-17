@@ -425,8 +425,8 @@
       "y"
     ],
     [
-      "Knows Czech systems",
-      "ABRA, Pohoda, Czech banks",
+      "Knows your systems",
+      "ABRA, Pohoda, banks",
       "n",
       "n",
       "y"
@@ -604,34 +604,36 @@
   "c_lead": "Your auditor, your insurer and your IT will ask. The answers are ready.",
   "seals": [
     [
-      "NIS2",
-      "compliant",
-      "NIS2",
-      "Meets the Czech Cybersecurity Act and NIS2."
+      "SOC 2",
+      "US"
+    ],
+    [
+      "HIPAA",
+      "US"
+    ],
+    [
+      "CCPA",
+      "US"
+    ],
+    [
+      "NIST",
+      "US"
     ],
     [
       "GDPR",
-      "compliant",
-      "GDPR",
-      "Data protection by design, DPA available."
+      "EU"
     ],
     [
-      "AI Act",
-      "ready",
-      "EU AI Act",
-      "Transparency, records, human oversight."
+      "NIS2",
+      "EU"
     ],
     [
       "SSO",
-      "SAML · OIDC",
-      "SSO",
-      "Single sign-on and role-based access."
+      "SAML · OIDC"
     ],
     [
-      "Audit",
-      "log",
-      "Full audit log",
-      "Every action and approval. Can't be deleted."
+      "Audit log",
+      "every action"
     ]
   ],
   "trust": [
@@ -658,11 +660,10 @@
     "Pohoda",
     "Money S3",
     "Helios",
-    "Czech banks",
+    "Banks",
     "Microsoft 365",
     "Google Workspace",
     "Slack",
-    "Shoptet",
     "GitLab",
     "GitHub",
     "M.O.R.T."

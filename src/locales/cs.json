@@ -425,8 +425,8 @@
       "y"
     ],
     [
-      "Zná české systémy",
-      "ABRA, Pohoda, české banky",
+      "Zná vaše systémy",
+      "ABRA, Pohoda, banky",
       "n",
       "n",
       "y"
@@ -604,34 +604,36 @@
   "c_lead": "Váš auditor, pojišťovna i IT se zeptají. Odpovědi máme připravené.",
   "seals": [
     [
-      "NIS2",
-      "splňuje",
-      "NIS2",
-      "Splňuje zákon o kybernetické bezpečnosti a NIS2."
+      "SOC 2",
+      "USA"
+    ],
+    [
+      "HIPAA",
+      "USA"
+    ],
+    [
+      "CCPA",
+      "USA"
+    ],
+    [
+      "NIST",
+      "USA"
     ],
     [
       "GDPR",
-      "splňuje",
-      "GDPR",
-      "Ochrana údajů od základu, smlouva o zpracování."
+      "EU"
     ],
     [
-      "AI Act",
-      "připraveno",
-      "AI Act",
-      "Transparentnost, záznamy, dohled člověka."
+      "NIS2",
+      "EU"
     ],
     [
       "SSO",
-      "SAML · OIDC",
-      "SSO",
-      "Jednotné přihlášení a přístup podle rolí."
+      "SAML · OIDC"
     ],
     [
-      "Audit",
-      "záznam",
-      "Úplný audit",
-      "Každá akce a schválení. Nejde smazat."
+      "Audit log",
+      "každá akce"
     ]
   ],
   "trust": [
@@ -658,11 +660,10 @@
     "Pohoda",
     "Money S3",
     "Helios",
-    "české banky",
+    "Banky",
     "Microsoft 365",
     "Google Workspace",
     "Slack",
-    "Shoptet",
     "GitLab",
     "GitHub",
     "M.O.R.T."
