@@ -945,3 +945,46 @@ footer .wm{color:var(--ink)}
 .hw-around .raw-ico svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .why-compact .wc.big{grid-column:auto!important}
 .why-compact .wc{display:block}
+
+/* v16: why – stejné dlaždice, detail v okně */
+.why-compact{align-items:stretch}
+.why-compact .wc{all:unset;box-sizing:border-box;cursor:pointer;position:relative;display:flex;flex-direction:column;gap:6px;min-height:118px;padding:16px 44px 16px 16px;border-radius:18px;background:#fff;border:1px solid var(--line);transition:transform .25s,box-shadow .25s,border-color .25s}
+.why-compact .wc.big{background:var(--grad);color:#fff;border-color:transparent}
+.why-compact .wc:hover{transform:translateY(-3px);box-shadow:0 18px 34px -22px rgba(15,29,51,.45);border-color:rgba(243,147,47,.5)}
+.why-compact .wc:focus-visible{outline:2px solid var(--orange);outline-offset:3px}
+.why-compact .wc h3{font-size:15.5px;line-height:1.25;margin:0}
+.why-compact .wc-plus{right:14px;top:14px}
+.wm-back{position:fixed;inset:0;z-index:200;background:rgba(15,29,51,.45);backdrop-filter:blur(6px);display:grid;place-items:center;padding:20px}
+.wm-card{position:relative;width:min(520px,100%);background:#fff;border-radius:26px;padding:30px 30px 22px;box-shadow:0 40px 90px -30px rgba(15,29,51,.6)}
+.wm-card .n{font:600 12px var(--head);color:var(--orange-d)}
+.wm-card h3{font-size:clamp(22px,2.4vw,28px);margin:8px 0 10px}
+.wm-card p{font-size:15.5px;line-height:1.6;color:var(--ink2);margin:0}
+.wm-card .vs{margin-top:16px;padding:12px 14px;background:#f6f2ec;border-radius:14px;font-size:13.5px;color:var(--ink2)}
+.wm-card .vs small{display:block;font:600 10.5px var(--head);text-transform:uppercase;letter-spacing:.06em;color:var(--ink3);margin-bottom:2px}
+.wm-x{all:unset;cursor:pointer;position:absolute;right:16px;top:16px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-size:22px;background:#f3eee6;color:var(--ink)}
+.wm-nav{display:flex;justify-content:flex-end;gap:8px;margin-top:16px}
+.wm-nav button{all:unset;cursor:pointer;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line);color:var(--ink)}
+.wm-nav button:hover,.wm-x:hover{background:var(--ink);color:#fff}
+.wm-fade-enter-active,.wm-fade-leave-active{transition:opacity .25s}
+.wm-fade-enter-active .wm-card,.wm-fade-leave-active .wm-card{transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.wm-fade-enter-from,.wm-fade-leave-to{opacity:0}
+.wm-fade-enter-from .wm-card{transform:translateY(14px) scale(.97)}
+@media(max-width:900px){.why-compact .wc{min-height:96px}}
+
+/* v16: den s echem – vodorovně, minimalisticky */
+.day-v .vline{max-width:none;display:grid;grid-template-columns:repeat(6,1fr);gap:0;margin-top:36px}
+.day-v .vline::before{left:calc(100%/12);right:calc(100%/12);top:33px;bottom:auto;width:auto;height:2px;background:linear-gradient(90deg,var(--ink),var(--amber,#f3932f) 70%,#2b2f5a)}
+.day-v .vline li{display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;padding:0 8px}
+.day-v time{padding:0;text-align:center;font-size:13px}
+.day-v .vdot{margin:0}
+.day-v .vtxt{display:flex;flex-direction:column;gap:3px;font-size:13px;line-height:1.35;max-width:170px}
+.day-v .vtxt b{margin:0;font-size:14px}
+.day-v .vtxt b::after{content:none}
+@media(max-width:900px){
+  .day-v .vline{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;margin-left:-20px;margin-right:-20px;padding-left:20px;padding-right:20px;scrollbar-width:none}
+  .day-v .vline::-webkit-scrollbar{display:none}
+  .day-v .vline::before{display:none}
+  .day-v .vline li{flex:0 0 42%;scroll-snap-align:start;position:relative}
+  .day-v .vline li::before{content:"";position:absolute;left:0;right:0;top:33px;height:2px;background:rgba(15,29,51,.18)}
+  .day-v .vline li:first-child::before{left:50%}.day-v .vline li:last-child::before{right:50%}
+}

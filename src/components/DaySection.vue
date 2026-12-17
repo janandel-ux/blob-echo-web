@@ -12,7 +12,7 @@ import { c, fmt, head } from '../composables/useCopy.js'
       <ol class="vline">
         <li v-for="([time, label, , , kind], i) in c.tl" :key="time" :class="kind" v-reveal="(i % 3) || undefined">
           <time>{{ time }}</time><span class="vdot" />
-          <span class="vtxt"><b>{{ label }}</b> {{ c.tl_s[i] }}</span>
+          <span class="vtxt"><b>{{ label }}</b><span>{{ c.tl_s[i] }}</span></span>
         </li>
       </ol>
     </div>
