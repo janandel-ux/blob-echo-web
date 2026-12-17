@@ -4,7 +4,7 @@
   --orange:#F3932F;--orange-d:#d46d18;--peach:#fde7d2;--amber:#ffb266;
   --grad:linear-gradient(120deg,#0b2133 0%,#13213a 58%,#36230f 100%);
   --r-xl:26px;--r-lg:20px;--r-md:14px;
-  --head:'Bricolage Grotesque',system-ui,sans-serif;--body:'Inter',system-ui,sans-serif;
+  --head:'Bricolage Grotesque Variable','Bricolage Grotesque',system-ui,sans-serif;--body:'Inter',system-ui,sans-serif;
   --shadow:0 18px 44px -24px rgba(15,29,51,.22);
 }
 *{box-sizing:border-box;margin:0;padding:0}
