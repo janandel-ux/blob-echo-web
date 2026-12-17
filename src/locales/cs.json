@@ -951,19 +951,19 @@
   "po_rc_rows": [
     [
       "Zpracované faktury",
-      "[--]"
+      "214"
     ],
     [
       "Ušetřené hodiny",
-      "[--]"
+      "46"
     ],
     [
       "Zachycené chyby",
-      "[--]"
+      "9"
     ],
     [
       "Schválené platby",
-      "[--]"
+      "61"
     ]
   ],
   "po_rc_paid": "echo se zaplatilo",
@@ -1171,5 +1171,83 @@
   ],
   "now": "teď",
   "p_mind": "v hlavě",
-  "p_log": "dnes hotovo s echem"
+  "p_log": "dnes hotovo s echem",
+  "po_rc_note": "Ilustrační čísla",
+  "hm_pill": "vaše data zůstávají vaše",
+  "hm_title": "Mozek vaší firmy bydlí u vás.",
+  "hm_lead": "Většina AI nástrojů posílá vaše faktury, smlouvy a zákazníky do cizího cloudu. echo může běžet na hardwaru ve vaší kanceláři, doma nebo na ranči. Ten hardware vám postavíme a podle toho, co vaše firma potřebuje, doporučíme přesně ty AI modely, které na něm mají běžet. Nic neodejde, dokud to sami nedovolíte.",
+  "hm_in": "u vás",
+  "hm_out": "cloud",
+  "hm_items": [
+    "vaše data",
+    "AI modely",
+    "vy"
+  ],
+  "hm_for": "pro koho",
+  "hm_modes": [
+    [
+      "cloud",
+      "nejrychlejší start",
+      "Cloudová AI.",
+      "echo běží na naší infrastruktuře a používá nejsilnější cloudové modely. Nic neinstalujete, spuštění během pár dní.",
+      "šifrované spojení",
+      [
+        "Spuštění do pár dní, bez hardwaru",
+        "Nejschopnější dostupné modely",
+        "Provoz, zabezpečení i aktualizace řešíme my"
+      ],
+      "Na vyzkoušení nebo pro firmy bez citlivých dat."
+    ],
+    [
+      "hybrid",
+      "to nejlepší z obou",
+      "Lokál + cloud.",
+      "echo, jeho paměť i vaše data bydlí u vás. Do cloudového modelu odchází jen konkrétní úkol, nikdy celý archiv.",
+      "jen úkol, nikdy archiv",
+      [
+        "Data i paměť zůstávají v budově",
+        "Velké modely na vyžádání pro nejtěžší úkoly",
+        "Menší hardware než plně lokální řešení"
+      ],
+      "Většina firem: soukromí tam, kde je potřeba, výkon, když ho chcete."
+    ],
+    [
+      "local",
+      "maximální soukromí",
+      "Jen u vás.",
+      "Všechno běží na hardwaru, který vám postavíme: echo, modely i data. Funguje i bez internetu.",
+      "bez připojení",
+      [
+        "Žádná data neopustí vaše zdi",
+        "Funguje i offline",
+        "Jednodušší NIS2, GDPR i audity"
+      ],
+      "Finance, právo, zdravotnictví, vývoj, každý, kdo chce mít jistotu."
+    ]
+  ],
+  "hw_title": "Postavíme vám ho.",
+  "hw_lead": "Nemusíte vědět, co je GPU. Vybereme správné modely pro vaši práci a správný hardware, na kterém poběží. Pak ho postavíme, nainstalujeme a staráme se o něj.",
+  "hw_steps": [
+    [
+      "search",
+      "Zjistíme, co potřebujete",
+      "Vaše procesy, objemy a jak citlivá jsou vaše data."
+    ],
+    [
+      "cpu",
+      "Vybereme modely a hardware",
+      "Od malé krabičky pod stůl po GPU server. Nic navíc."
+    ],
+    [
+      "key",
+      "Postavíme a nainstalujeme",
+      "V kanceláři, doma nebo na ranči. Zapojené, zabezpečené, otestované."
+    ],
+    [
+      "shield",
+      "Postaráme se o něj",
+      "Aktualizace, dohled a podpora. Vy echo jen používáte."
+    ]
+  ],
+  "hw_cta": "Najít správné řešení"
 }

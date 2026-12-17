@@ -5,10 +5,10 @@ import p1 from '../assets/phones/phone-1.webp'
 import p2 from '../assets/phones/phone-2.webp'
 import p3 from '../assets/phones/phone-3.webp'
 
-// Poloha zelené obrazovky ve fotkách (změřeno z pixelů, +2 px přesah přes okraj zelené).
-const S1 = { l: 36.5, t: 20.3, w: 34.0, h: 59.1, rx: 10.7, ry: 4.9 }
-const S2 = { l: 33.0, t: 16.5, w: 33.9, h: 59.1, rx: 10.6, ry: 4.8 }
-const S3 = { l: 28.1, t: 24.8, w: 29.8, h: 51.0, rx: 10.0, ry: 4.6 }
+// Rohy zelené obrazovky ve fotkách (px, změřeno z pixelů: proložení hran přímkami).
+const Q1 = [[586, 408], [1116.4, 408], [1128.1, 1586], [586, 1586]]
+const Q2 = [[529, 331], [1063.2, 331], [1068.9, 1509.1], [532.7, 1509.1]]
+const Q3 = [[452, 497], [905.2, 497], [925.8, 1515], [452, 1515]]
 import Wordmark from './Wordmark.vue'
 import { c, fmt, head } from '../composables/useCopy.js'
 import { onceVisible } from '../directives/reveal.js'
@@ -36,7 +36,7 @@ onUnmounted(() => clearInterval(timer))
       <div class="phones">
         <!-- 1 · zamykací obrazovka s notifikacemi -->
         <figure v-reveal>
-          <PhotoPhone :src="p1" :screen="S1" dark :time="c.po_time">
+          <PhotoPhone :src="p1" :quad="Q1" dark :time="c.po_time">
             <div class="lock">
               <div class="lock-date">{{ c.po_date }}</div>
               <div class="lock-time">{{ c.po_time }}</div>
@@ -52,7 +52,7 @@ onUnmounted(() => clearInterval(timer))
 
         <!-- 2 · schválení faktury -->
         <figure v-reveal="1" class="mid">
-          <PhotoPhone :src="p2" :screen="S2" :time="c.po_time">
+          <PhotoPhone :src="p2" :quad="Q2" :time="c.po_time">
             <div class="app-head"><Wordmark size="20px" /><span>{{ c.po_ap_t }}</span></div>
             <div class="inv">
               <small>{{ c.po_ap_sup }}</small>
@@ -71,10 +71,12 @@ onUnmounted(() => clearInterval(timer))
 
         <!-- 3 · měsíční účtenka -->
         <figure v-reveal="2">
-          <PhotoPhone :src="p3" :screen="S3" :time="c.po_time">
+          <PhotoPhone :src="p3" :quad="Q3" :radius="0.1" :time="c.po_time">
             <div class="app-head"><Wordmark size="20px" /><span>{{ c.po_rc_t }}</span></div>
             <div class="receipt">
+              <small class="rc-note">{{ c.po_rc_note }}</small>
               <div v-for="[k, v] in c.po_rc_rows" :key="k" class="rc-row"><span>{{ k }}</span><b>{{ v }}</b></div>
+              <div class="rc-bars"><i v-for="(v, i) in [38, 55, 71, 90]" :key="i" :style="{ height: v + '%' }" /></div>
               <div class="rc-paid">✓ <span v-html="fmt(c.po_rc_paid)" /></div>
             </div>
           </PhotoPhone>

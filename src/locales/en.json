@@ -951,19 +951,19 @@
   "po_rc_rows": [
     [
       "Invoices handled",
-      "[--]"
+      "214"
     ],
     [
       "Hours saved",
-      "[--]"
+      "46"
     ],
     [
       "Mistakes caught",
-      "[--]"
+      "9"
     ],
     [
       "Payments approved",
-      "[--]"
+      "61"
     ]
   ],
   "po_rc_paid": "echo paid for itself",
@@ -1171,5 +1171,83 @@
   ],
   "now": "now",
   "p_mind": "on your mind",
-  "p_log": "done by echo today"
+  "p_log": "done by echo today",
+  "po_rc_note": "Illustrative figures",
+  "hm_pill": "your data stays yours",
+  "hm_title": "Your company’s brain lives at your place.",
+  "hm_lead": "Most AI tools send your invoices, contracts and customers to someone else’s cloud. echo can run on hardware in your office, at home or on the ranch. We build that hardware for you and recommend exactly which AI models should run on it, based on what your company needs. Nothing leaves unless you decide it should.",
+  "hm_in": "at your place",
+  "hm_out": "cloud",
+  "hm_items": [
+    "your data",
+    "AI models",
+    "you"
+  ],
+  "hm_for": "best for",
+  "hm_modes": [
+    [
+      "cloud",
+      "fastest start",
+      "Cloud AI.",
+      "echo runs on our infrastructure and uses the strongest cloud models. Nothing to install, live in days.",
+      "encrypted connection",
+      [
+        "Live in days, no hardware",
+        "The most capable models available",
+        "We run, secure and update it"
+      ],
+      "Trying echo out, or companies without sensitive data."
+    ],
+    [
+      "hybrid",
+      "the best of both",
+      "Local + cloud.",
+      "echo, its memory and your data live at your place. Only the single task goes out to a cloud model, never the archive.",
+      "only the task, never the archive",
+      [
+        "Your data and memory stay in the building",
+        "Big models on demand for the hardest jobs",
+        "Smaller hardware than fully local"
+      ],
+      "Most companies: privacy where it matters, power when you need it."
+    ],
+    [
+      "local",
+      "maximum privacy",
+      "Only at your place.",
+      "Everything runs on hardware we build for you: echo, the models and your data. It keeps working even without the internet.",
+      "no connection needed",
+      [
+        "No data ever leaves your walls",
+        "Works offline",
+        "Easier for NIS2, GDPR and audits"
+      ],
+      "Finance, law, health, R&D, anyone who simply wants to be sure."
+    ]
+  ],
+  "hw_title": "We build it for you.",
+  "hw_lead": "You don’t need to know what a GPU is. We pick the right models for your work and the right hardware to run them, then build, install and look after it.",
+  "hw_steps": [
+    [
+      "search",
+      "We map what you need",
+      "Your processes, your volumes, how sensitive your data is."
+    ],
+    [
+      "cpu",
+      "We pick models and hardware",
+      "From a compact box under the desk to a GPU server. No more than you need."
+    ],
+    [
+      "key",
+      "We build and install it",
+      "At your office, at home or on the ranch. Plugged in, secured and tested."
+    ],
+    [
+      "shield",
+      "We look after it",
+      "Updates, monitoring and support. You just use echo."
+    ]
+  ],
+  "hw_cta": "Find the right setup"
 }

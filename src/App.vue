@@ -4,6 +4,7 @@ import HeroScenes from './components/HeroScenes.vue'
 import DoneMarquee from './components/DoneMarquee.vue'
 import ProblemSection from './components/ProblemSection.vue'
 import TenXSection from './components/TenXSection.vue'
+import HomeSection from './components/HomeSection.vue'
 import SetupSection from './components/SetupSection.vue'
 import PocketSection from './components/PocketSection.vue'
 import HowSection from './components/HowSection.vue'
@@ -30,6 +31,7 @@ import { locale } from './composables/useCopy.js'
     <DoneMarquee />
     <ProblemSection />
     <TenXSection />
+    <HomeSection />
     <SetupSection />
     <PocketSection />
     <HowSection />
