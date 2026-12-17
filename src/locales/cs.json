@@ -1333,5 +1333,24 @@
     "přechází ke strategické práci"
   ],
   "of_note": "Ilustrační model podle našich odhadů. Skutečná čísla závisí na vašich procesech, spočítáme je s vámi.",
-  "of_dec": ","
+  "of_dec": ",",
+  "u_short": "blob.team staví software a provozuje servery, sítě a zabezpečení pro firmy, jako je ta vaše. Sami provozujeme celou skupinu firem. Tam echo vzniklo: potřebovali jsme ho sami.",
+  "u_pts": [
+    [
+      "Vaše systémy známe",
+      "ABRA, banky, e-shopy, servery."
+    ],
+    [
+      "AI tam, kde jste",
+      "Hardware stavíme a provozujeme."
+    ],
+    [
+      "Bezpečnost je náš obor",
+      "Sítě, firewally, NIS2."
+    ],
+    [
+      "Používáme ho první",
+      "Každá funkce nejdřív běží v našich firmách."
+    ]
+  ]
 }

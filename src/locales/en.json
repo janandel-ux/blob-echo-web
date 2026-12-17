@@ -1333,5 +1333,24 @@
     "moves to strategic work"
   ],
   "of_note": "Illustrative model based on our estimates. Real numbers depend on your processes; we work them out with you.",
-  "of_dec": "."
+  "of_dec": ".",
+  "u_short": "blob.team builds software and runs servers, networks and security for companies like yours. We run our own group of companies too. That is where echo was born: we needed it ourselves.",
+  "u_pts": [
+    [
+      "We know your systems",
+      "ABRA, banks, e-shops, servers."
+    ],
+    [
+      "AI where you are",
+      "We build and run the hardware."
+    ],
+    [
+      "Security is our trade",
+      "Networks, firewalls, NIS2."
+    ],
+    [
+      "We use it first",
+      "Every feature runs in our own companies first."
+    ]
+  ]
 }

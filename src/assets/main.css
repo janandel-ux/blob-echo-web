@@ -1083,3 +1083,15 @@ footer .wm{color:var(--ink)}
 .us-dark .diff p{color:#c1cbd6}
 .us-dark .diff .ico{background:rgba(255,255,255,.08);color:var(--amber)}
 .us-dark h2{color:#fff}
+
+/* v22: „o nás“ – minimalistický tmavý pruh, bez rámečků a bublin */
+.us-min{padding:clamp(64px,9vw,110px) 0!important;margin:8px 12px!important}
+.us-min::before{opacity:.6}
+.us-min h2{font-size:clamp(40px,6vw,80px);line-height:1;letter-spacing:-.035em;color:#fff;margin:0;max-width:900px}
+.us-min .us-lead{max-width:640px;margin:20px 0 0;font-size:17px;line-height:1.6;color:#c1cbd6}
+.us-pts{list-style:none;margin:clamp(40px,6vw,64px) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+.us-pts li{border-top:1px solid rgba(255,255,255,.18);padding-top:16px;display:flex;flex-direction:column;gap:6px}
+.us-pts b{font:600 16px var(--head);color:#fff;text-transform:lowercase}
+.us-pts span{font-size:14px;color:#9aa8b8;line-height:1.5}
+@media(max-width:900px){.us-pts{grid-template-columns:1fr 1fr;gap:22px}.us-min{margin:8px 6px!important}}
+@media(max-width:520px){.us-pts{grid-template-columns:1fr}}
