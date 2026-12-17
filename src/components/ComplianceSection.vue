@@ -23,7 +23,14 @@ import { logo } from '../logos.js'
       </div>
       <div class="integr" v-reveal>
         <h4>{{ c.c_int }}</h4>
-        <div class="logos"><span v-for="l in c.logos" :key="l" :class="{ lg: logo(l) }"><template v-if="logo(l)"><img :src="logo(l).src" :alt="logo(l).alt"><b v-if="logo(l).label">{{ logo(l).label }}</b></template><template v-else>{{ l }}</template></span><span class="more">{{ c.logos_more }}</span></div>
+        <div class="marq" aria-label="integrations">
+          <div class="marq-track">
+            <span v-for="(l, i) in [...c.logos, ...c.logos]" :key="i" :class="{ lg: logo(l) }" :aria-hidden="i >= c.logos.length">
+              <template v-if="logo(l)"><img :src="logo(l).src" :alt="logo(l).alt"><b v-if="logo(l).label">{{ logo(l).label }}</b></template><template v-else>{{ l }}</template>
+            </span>
+          </div>
+        </div>
+        <span class="marq-more">{{ c.logos_more }}</span>
       </div>
     </div>
   </section>

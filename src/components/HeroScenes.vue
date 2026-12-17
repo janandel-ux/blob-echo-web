@@ -7,7 +7,7 @@ import Wordmark from './Wordmark.vue'
 import { c, fmt, head } from '../composables/useCopy.js'
 import { openDemo } from '../composables/useDemo.js'
 
-const DURATION = 12000
+const DURATION = 14000
 // Kde v obrázku (16:9) leží notifikace: levý horní roh v % šířky a výšky obrázku.
 // pin = místo pro ukazatel „echo poslouchá“ (nad zařízením echo na stole).
 const POS = {
@@ -35,29 +35,32 @@ let timer
 // Notifikace u zařízení: postupně přibývají (max. 3 naráz), nejnovější nahoře.
 const stack = ref([])
 let fi = 0, uid = 0, feedTimer
+let startT
+// Zprávy naskakují jedna po druhé; po poslední se zastaví a zůstanou, jak jsou.
 function feedStart() {
-  clearInterval(feedTimer); stack.value = []; fi = 0
+  clearInterval(feedTimer); clearTimeout(startT); stack.value = []; fi = 0
   const sc = scenes.value[active.value]
   // porada: věta ze schůzky, za chvíli pod ní akce echa (max. 2 výměny naráz)
   if (sc.talk && sc.talk.length) {
+    const list = sc.talk.slice(0, 4)
     const say = () => {
-      const it = { id: uid++, m: sc.talk[fi++ % sc.talk.length], done: false }
+      if (fi >= list.length) { clearInterval(feedTimer); return }
+      const it = { id: uid++, m: list[fi++], done: false }
       stack.value.unshift(it)
       if (stack.value.length > 2) stack.value.pop()
-      setTimeout(() => { const x = stack.value.find((y) => y.id === it.id); if (x) x.done = true }, 1300)
+      setTimeout(() => { const x = stack.value.find((y) => y.id === it.id); if (x) x.done = true }, 1500)
     }
-    setTimeout(say, 600)
-    feedTimer = setInterval(say, 3800)
+    startT = setTimeout(() => { say(); feedTimer = setInterval(say, 3400) }, 700)
     return
   }
   const feed = sc.feed || []
   if (!feed.length) return
   const push = () => {
-    stack.value.unshift({ id: uid++, m: feed[fi++ % feed.length] })
+    if (fi >= feed.length) { clearInterval(feedTimer); return }
+    stack.value.unshift({ id: uid++, m: feed[fi++] })
     if (stack.value.length > 3) stack.value.pop()
   }
-  setTimeout(push, 700)
-  feedTimer = setInterval(push, 2600)
+  startT = setTimeout(() => { push(); feedTimer = setInterval(push, 2700) }, 900)
 }
 
 function go(i) {
@@ -88,7 +91,7 @@ const onKey = (e) => { if (e.key === 'ArrowRight') next(); if (e.key === 'ArrowL
 const onVis = () => setPaused(document.hidden)
 
 onMounted(() => { feedStart(); schedule(); document.addEventListener('visibilitychange', onVis) })
-onUnmounted(() => { clearTimeout(timer); clearInterval(feedTimer); document.removeEventListener('visibilitychange', onVis) })
+onUnmounted(() => { clearTimeout(timer); clearInterval(feedTimer); clearTimeout(startT); document.removeEventListener('visibilitychange', onVis) })
 </script>
 
 <template>

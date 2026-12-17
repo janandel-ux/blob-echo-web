@@ -1310,3 +1310,26 @@ section[id],div[id="start"]{scroll-margin-top:84px}
 .logos span.lg b{font-weight:600;font-size:13px;color:var(--ink)}
 @media(max-width:900px){.logos span.lg img{height:17px}.eb-logos li.lg img{height:16px}}
 .logos span{min-height:40px;display:inline-flex;align-items:center}
+
+/* v29: pomalejší, měkčí náběh zpráv v karuselu */
+.nstack-enter-active{transition:opacity .9s ease,transform 1.1s cubic-bezier(.16,.84,.3,1)!important}
+.nstack-enter-from{opacity:0;transform:translateY(-18px) scale(.97)!important}
+.nstack-move{transition:transform 1s cubic-bezier(.16,.84,.3,1)!important}
+.nstack-leave-active{transition:opacity .6s ease,transform .6s ease!important}
+/* v29: AI loga zarovnaná – stejně široká ikona + název */
+.eb-logos li.lg{display:grid;grid-template-columns:22px 1fr;align-items:center;gap:10px}
+.eb-logos li.lg img{width:22px;height:22px;max-width:none;object-fit:contain}
+.eb-logos li:not(.lg){padding-left:42px}
+
+/* v29: loga integrací jako nekonečný běžící pás */
+.integr{text-align:center}
+.marq{position:relative;overflow:hidden;margin:14px 0 0;-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.marq-track{display:flex;gap:10px;width:max-content;animation:marq 42s linear infinite}
+.marq:hover .marq-track{animation-play-state:paused}
+@keyframes marq{to{transform:translateX(calc(-50% - 5px))}}
+.marq-track span{flex:none;display:inline-flex;align-items:center;gap:8px;height:48px;padding:0 18px;border-radius:14px;background:#fff;border:1px solid var(--line);font-size:13px;color:var(--ink2)}
+.marq-track span img{height:22px;width:auto;max-width:120px;display:block}
+.marq-track span b{font-weight:600;font-size:13px;color:var(--ink)}
+.marq-more{display:inline-block;margin-top:14px;font-size:12.5px;font-weight:600;color:var(--ink);background:var(--peach,#fde6cf);padding:6px 14px;border-radius:999px}
+@media(prefers-reduced-motion:reduce){.marq-track{animation:none;flex-wrap:wrap;justify-content:center;width:auto}}
+@media(max-width:900px){.marq-track span{height:42px;padding:0 14px}.marq-track span img{height:18px}}

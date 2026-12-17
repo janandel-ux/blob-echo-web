@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256"><!-- M.O.R.T. mark: Mort the mouse lemur — simplified for the small sidebar dot
+       (18px): a bold brand-orange head with the huge glossy eyes the character is
+       known for, so it reads even where a detailed portrait would blur. -->
+
+  <!-- ears -->
+  <circle cx="66" cy="94" r="32" fill="#FF702B"/>
+  <circle cx="190" cy="94" r="32" fill="#FF702B"/>
+
+  <!-- head -->
+  <ellipse cx="128" cy="142" rx="98" ry="86" fill="#FF702B"/>
+
+  <!-- huge glossy eyes, close together -->
+  <ellipse cx="98" cy="140" rx="40" ry="46" fill="#241812"/>
+  <ellipse cx="158" cy="140" rx="40" ry="46" fill="#241812"/>
+  <!-- catchlights -->
+  <circle cx="84" cy="118" r="16" fill="#ffffff"/>
+  <circle cx="115" cy="158" r="6" fill="#ffffff"/>
+  <circle cx="144" cy="118" r="16" fill="#ffffff"/>
+  <circle cx="175" cy="158" r="6" fill="#ffffff"/>
+
+  <!-- snout + nose -->
+  <ellipse cx="128" cy="184" rx="34" ry="24" fill="#d9822f"/>
+  <circle cx="128" cy="178" r="9" fill="#241812"/>
+  <ellipse cx="128" cy="202" rx="11" ry="7" fill="#241812"/>
+</svg>
