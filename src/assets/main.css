@@ -1144,3 +1144,46 @@ footer .wm{color:var(--ink)}
 .fm-more-m{display:none}
 @media(max-width:900px){.fm-more-m{display:block;margin:10px 0 0;font-size:13px;color:var(--ink3)}}
 @media(max-width:900px){.fm-line{display:none}}
+
+/* v24: kotvy – sekce nekončí pod pevným menu; mobilní menu */
+body{overflow-x:clip}
+section[id],div[id="start"]{scroll-margin-top:84px}
+#start{scroll-margin-top:96px}
+.burger,.mnav{display:none}
+@media(max-width:900px){
+  nav{flex-wrap:wrap;border-radius:26px}
+  .burger{all:unset;cursor:pointer;display:grid;place-content:center;gap:5px;width:38px;height:38px;border-radius:50%;background:#f3eee6;margin-left:4px}
+  .burger i{display:block;width:16px;height:2px;border-radius:2px;background:var(--ink);transition:transform .3s}
+  nav.open .burger i:first-child{transform:translateY(3.5px) rotate(45deg)}
+  nav.open .burger i:last-child{transform:translateY(-3.5px) rotate(-45deg)}
+  nav .mnav{display:flex;flex-direction:column;gap:0;width:100%;max-height:0;overflow:hidden;transition:max-height .35s ease,padding .35s;padding:0 6px;list-style:none;font-size:16px;font-weight:600}
+  nav.open .mnav{max-height:320px;padding:8px 6px 6px}
+  nav .mnav a{display:block;padding:11px 4px;border-top:1px solid var(--line);color:var(--ink);text-transform:lowercase}
+}
+
+/* v24: záložka splývá s panelem obsahu (jako složka) */
+.fm-tabs{border-bottom:0;gap:4px;align-items:flex-end}
+.fm-tabs button{padding:12px 18px 14px;border-radius:18px 18px 0 0;transition:background .3s,color .25s}
+.fm-tabs button::after{left:18px;right:18px;bottom:8px}
+.fm-tabs button.on{background:#f6f1ea}
+.fm-tabs button.on::after{transform:scaleX(0)}
+.fm-tabs button:hover:not(.on){background:#faf7f2}
+.fm-more{align-self:center;padding:0 4px}
+.fm-panel{background:#f6f1ea;border-radius:24px;padding:6px 28px 22px;transition:border-radius .3s}
+.fm-panel.first{border-top-left-radius:0}
+.fm-panel .fm-dot{background:#f6f1ea}
+.fm-panel .fm-step.past .fm-dot,.fm-panel .fm-step.now .fm-dot{background:var(--ink)}
+.fm-panel .fm-step.you.now .fm-dot,.fm-panel .fm-step.you.past .fm-dot{background:var(--orange,#f3932f)}
+.fm-panel .fm-line{background:#e3dbcf}
+.fm-panel .fm-foot{border-top-color:#e3dbcf}
+@media(max-width:900px){
+  .fm-tabs{gap:2px;margin:0 -20px;padding:0 20px}
+  .fm-tabs button{padding:10px 14px 12px}
+  .fm-panel{padding:4px 18px 18px;border-radius:20px}
+  .fm-panel.first{border-top-left-radius:20px}
+}
+.fm-top{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:4px 16px;margin-bottom:10px}
+.fm-top .fm-five{margin:0}
+.fm-top .fm-more{margin:0;padding:0;font-size:13px;color:var(--ink3)}
+@media(max-width:900px){.fm-top .fm-more{display:block}}
+@media(max-width:900px){.fm-panel.first{border-top-left-radius:0}}

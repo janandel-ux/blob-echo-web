@@ -28,15 +28,14 @@ onUnmounted(() => clearTimeout(timer))
         <p class="lead" v-reveal="2" v-html="fmt(c.f_lead)" />
       </div>
       <div class="flow-min" v-reveal>
-        <p class="fm-five">{{ c.f_five }}</p>
+        <div class="fm-top"><p class="fm-five">{{ c.f_five }}</p><span class="fm-more">{{ c.f_more }}</span></div>
         <div class="fm-tabs" role="tablist">
           <button v-for="(k, i) in c.cats" :key="k.k" role="tab" :aria-selected="i === ci" :class="{ on: i === ci }" @click="pick(i)">
             <small>0{{ i + 1 }}</small>{{ k.k }}
           </button>
-          <span class="fm-more">{{ c.f_more }}</span>
         </div>
-        <p class="fm-more-m">{{ c.f_more }}</p>
 
+        <div class="fm-panel" :class="{ first: ci === 0 }">
         <Transition name="capfade" mode="out-in">
           <div :key="ci" class="fm-title"><h3 v-html="head(cat.t)" /><p v-html="fmt(cat.d)" /></div>
         </Transition>
@@ -55,6 +54,7 @@ onUnmounted(() => clearTimeout(timer))
         <div class="fm-foot">
           <span v-html="current[3] ? c.f_pause : c.f_go" />
           <span v-html="c.f_foot" />
+        </div>
         </div>
       </div>
     </div>
