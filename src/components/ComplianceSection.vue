@@ -23,7 +23,6 @@ import { c, fmt, head } from '../composables/useCopy.js'
       <div class="integr" v-reveal>
         <h4>{{ c.c_int }}</h4>
         <div class="logos"><span v-for="l in c.logos" :key="l">{{ l }}</span><span class="more">{{ c.logos_more }}</span></div>
-        <span class="todo">{{ c.todo_list }}</span>
       </div>
     </div>
   </section>

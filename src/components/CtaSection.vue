@@ -2,6 +2,7 @@
 import Logo from './Logo.vue'
 import { c, fmt, head } from '../composables/useCopy.js'
 import { openDemo } from '../composables/useDemo.js'
+import { reopenConsent } from '../composables/useConsent.js'
 </script>
 
 <template>
@@ -20,6 +21,6 @@ import { openDemo } from '../composables/useDemo.js'
     </div>
   </section>
   <footer>
-    <div class="wrap"><Logo /><span>{{ c.foot }}</span></div>
+    <div class="wrap"><Logo /><span class="foot-r"><a href="#" @click="reopenConsent">{{ c.ck_footer }}</a><span>{{ c.foot }}</span></span></div>
   </footer>
 </template>

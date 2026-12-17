@@ -881,5 +881,21 @@
   "m_send": "Send request →",
   "m_thx": "Thank you!",
   "m_thx_p": "We've got your request. echo will get back to you within one working day.",
-  "todo_num": "add real number"
+  "todo_num": "add real number",
+  "ck_title": "Cookies, briefly",
+  "ck_text": "We only use what the site needs, like remembering your language. Analytics only with your consent. Nothing is sold.",
+  "ck_accept": "Accept all",
+  "ck_reject": "Reject",
+  "ck_settings": "Settings",
+  "ck_save": "Save choice",
+  "ck_nec": "Necessary",
+  "ck_nec_d": "Language and your cookie choice. Always on.",
+  "ck_always": "always on",
+  "ck_an": "Analytics",
+  "ck_an_d": "Anonymous traffic stats to improve the site.",
+  "ck_mk": "Marketing",
+  "ck_mk_d": "Measuring campaigns and showing relevant ads.",
+  "ck_policy": "Privacy policy",
+  "ck_policy_href": "#privacy",
+  "ck_footer": "Cookie settings"
 }

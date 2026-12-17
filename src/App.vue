@@ -15,6 +15,7 @@ import AboutSection from './components/AboutSection.vue'
 import FaqSection from './components/FaqSection.vue'
 import CtaSection from './components/CtaSection.vue'
 import DemoModal from './components/DemoModal.vue'
+import CookieBar from './components/CookieBar.vue'
 import { locale } from './composables/useCopy.js'
 </script>
 
@@ -39,4 +40,5 @@ import { locale } from './composables/useCopy.js'
     <CtaSection />
   </main>
   <DemoModal />
+  <CookieBar />
 </template>

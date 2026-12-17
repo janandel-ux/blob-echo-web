@@ -881,5 +881,21 @@
   "m_send": "Odeslat poptávku →",
   "m_thx": "Děkujeme!",
   "m_thx_p": "Poptávku máme. echo se vám ozve do jednoho pracovního dne.",
-  "todo_num": "doplnit skutečné číslo"
+  "todo_num": "doplnit skutečné číslo",
+  "ck_title": "Cookies, stručně",
+  "ck_text": "Používáme jen to, co web potřebuje, třeba zapamatování jazyka. Analytiku jen s vaším souhlasem. Nic neprodáváme.",
+  "ck_accept": "Přijmout vše",
+  "ck_reject": "Odmítnout",
+  "ck_settings": "Nastavení",
+  "ck_save": "Uložit volbu",
+  "ck_nec": "Nezbytné",
+  "ck_nec_d": "Jazyk a vaše volba cookies. Vždy zapnuté.",
+  "ck_always": "vždy zapnuto",
+  "ck_an": "Analytické",
+  "ck_an_d": "Anonymní statistiky návštěvnosti pro zlepšení webu.",
+  "ck_mk": "Marketingové",
+  "ck_mk_d": "Měření kampaní a zobrazování relevantní reklamy.",
+  "ck_policy": "Zásady ochrany osobních údajů",
+  "ck_policy_href": "#privacy",
+  "ck_footer": "Nastavení cookies"
 }

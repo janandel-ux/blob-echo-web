@@ -1,7 +1,12 @@
 <script setup>
 import { c, fmt, head } from '../composables/useCopy.js'
 
-const MK = { y: ['y', '✓'], p: ['p', '~'], n: ['n', '–'] }
+// Značky v tabulce jako SVG, aby byly přesně uprostřed výplně.
+const MK = {
+  y: ['y', '<path d="m6.5 12.5 3.5 3.5 7.5-8"/>'],
+  p: ['p', '<path d="M6 13.5c2-3 4-3 6 0s4 3 6 0"/>'],
+  n: ['n', '<path d="M7 12h10"/>'],
+}
 </script>
 
 <template>
@@ -27,16 +32,16 @@ const MK = { y: ['y', '✓'], p: ['p', '~'], n: ['n', '–'] }
             <div /><div>{{ c.w_c1 }}</div><div>{{ c.w_c2 }}</div>
             <div class="us-col"><span class="logo" style="color:#fff;font-size:16px">echo<span class="blobdot" /></span></div>
           </div>
-          <div>
+          <div id="cmpRows">
             <div v-for="r in c.cmp" :key="r[0]" class="cmp-row">
               <div>{{ r[0] }}<small>{{ r[1] }}</small></div>
-              <div :data-l="c.cl[0]"><span class="mk" :class="MK[r[2]][0]">{{ MK[r[2]][1] }}</span></div>
-              <div :data-l="c.cl[1]"><span class="mk" :class="MK[r[3]][0]">{{ MK[r[3]][1] }}</span></div>
-              <div class="us-col" :data-l="c.cl[2]"><span class="mk" :class="MK[r[4]][0]">{{ MK[r[4]][1] }}</span></div>
+              <div :data-l="c.cl[0]"><span class="mk" :class="MK[r[2]][0]"><svg viewBox="0 0 24 24" v-html="MK[r[2]][1]" /></span></div>
+              <div :data-l="c.cl[1]"><span class="mk" :class="MK[r[3]][0]"><svg viewBox="0 0 24 24" v-html="MK[r[3]][1]" /></span></div>
+              <div class="us-col" :data-l="c.cl[2]"><span class="mk" :class="MK[r[4]][0]"><svg viewBox="0 0 24 24" v-html="MK[r[4]][1]" /></span></div>
             </div>
           </div>
           <div class="legend">
-            <span v-for="(k, i) in ['y', 'p', 'n']" :key="k"><span class="mk" :class="k">{{ MK[k][1] }}</span>{{ c.leg[i] }}</span>
+            <span v-for="(k, i) in ['y', 'p', 'n']" :key="k"><span class="mk" :class="k"><svg viewBox="0 0 24 24" v-html="MK[k][1]" /></span>{{ c.leg[i] }}</span>
           </div>
         </div>
       </details>
