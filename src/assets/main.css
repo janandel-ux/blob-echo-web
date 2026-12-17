@@ -1012,3 +1012,64 @@ footer .wm{color:var(--ink)}
   .talk-x:nth-child(2){display:none}
 }
 @media(max-width:1280px),(max-height:760px){.talk-x:nth-child(2){display:none}}
+
+/* v18: běžná kancelář vs. kancelář s echem */
+.office{background:#fff}
+.of{margin:36px auto 0;max-width:1060px;border:1px solid var(--line);border-radius:28px;padding:18px;background:linear-gradient(180deg,#fbf8f3,#fff);box-shadow:0 40px 80px -60px rgba(15,29,51,.4)}
+.of-body{display:grid;grid-template-columns:1.6fr 1fr;gap:28px;align-items:center;padding:22px 8px 6px}
+.of-plan{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding:14px;border-radius:22px;background:#f4efe7;border:1.5px solid rgba(15,29,51,.85);position:relative}
+.of-dept{background:#fff;border-radius:14px;padding:9px 10px 10px;border:1px solid rgba(15,29,51,.06);display:flex;flex-direction:column;gap:7px}
+.of-head{display:flex;justify-content:space-between;align-items:baseline;gap:6px;font:600 11px var(--head);color:var(--ink2);line-height:1.2}
+.of-head span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.of-head b{font:700 12px var(--head);color:var(--ink);white-space:nowrap}
+.of-head b.x{color:#1f9d63}
+.of-head b.f em{font-style:normal;color:#c96a12}
+.of-seats{display:grid;grid-template-columns:repeat(5,1fr);gap:4px}
+.of-seats.wide{grid-template-columns:repeat(10,1fr)}
+.seat{display:inline-grid;place-items:center;aspect-ratio:1;border-radius:6px;background:var(--ink);transition:background .45s,transform .45s,box-shadow .45s,opacity .45s}
+.seat svg{width:72%;height:72%;fill:#fff}
+.seat.boost{background:#1f9d63;box-shadow:0 0 0 calc((var(--x) - 1) * 1.2px) rgba(31,157,99,.22)}
+.seat.out{background:#fff;box-shadow:inset 0 0 0 1.5px var(--amber,#f3932f);transform:translateY(-2px)}
+.seat.out svg{fill:var(--amber,#f3932f)}
+.of-legend .seat{width:16px;vertical-align:-3px;margin-right:4px}
+.of-sum h3{font-size:22px;margin:4px 0 8px}
+.of-sum p{color:var(--ink2);font-size:15px;margin:0 0 14px}
+.of-big{font:700 clamp(46px,5vw,64px)/1 var(--head);letter-spacing:-.04em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.of-legend{display:flex;flex-direction:column;gap:6px;font-size:13px;color:var(--ink2)}
+.of-note{margin:14px 8px 2px;font-size:12px;color:var(--ink3);text-align:center}
+@media(max-width:900px){
+  .of{padding:10px;border-radius:22px}
+  .of-tabs small{display:none}
+  .of-body{grid-template-columns:1fr;gap:18px;padding:16px 2px 4px}
+  .of-plan{grid-template-columns:repeat(2,1fr);padding:8px;gap:6px}
+  .of-dept{padding:7px}
+  .of-head{font-size:10px}
+}
+
+/* v18: „echo listening“ nad zařízením na stole (desktop), na mobilu hlavička panelu */
+@media(min-width:901px){
+  .sc-talk .talk-head{display:none}
+  .sc-meeting .sc-pin{display:flex}
+}
+@media(min-width:901px) and (max-width:1400px){
+  /* užší okno: fotku víc přiblížit, aby zařízení vyšlo vpravo od claimu */
+  .sc-meeting .sc-media{transform:scale(1.42);transform-origin:0% 60%}
+  .sc-meeting .sc-anchor .sc-talk,.sc-meeting .sc-pin{scale:.7}
+}
+@media(max-width:900px){
+  .sc-meeting .sc-pin{display:none!important}
+}
+@media(min-width:901px) and (max-width:1400px){
+  .sc-meeting .sc-talk{width:240px!important;--y:28%!important}
+  .sc-meeting .talk-x{padding:9px 11px}
+}
+.of-head{flex-wrap:nowrap}
+.of-head span{flex:1;min-width:0}
+.of-head b{flex:none;display:inline-flex;gap:3px}
+.of-head b.f em{font-size:11px}
+.of-head b.of-x{color:#1f9d63}
+.of-head b.of-f{display:inline-flex;gap:4px;align-items:baseline;white-space:nowrap}
+.of-head .of-plus{color:#c96a12;font-size:11px;flex:none;min-width:0;overflow:visible}
+.of-seats{grid-template-columns:repeat(5,22px);gap:5px}
+.of-seats.wide{grid-template-columns:repeat(10,22px)}
+@media(max-width:900px){.of-seats{grid-template-columns:repeat(5,20px);gap:4px}.of-seats.wide{grid-template-columns:repeat(10,20px)}}

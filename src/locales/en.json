@@ -1292,5 +1292,46 @@
   "hw_around": "and everything around it",
   "w_vs": "vs. the rest of the market",
   "q_open": "“",
-  "q_close": "”"
+  "q_close": "”",
+  "of_pill": "100 people, two ways",
+  "of_title": "A normal office vs. an echo office.",
+  "of_lead": "Take a company of 100. With echo, the same team gets far more done. Or a smaller team keeps everything running, and the rest moves to the work that grows the business.",
+  "of_modes": [
+    [
+      "Normal office",
+      "today",
+      "100 people on the day-to-day.",
+      "Invoices, tickets, reports, follow-ups. Most of the week goes on keeping things running."
+    ],
+    [
+      "More output",
+      "same 100 people",
+      "The same team does almost 3× more.",
+      "Every department moves faster: 2× in sales and support, 3× in engineering and design, 5× in the back office and marketing."
+    ],
+    [
+      "Refocus",
+      "people freed for strategy",
+      "42 run the company. 58 build it.",
+      "echo takes over the routine, so 58 people move to strategic work: new products, new markets, key customers."
+    ]
+  ],
+  "of_depts": [
+    "Software engineering",
+    "Production",
+    "Back office",
+    "Design",
+    "Marketing",
+    "Sales",
+    "Customer support",
+    "Team leads",
+    "Project management",
+    "Management"
+  ],
+  "of_leg": [
+    "keeps the day-to-day running",
+    "moves to strategic work"
+  ],
+  "of_note": "Illustrative model based on our estimates. Real numbers depend on your processes; we work them out with you.",
+  "of_dec": "."
 }

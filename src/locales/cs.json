@@ -1292,5 +1292,46 @@
   "hw_around": "a vše kolem",
   "w_vs": "vs. zbytek trhu",
   "q_open": "„",
-  "q_close": "“"
+  "q_close": "“",
+  "of_pill": "100 lidí, dvě cesty",
+  "of_title": "Běžná kancelář vs. kancelář s echem.",
+  "of_lead": "Vezměte firmu se 100 lidmi. S echem stejný tým zvládne mnohem víc. Nebo menší tým udrží vše v chodu a ostatní se přesunou k práci, která firmu posouvá.",
+  "of_modes": [
+    [
+      "Běžná kancelář",
+      "dnes",
+      "100 lidí na každodenní provoz.",
+      "Faktury, tikety, reporty, urgence. Většina týdne padne na to, aby věci běžely."
+    ],
+    [
+      "Víc výkonu",
+      "stejných 100 lidí",
+      "Stejný tým zvládne skoro 3× víc.",
+      "Každé oddělení zrychlí: 2× obchod a podpora, 3× vývoj a design, 5× back office a marketing."
+    ],
+    [
+      "Přesměrovat",
+      "lidé uvolnění pro strategii",
+      "42 firmu řídí. 58 ji staví.",
+      "Rutinu převezme echo, takže 58 lidí se přesune ke strategické práci: nové produkty, nové trhy, klíčoví zákazníci."
+    ]
+  ],
+  "of_depts": [
+    "Vývoj softwaru",
+    "Výroba",
+    "Back office",
+    "Design",
+    "Marketing",
+    "Obchod",
+    "Zákaznická podpora",
+    "Vedoucí týmů",
+    "Projektové řízení",
+    "Management"
+  ],
+  "of_leg": [
+    "drží každodenní provoz",
+    "přechází ke strategické práci"
+  ],
+  "of_note": "Ilustrační model podle našich odhadů. Skutečná čísla závisí na vašich procesech, spočítáme je s vámi.",
+  "of_dec": ","
 }

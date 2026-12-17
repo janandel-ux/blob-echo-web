@@ -12,7 +12,7 @@ const DURATION = 12000
 // pin = místo pro ukazatel „echo poslouchá“ (nad zařízením echo na stole).
 const POS = {
   office: { x: 71, y: 24 }, // vpravo od telefonu v ruce
-  meeting: { x: 40.6, y: 24 }, // panel porady mezi hlavami (fotka je přiblížená)
+  meeting: { x: 40.6, y: 24, pin: [48.4, 61] }, // panel porady mezi hlavami, „echo listening“ nad zařízením na stole
   field: { x: 41.5, y: 33 }, // vlevo od telefonu u dodávky
   home: { x: 72, y: 17 }, // nad tabletem
 }
@@ -137,6 +137,9 @@ onUnmounted(() => { clearTimeout(timer); clearInterval(feedTimer); document.remo
               </Transition>
             </div>
           </TransitionGroup>
+        </div>
+        <div v-if="s.live && POS[s.key].pin" class="live sc-pin" :style="{ '--x': POS[s.key].pin[0] + '%', '--y': POS[s.key].pin[1] + '%' }">
+          <i /><i /><i /><i /><i /><span><Wordmark size="12px" light /> {{ s.live }}</span>
         </div>
       </div>
       </div>

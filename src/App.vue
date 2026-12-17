@@ -6,6 +6,7 @@ import ProblemSection from './components/ProblemSection.vue'
 import TenXSection from './components/TenXSection.vue'
 import HomeSection from './components/HomeSection.vue'
 import SetupSection from './components/SetupSection.vue'
+import OfficeSection from './components/OfficeSection.vue'
 import PocketSection from './components/PocketSection.vue'
 import HowSection from './components/HowSection.vue'
 import WhySection from './components/WhySection.vue'
@@ -31,14 +32,15 @@ import { locale } from './composables/useCopy.js'
     <TenXSection />
     <HomeSection />
     <SetupSection />
+    <OfficeSection />
     <PocketSection />
     <HowSection />
     <WhySection />
-    <DaySection />
     <SafeSection />
     <ComplianceSection />
     <AboutSection />
     <FaqSection />
+    <DaySection />
     <CtaSection />
   </main>
   <DemoModal />
