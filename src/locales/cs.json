@@ -1333,31 +1333,5 @@
     "přechází ke strategické práci"
   ],
   "of_note": "Ilustrační model podle našich odhadů. Skutečná čísla závisí na vašich procesech, spočítáme je s vámi.",
-  "of_dec": ",",
-  "wk_title": "Získejte zpátky svůj týden.",
-  "wk_lead": "Vyberte velikost týmu a kolik z týdne tvoří rutina. Uvidíte, co vám echo vrátí.",
-  "wk_team": "Jak velký je váš tým?",
-  "wk_share": "Kolik z týdne je rutina?",
-  "wk_days": [
-    "Po",
-    "Út",
-    "St",
-    "Čt",
-    "Pá"
-  ],
-  "wk_leg": [
-    "práce, kde je potřeba člověk",
-    "rutina",
-    "rutina, kterou teď dělá echo"
-  ],
-  "wk_tog": [
-    "dnes",
-    "s echem"
-  ],
-  "wk_res": "Váš tým získá zpátky každý rok",
-  "wk_h": "hodin",
-  "wk_sub": "{r} hodin týdně na člověka převezme echo.",
-  "wk_ppl": "lidí, kteří mají čas na práci, jež firmu posouvá",
-  "wk_note": "Orientační odhad z vašich dvou odpovědí. Skutečné číslo změříme spolu.",
-  "wk_cta": "Najít rutinu s námi"
+  "of_dec": ","
 }

@@ -3,7 +3,6 @@
 // Čísla jsou odhad (model), na webu tak i označená.
 import { ref, computed, onMounted, onUnmounted } from 'vue'
 import { c, fmt, head } from '../composables/useCopy.js'
-import RoutineCalc from './RoutineCalc.vue'
 
 // [lidí, násobek výkonu, kolik lidí se uvolní] – pořadí odpovídá c.of_depts
 const D = [[20, 3, 10], [20, 2, 10], [10, 5, 8], [10, 3, 8], [10, 5, 8], [10, 2, 5], [10, 2, 5], [4, 2, 2], [4, 2, 2], [2, 1, 0]]
@@ -82,8 +81,6 @@ onUnmounted(() => { clearInterval(timer); io?.disconnect() })
         </div>
         <p class="of-note">{{ c.of_note }}</p>
       </div>
-
-      <RoutineCalc />
     </div>
   </section>
 </template>

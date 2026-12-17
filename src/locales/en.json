@@ -1333,31 +1333,5 @@
     "moves to strategic work"
   ],
   "of_note": "Illustrative model based on our estimates. Real numbers depend on your processes; we work them out with you.",
-  "of_dec": ".",
-  "wk_title": "Get your week back.",
-  "wk_lead": "Pick your team size and how much of the week is routine. See what echo hands back.",
-  "wk_team": "How big is your team?",
-  "wk_share": "How much of the week is routine?",
-  "wk_days": [
-    "Mon",
-    "Tue",
-    "Wed",
-    "Thu",
-    "Fri"
-  ],
-  "wk_leg": [
-    "work that needs a person",
-    "routine",
-    "routine, now done by echo"
-  ],
-  "wk_tog": [
-    "today",
-    "with echo"
-  ],
-  "wk_res": "Your team gets back every year",
-  "wk_h": "hours",
-  "wk_sub": "{r} hours a week per person, handed to echo.",
-  "wk_ppl": "people’s worth of time, free for work that moves the company",
-  "wk_note": "A rough guide from your own two answers. We measure the real figure together.",
-  "wk_cta": "Find your routine with us"
+  "of_dec": "."
 }
