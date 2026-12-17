@@ -1293,27 +1293,27 @@
   "w_vs": "vs. zbytek trhu",
   "q_open": "„",
   "q_close": "“",
-  "of_pill": "100 lidí, dvě cesty",
-  "of_title": "Běžná kancelář vs. kancelář s echem.",
-  "of_lead": "Vezměte firmu se 100 lidmi. S echem stejný tým zvládne mnohem víc. Nebo menší tým udrží vše v chodu a ostatní se přesunou k práci, která firmu posouvá.",
+  "of_pill": "rutinu odbaví echo",
+  "of_title": "Veškerou rutinu převezme echo.<br>Vy rozhodnete, co budou dělat lidé.",
+  "of_lead": "Faktury, reporty, urgence, tikety, přepisování dat: v běžné firmě padne většina týdne na opakovanou práci. echo ji převezme. A pak je to na vás: stejný tým zvládne mnohem víc, nebo se část lidí přesune k práci, která firmu posouvá.",
   "of_modes": [
     [
       "Běžná kancelář",
       "dnes",
-      "100 lidí na každodenní provoz.",
-      "Faktury, tikety, reporty, urgence. Většina týdne padne na to, aby věci běžely."
+      "100 lidí, většinou na rutině.",
+      "Přepisování dat, honění faktur, pořád stejné reporty a stejné odpovědi. Musí se to udělat, ale firmu to dál neposune."
     ],
     [
       "Víc výkonu",
       "stejných 100 lidí",
-      "Stejný tým zvládne skoro 3× víc.",
-      "Každé oddělení zrychlí: 2× obchod a podpora, 3× vývoj a design, 5× back office a marketing."
+      "Rutinu dělá echo. Tým zvládne skoro 3× víc.",
+      "Bez opakované práce zrychlí každé oddělení: 2× obchod a podpora, 3× vývoj a design, 5× back office a marketing."
     ],
     [
       "Přesměrovat",
       "lidé uvolnění pro strategii",
-      "42 firmu řídí. 58 ji staví.",
-      "Rutinu převezme echo, takže 58 lidí se přesune ke strategické práci: nové produkty, nové trhy, klíčoví zákazníci."
+      "Rutinu dělá echo. 58 lidí firmu staví.",
+      "42 lidí s echem udrží vše v chodu. Zbylých 58 se přesune ke strategické práci: nové produkty, nové trhy, klíčoví zákazníci."
     ]
   ],
   "of_depts": [
@@ -1333,5 +1333,23 @@
     "přechází ke strategické práci"
   ],
   "of_note": "Ilustrační model podle našich odhadů. Skutečná čísla závisí na vašich procesech, spočítáme je s vámi.",
-  "of_dec": ","
+  "of_dec": ",",
+  "ca_title": "Kolik vás dnes stojí rutina?",
+  "ca_lead": "Zadejte svá čísla.",
+  "ca_people": "Kolik lidí dělá stejnou rutinní práci?",
+  "ca_people_u": "lidí",
+  "ca_hours": "Kolik hodin týdně jí každý věnuje?",
+  "ca_hours_u": "h",
+  "ca_rate": "Kolik vás stojí hodina jejich práce?",
+  "ca_rate_u": "Kč za hodinu, i s odvody",
+  "ca_res": "Rutina vás ročně stojí",
+  "ca_hours_y": "{h} hodin práce za rok ({w} pracovních týdnů)",
+  "ca_fte": "To je {n} lidí na plný úvazek, kteří dělají jen rutinu.",
+  "ca_back": "Přesně tuhle práci převezme echo.",
+  "ca_copy": "Zkopírovat výpočet",
+  "ca_copied": "Zkopírováno",
+  "ca_demo": "Probrat čísla na ukázce",
+  "ca_priv": "Čísla zůstávají ve vašem prohlížeči, nikam je neposíláme.",
+  "ca_cur": "Kč",
+  "ca_txt": "Rutinní práce: {p} lidí × {h} h týdně × {r} Kč/h × {w} týdnů = {sum} ročně ({hy} hodin, zhruba {n} lidí na plný úvazek)."
 }
