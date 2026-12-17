@@ -750,3 +750,27 @@ footer .wm{color:var(--ink)}
 .pp-zoom>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .pphone{width:330px}
 @media(max-width:900px){.pphone{width:min(330px,86vw)}}
+
+/* v12: notifikace u zařízení, víc a střídají se */
+.sc-stack{display:flex;flex-direction:column;gap:8px;width:min(300px,21%)!important;min-width:270px!important}
+.sc-stack .ios-notif{animation:none;padding:10px 12px;border-radius:20px}
+.sc-stack .ios-body p{font-size:13px}
+.nstack-enter-active{transition:opacity .5s,transform .5s cubic-bezier(.2,.7,.2,1)}
+.nstack-enter-from{opacity:0;transform:translateY(-14px) scale(.96)}
+.nstack-leave-active{transition:opacity .35s,transform .35s;position:absolute;width:100%}
+.nstack-leave-to{opacity:0;transform:translateY(10px) scale(.96)}
+.nstack-move{transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.sc-stack .ios-notif:nth-child(2){opacity:.92}
+.sc-stack .ios-notif:nth-child(3){opacity:.75;transform:scale(.97)}
+.carousel .sc-hold>div>*{transition:none}
+@media(max-width:900px){
+  .sc-stack{left:16px!important;right:16px;top:84px!important;width:auto!important;min-width:0!important}
+  .sc-stack .ios-notif:nth-child(3){display:none}
+  .sc-meeting .sc-pin{display:flex;position:absolute;left:16px!important;top:96px!important;transform:none!important;opacity:1}
+  .sc-meeting .sc-pin::after{display:none}
+}
+
+/* v12: 10X – číslo nesmí posouvat text (pevné sloupce i výška) */
+.tenx-grid{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}
+.tenx-num{font-size:clamp(96px,11.5vw,180px);height:1em;line-height:1;white-space:nowrap;display:flex;align-items:center;justify-content:center;overflow:visible}
+@media(max-width:900px){.tenx-grid{grid-template-columns:minmax(0,1fr)}.tenx-num{font-size:104px}}

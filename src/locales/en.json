@@ -973,46 +973,132 @@
       "key": "office",
       "time": "07:30",
       "place": "at the office",
-      "title": "echo",
+      "title": "Stay focused.",
       "sub": "The AI employee you can trust with the keys.",
       "who": "Invoices",
       "msg": "12 invoices are ready to pay. 2 don't match the order.",
       "ask": 1,
-      "cap": "Invoices paid before you've finished your coffee."
+      "cap": "Invoices paid before you've finished your coffee.",
+      "mute": "We'll handle the rest.",
+      "feed": [
+        [
+          "Invoices",
+          "12 invoices are ready to pay. 2 don't match the order.",
+          1
+        ],
+        [
+          "Bank",
+          "48 payments matched to their invoices.",
+          0
+        ],
+        [
+          "Contracts",
+          "Office insurance renews in 30 days. I found a better offer.",
+          1
+        ],
+        [
+          "Office",
+          "Coffee and cleaning supplies arrive on Monday.",
+          0
+        ],
+        [
+          "Sales",
+          "Alfa Ltd. accepted the offer. Contract is ready to sign.",
+          1
+        ]
+      ]
     },
     {
       "key": "meeting",
       "time": "09:00",
       "place": "in the meeting",
-      "title": "Four people talk.",
+      "title": "Talk freely.",
       "sub": "echo listens, writes it up and hands out the tasks.",
       "who": "Meeting",
       "msg": "Noted: 5 decisions, 8 tasks. Marek has the demo by Friday.",
       "ask": 0,
       "live": "listening",
-      "cap": "Four people talk. echo listens, writes it up and hands out the tasks."
+      "cap": "Decisions and tasks reach the right people before the meeting ends.",
+      "mute": "echo listens and takes the notes.",
+      "feed": []
     },
     {
       "key": "field",
       "time": "12:15",
       "place": "in the workshop",
-      "title": "Cars, stock, workshop.",
+      "title": "Stay on the job.",
       "sub": "echo keeps the business moving.",
       "who": "Fleet",
       "msg": "Van inspection booked for Tuesday 9:00. It's in your calendar.",
       "ask": 0,
-      "cap": "Out on the job? echo has already booked the van in."
+      "cap": "The van is booked in, the invoice is filed and the client already has an answer.",
+      "mute": "echo runs the office.",
+      "feed": [
+        [
+          "Fleet",
+          "Van inspection booked for Tuesday 9:00. It's in your calendar.",
+          0
+        ],
+        [
+          "Customers",
+          "Novák Ltd. asked about delivery. I told them Thursday.",
+          0
+        ],
+        [
+          "Stock",
+          "Pallet boxes are running low. Order 2 packs?",
+          1
+        ],
+        [
+          "Invoices",
+          "Fuel invoice filed to the van and booked.",
+          0
+        ],
+        [
+          "Team",
+          "Petr is off on Friday. I moved his delivery to Martin.",
+          0
+        ]
+      ]
     },
     {
       "key": "home",
       "time": "19:00",
       "place": "on the ranch",
-      "title": "Evening at home.",
+      "title": "Switch off.",
       "sub": "echo catches what slips through.",
       "who": "Home",
       "msg": "Your electricity price ends in April. I found a cheaper offer.",
       "ask": 1,
-      "cap": "Evening on the ranch. echo runs right here, and your data never leaves home."
+      "cap": "It runs on your own hardware. Your data never leaves the house.",
+      "mute": "echo stays on, right here at home.",
+      "feed": [
+        [
+          "Home",
+          "Your electricity price ends in April. I found a cheaper offer.",
+          1
+        ],
+        [
+          "Subscriptions",
+          "You pay for 2 streaming services you never use. Cancel one?",
+          1
+        ],
+        [
+          "Car",
+          "Car insurance renews in May. I will compare the offers.",
+          0
+        ],
+        [
+          "Privacy",
+          "Backup done. All your data stays here at home.",
+          0
+        ],
+        [
+          "Family",
+          "Ema has a dentist appointment on Thursday at 3 pm.",
+          0
+        ]
+      ]
     }
   ],
   "sc_scroll": "Scroll",
@@ -1082,5 +1168,6 @@
       "with the crew",
       "Every member of the echo crew multiplies it again."
     ]
-  ]
+  ],
+  "now": "now"
 }

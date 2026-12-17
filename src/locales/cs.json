@@ -973,46 +973,132 @@
       "key": "office",
       "time": "07:30",
       "place": "v kanceláři",
-      "title": "echo",
+      "title": "Soustřeďte se na podstatné.",
       "sub": "AI zaměstnanec, kterému svěříte klíče od firmy.",
       "who": "Faktury",
       "msg": "12 faktur je připraveno k zaplacení. 2 nesedí s objednávkou.",
       "ask": 1,
-      "cap": "Faktury zaplacené dřív, než dopijete kávu."
+      "cap": "Faktury zaplacené dřív, než dopijete kávu.",
+      "mute": "O zbytek se postaráme.",
+      "feed": [
+        [
+          "Faktury",
+          "12 faktur je připraveno k zaplacení. 2 nesedí s objednávkou.",
+          1
+        ],
+        [
+          "Banka",
+          "48 plateb spárováno s fakturami.",
+          0
+        ],
+        [
+          "Smlouvy",
+          "Pojištění kanceláře se obnoví za 30 dní. Mám lepší nabídku.",
+          1
+        ],
+        [
+          "Kancelář",
+          "Káva a čisticí prostředky dorazí v pondělí.",
+          0
+        ],
+        [
+          "Obchod",
+          "Alfa s.r.o. přijala nabídku. Smlouva je připravená k podpisu.",
+          1
+        ]
+      ]
     },
     {
       "key": "meeting",
       "time": "09:00",
       "place": "na poradě",
-      "title": "Čtyři lidé mluví.",
+      "title": "Mluvte volně.",
       "sub": "echo poslouchá, zapíše to a rozdá úkoly.",
       "who": "Porada",
       "msg": "Zapsáno: 5 rozhodnutí, 8 úkolů. Marek má ukázku do pátku.",
       "ask": 0,
       "live": "poslouchá",
-      "cap": "Čtyři lidé mluví. echo poslouchá, zapíše to a rozdá úkoly."
+      "cap": "Rozhodnutí a úkoly jsou u správných lidí dřív, než porada skončí.",
+      "mute": "echo poslouchá a píše zápis.",
+      "feed": []
     },
     {
       "key": "field",
       "time": "12:15",
       "place": "v dílně",
-      "title": "Auta, sklad, dílna.",
+      "title": "Buďte tam, kde vás potřebují.",
       "sub": "echo drží provoz v chodu.",
       "who": "Vozový park",
       "msg": "STK dodávky objednaná na úterý 9:00. Máte ji v kalendáři.",
       "ask": 0,
-      "cap": "Jste v terénu? echo už dodávku objednalo do servisu."
+      "cap": "Dodávka je objednaná, faktura založená a klient už má odpověď.",
+      "mute": "Kancelář pohlídá echo.",
+      "feed": [
+        [
+          "Vozový park",
+          "STK dodávky objednaná na úterý 9:00. Máte ji v kalendáři.",
+          0
+        ],
+        [
+          "Zákazníci",
+          "Novák s.r.o. se ptal na doručení. Odpověděl jsem: ve čtvrtek.",
+          0
+        ],
+        [
+          "Sklad",
+          "Docházejí krabice na palety. Objednat 2 balení?",
+          1
+        ],
+        [
+          "Faktury",
+          "Faktura za palivo založená k dodávce a zaúčtovaná.",
+          0
+        ],
+        [
+          "Tým",
+          "Petr má v pátek volno. Jeho rozvoz jsem přesunul na Martina.",
+          0
+        ]
+      ]
     },
     {
       "key": "home",
       "time": "19:00",
       "place": "na ranči",
-      "title": "Večer doma.",
+      "title": "Vypněte.",
       "sub": "echo pohlídá i to, co vám uteče.",
       "who": "Doma",
       "msg": "V dubnu končí fixace elektřiny. Mám levnější nabídku.",
       "ask": 1,
-      "cap": "Večer na ranči. echo běží přímo tady a data nikdy neopustí váš dům."
+      "cap": "Běží na vašem vlastním hardwaru. Data nikdy neopustí dům.",
+      "mute": "echo zůstane zapnuté, přímo u vás doma.",
+      "feed": [
+        [
+          "Doma",
+          "V dubnu končí fixace elektřiny. Mám levnější nabídku.",
+          1
+        ],
+        [
+          "Předplatná",
+          "Platíte 2 streamovací služby, které nepoužíváte. Jednu zrušit?",
+          1
+        ],
+        [
+          "Auto",
+          "Povinné ručení se obnovuje v květnu. Porovnám nabídky.",
+          0
+        ],
+        [
+          "Soukromí",
+          "Záloha hotová. Všechna data zůstávají tady doma.",
+          0
+        ],
+        [
+          "Rodina",
+          "Ema má ve čtvrtek v 15:00 zubaře.",
+          0
+        ]
+      ]
     }
   ],
   "sc_scroll": "Dolů",
@@ -1082,5 +1168,6 @@
       "s crew",
       "Každý člen echo crew to znásobí znovu."
     ]
-  ]
+  ],
+  "now": "teď"
 }

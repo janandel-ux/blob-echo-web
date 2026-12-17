@@ -7,14 +7,14 @@ import Wordmark from './Wordmark.vue'
 import { c, fmt, head } from '../composables/useCopy.js'
 import { openDemo } from '../composables/useDemo.js'
 
-const DURATION = 6500
+const DURATION = 12000
 // Kde v obrázku (16:9) leží notifikace: levý horní roh v % šířky a výšky obrázku.
 // pin = místo pro ukazatel „echo poslouchá“ (nad zařízením echo na stole).
 const POS = {
-  office: { x: 69, y: 17 },
-  meeting: { x: 40.6, y: 24, pin: [48.4, 61] }, // fotka porady je přiblížená, viz .sc-meeting .sc-media
-  field: { x: 33, y: 9 },
-  home: { x: 5, y: 12 },
+  office: { x: 71, y: 24 }, // vpravo od telefonu v ruce
+  meeting: { pin: [48.4, 61] }, // jen „echo listening“ nad zařízením; fotka je přiblížená
+  field: { x: 41.5, y: 33 }, // vlevo od telefonu u dodávky
+  home: { x: 72, y: 17 }, // nad tabletem
 }
 
 const files = import.meta.glob('../assets/scenes/*.{webp,jpg,jpeg,png,avif}', { eager: true, import: 'default' })
@@ -32,10 +32,26 @@ const cycle = ref(0) // mění se při každé změně snímku → restart anima
 const reduced = typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches
 let timer
 
+// Notifikace u zařízení: postupně přibývají (max. 3 naráz), nejnovější nahoře.
+const stack = ref([])
+let fi = 0, uid = 0, feedTimer
+function feedStart() {
+  clearInterval(feedTimer); stack.value = []; fi = 0
+  const feed = scenes.value[active.value].feed || []
+  if (!feed.length) return
+  const push = () => {
+    stack.value.unshift({ id: uid++, m: feed[fi++ % feed.length] })
+    if (stack.value.length > 3) stack.value.pop()
+  }
+  setTimeout(push, 700)
+  feedTimer = setInterval(push, 2600)
+}
+
 function go(i) {
   const n = scenes.value.length
   active.value = (i + n) % n
   cycle.value++
+  feedStart()
   schedule()
 }
 const next = () => go(active.value + 1)
@@ -58,8 +74,8 @@ const onTouchEnd = (e) => {
 const onKey = (e) => { if (e.key === 'ArrowRight') next(); if (e.key === 'ArrowLeft') prev() }
 const onVis = () => setPaused(document.hidden)
 
-onMounted(() => { schedule(); document.addEventListener('visibilitychange', onVis) })
-onUnmounted(() => { clearTimeout(timer); document.removeEventListener('visibilitychange', onVis) })
+onMounted(() => { feedStart(); schedule(); document.addEventListener('visibilitychange', onVis) })
+onUnmounted(() => { clearTimeout(timer); clearInterval(feedTimer); document.removeEventListener('visibilitychange', onVis) })
 </script>
 
 <template>
@@ -82,17 +98,19 @@ onUnmounted(() => { clearTimeout(timer); document.removeEventListener('visibilit
       <!-- Vrstva ve stejném poměru jako obrázek (object-fit: cover), takže notifikace sedí
            na konkrétním místě fotky: na volné zdi, nad zařízením echo na stole apod. -->
       <div class="sc-anchor">
-        <div class="sc-note" :style="{ '--x': POS[s.key].x + '%', '--y': POS[s.key].y + '%' }">
-          <div class="ios-notif">
+        <TransitionGroup
+          v-if="s.feed && s.feed.length" tag="div" name="nstack" class="sc-note sc-stack"
+          :style="{ '--x': POS[s.key].x + '%', '--y': POS[s.key].y + '%' }"
+        >
+          <div v-for="n in (s.i === active ? stack : [])" :key="n.id" class="ios-notif">
             <span class="ios-app"><span class="wm-dot" /></span>
             <div class="ios-body">
-              <div class="ios-top"><b><Wordmark size="13px" /> · {{ s.who }}</b><span>{{ s.time }}</span></div>
-              <p>{{ s.msg }}</p>
-              <div v-if="s.ask" class="ios-acts"><span>{{ c.yes }}</span><span>{{ c.notnow }}</span></div>
+              <div class="ios-top"><b><Wordmark size="13px" /> · {{ n.m[0] }}</b><span>{{ c.now }}</span></div>
+              <p>{{ n.m[1] }}</p>
+              <div v-if="n.m[2]" class="ios-acts"><span>{{ c.yes }}</span><span>{{ c.notnow }}</span></div>
             </div>
           </div>
-          <div v-if="s.live" class="live live-m"><i /><i /><i /><i /><i /><span><Wordmark size="12px" light /> {{ s.live }}</span></div>
-        </div>
+        </TransitionGroup>
         <div v-if="s.live && POS[s.key].pin" class="live sc-pin" :style="{ '--x': POS[s.key].pin[0] + '%', '--y': POS[s.key].pin[1] + '%' }">
           <i /><i /><i /><i /><i /><span><Wordmark size="12px" light /> {{ s.live }}</span>
         </div>
@@ -102,14 +120,14 @@ onUnmounted(() => { clearTimeout(timer); document.removeEventListener('visibilit
 
     </article>
 
-    <!-- hlavní claim stojí pevně, mění se jen čas, místo a popisek scény -->
+    
     <div class="sc-hold wrap">
       <Transition name="capfade" mode="out-in">
-        <div :key="'t' + active" class="sc-time"><span>{{ cur.time }}</span>{{ cur.place }}</div>
-      </Transition>
-      <h1 class="sc-title"><Wordmark /> <span v-html="fmt(c.hero_claim)" /> <span class="mute" v-html="head(c.hero_mute)" /></h1>
-      <Transition name="capfade" mode="out-in">
-        <p :key="'c' + active" class="sc-cap" v-html="fmt(cur.cap)" />
+        <div :key="'h' + active">
+          <div class="sc-time"><span>{{ cur.time }}</span>{{ cur.place }}</div>
+          <component :is="active === 0 ? 'h1' : 'h2'" class="sc-title"><span v-html="fmt(cur.title)" /> <span class="mute" v-html="head(cur.mute)" /></component>
+          <p class="sc-cap" v-html="fmt(cur.cap)" />
+        </div>
       </Transition>
     </div>
 
