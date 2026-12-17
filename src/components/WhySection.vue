@@ -1,4 +1,5 @@
 <script setup>
+import Icon from './Icon.vue'
 import { c, fmt, head } from '../composables/useCopy.js'
 
 // Značky v tabulce jako SVG, aby byly přesně uprostřed výplně.
@@ -26,7 +27,7 @@ const MK = {
         </div>
       </div>
       <details class="cmpbox" v-reveal>
-        <summary><span v-html="fmt(c.w_cmp)" /></summary>
+        <summary><span class="cmp-sum"><Icon name="scale" lite /><span><b v-html="fmt(c.w_cmp)" /><small>{{ c.w_cmp_hint }}</small></span></span></summary>
         <div class="cmp">
           <div class="cmp-row cmp-head">
             <div /><div>{{ c.w_c1 }}</div><div>{{ c.w_c2 }}</div>
