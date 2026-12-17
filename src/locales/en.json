@@ -967,5 +967,50 @@
     ]
   ],
   "po_rc_paid": "echo paid for itself",
-  "h_phone_head": "Today"
+  "h_phone_head": "Today",
+  "sc": [
+    {
+      "key": "office",
+      "time": "07:30",
+      "place": "at the office",
+      "title": "echo",
+      "sub": "The AI employee you can trust with the keys.",
+      "who": "Invoices",
+      "msg": "12 invoices are ready to pay. 2 don't match the order.",
+      "ask": 1
+    },
+    {
+      "key": "meeting",
+      "time": "09:00",
+      "place": "in the meeting",
+      "title": "Four people talk.",
+      "sub": "echo listens, writes it up and hands out the tasks.",
+      "who": "Meeting",
+      "msg": "Noted: 5 decisions, 8 tasks. Marek has the demo by Friday.",
+      "ask": 0,
+      "live": "listening"
+    },
+    {
+      "key": "field",
+      "time": "12:15",
+      "place": "out on the job",
+      "title": "Cars, stock, workshop.",
+      "sub": "echo keeps the business moving.",
+      "who": "Fleet",
+      "msg": "The van's inspection is booked for Tuesday 9:00. The driver knows.",
+      "ask": 0
+    },
+    {
+      "key": "home",
+      "time": "19:00",
+      "place": "at home",
+      "title": "Evening at home.",
+      "sub": "echo catches what slips through.",
+      "who": "Home",
+      "msg": "Your electricity price ends in April. I found a cheaper offer.",
+      "ask": 1
+    }
+  ],
+  "sc_scroll": "Scroll",
+  "sc_render": "render"
 }

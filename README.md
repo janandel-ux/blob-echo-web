@@ -21,6 +21,7 @@ Push do `main` automaticky nasadí web na GitHub Pages (`.github/workflows/deplo
 | Barvy, písma, velikosti | `src/assets/main.css` (proměnné nahoře v `:root`) |
 | Ikony | `src/icons.js` (SVG cesty, styl Lucide) |
 | Formulář „Domluvit ukázku“ | `src/components/DemoModal.vue` – zatím nic neodesílá, viz `TODO` |
+| Obrázky v úvodu | `src/assets/scenes/` (office, meeting, field, home) – prompty v `docs/image-prompts.md` |
 
 Jazyk se vybere podle `?lang=cs|en`, pak podle uložené volby a nakonec podle jazyka prohlížeče.
 Slovo „echo“ se v textech automaticky píše malým písmem a zvýrazní (`fmt()` v `src/composables/useCopy.js`), nadpisy nemají tečku na konci (`head()`).

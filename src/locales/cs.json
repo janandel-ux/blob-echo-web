@@ -967,5 +967,50 @@
     ]
   ],
   "po_rc_paid": "echo se zaplatilo",
-  "h_phone_head": "Dnes"
+  "h_phone_head": "Dnes",
+  "sc": [
+    {
+      "key": "office",
+      "time": "07:30",
+      "place": "v kanceláři",
+      "title": "echo",
+      "sub": "AI zaměstnanec, kterému svěříte klíče od firmy.",
+      "who": "Faktury",
+      "msg": "12 faktur je připraveno k zaplacení. 2 nesedí s objednávkou.",
+      "ask": 1
+    },
+    {
+      "key": "meeting",
+      "time": "09:00",
+      "place": "na poradě",
+      "title": "Čtyři lidé mluví.",
+      "sub": "echo poslouchá, zapíše to a rozdá úkoly.",
+      "who": "Porada",
+      "msg": "Zapsáno: 5 rozhodnutí, 8 úkolů. Marek má ukázku do pátku.",
+      "ask": 0,
+      "live": "poslouchá"
+    },
+    {
+      "key": "field",
+      "time": "12:15",
+      "place": "v terénu",
+      "title": "Auta, sklad, dílna.",
+      "sub": "echo drží provoz v chodu.",
+      "who": "Vozový park",
+      "msg": "Dodávka má STK objednanou na úterý v 9:00. Řidič ví.",
+      "ask": 0
+    },
+    {
+      "key": "home",
+      "time": "19:00",
+      "place": "doma",
+      "title": "Večer doma.",
+      "sub": "echo pohlídá i to, co vám uteče.",
+      "who": "Doma",
+      "msg": "V dubnu končí fixace elektřiny. Mám levnější nabídku.",
+      "ask": 1
+    }
+  ],
+  "sc_scroll": "Dolů",
+  "sc_render": "render"
 }

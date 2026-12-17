@@ -1,6 +1,6 @@
 <script setup>
 import AppNav from './components/AppNav.vue'
-import HeroSection from './components/HeroSection.vue'
+import HeroScenes from './components/HeroScenes.vue'
 import DoneMarquee from './components/DoneMarquee.vue'
 import ProblemSection from './components/ProblemSection.vue'
 import SetupSection from './components/SetupSection.vue'
@@ -25,7 +25,7 @@ import { locale } from './composables/useCopy.js'
   <AppNav />
   <!-- :key překreslí stránku při změně jazyka, aby se znovu spustily animace -->
   <main :key="locale">
-    <HeroSection />
+    <HeroScenes />
     <DoneMarquee />
     <ProblemSection />
     <SetupSection />
