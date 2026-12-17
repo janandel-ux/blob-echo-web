@@ -1151,7 +1151,7 @@
   ],
   "tx_pill": "The 10X rule",
   "tx_title": "Aim 10X higher.<br>echo takes the 10X action.",
-  "tx_lead": "The 10X rule says two things: set goals ten times bigger than you think you can reach, and take ten times more action than you think it takes. The biggest mistake is aiming too low. Massive action is the only way to your full potential. Until now, 10X more action meant 10X more people. Now it means echo.",
+  "tx_lead": "Massive action is the only way to your full potential. Until now, 10X more action meant 10X more people. Now it means echo. It works through the night, remembers every detail and grows with you, without a single new hire.",
   "tx_stats": [
     [
       "10X",
@@ -1169,5 +1169,7 @@
       "Every member of the echo crew multiplies it again."
     ]
   ],
-  "now": "now"
+  "now": "now",
+  "p_mind": "on your mind",
+  "p_log": "done by echo today"
 }

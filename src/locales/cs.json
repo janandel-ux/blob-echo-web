@@ -1151,7 +1151,7 @@
   ],
   "tx_pill": "Pravidlo 10X",
   "tx_title": "Miřte 10× výš.<br>echo udělá 10× víc.",
-  "tx_lead": "Pravidlo 10X říká dvě věci: dávejte si cíle desetkrát větší, než si myslíte, že zvládnete, a dělejte desetkrát víc, než si myslíte, že je potřeba. Největší chyba je mířit příliš nízko. Jen masivní akce vás dostane k vašemu skutečnému potenciálu. Dosud 10× víc akce znamenalo 10× víc lidí. Teď to znamená echo.",
+  "tx_lead": "Masivní akce je jediná cesta k plnému potenciálu. Dosud 10X víc akce znamenalo 10X víc lidí. Teď to znamená echo. Pracuje i v noci, pamatuje si každý detail a roste s vámi bez jediného nového náboru.",
   "tx_stats": [
     [
       "10×",
@@ -1169,5 +1169,7 @@
       "Každý člen echo crew to znásobí znovu."
     ]
   ],
-  "now": "teď"
+  "now": "teď",
+  "p_mind": "v hlavě",
+  "p_log": "dnes hotovo s echem"
 }
