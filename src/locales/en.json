@@ -841,10 +841,10 @@
   "m_title": "let's meet echo.",
   "m_lead": "tell us a bit about your company. We'll get back to you within one working day.",
   "m_steps": [
-    "A short call about what you need",
-    "A live demo on one of your processes",
+    "a short call about what you need",
+    "a live demo on one of your processes",
     "one week to map your company",
-    "A proposal made for you"
+    "a proposal made for you"
   ],
   "m_name": "your name",
   "m_company": "company",
@@ -1426,5 +1426,7 @@
     "code review",
     "reporting",
     "+ your own skill"
-  ]
+  ],
+  "m_sending": "sending…",
+  "m_err": "something went wrong. Please try again, or email us at"
 }

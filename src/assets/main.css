@@ -1355,3 +1355,6 @@ section[id],div[id="start"]{scroll-margin-top:84px}
   .sc-stack .ios-app{width:24px;height:24px}
   .talk-x{padding:7px 10px}.said{font-size:11.5px}.did{font-size:11.5px;margin-top:5px;padding-top:5px}
 }
+.hp{position:absolute!important;left:-9999px!important;width:1px;height:1px;opacity:0}
+.ferr{grid-column:1/-1;margin:0;font-size:13px;color:#c0392b}
+.ferr a{color:inherit;text-decoration:underline}

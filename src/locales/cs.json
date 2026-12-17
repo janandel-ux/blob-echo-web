@@ -1426,5 +1426,7 @@
     "code review",
     "reporting",
     "+ vlastní skill"
-  ]
+  ],
+  "m_sending": "odesílám…",
+  "m_err": "něco se nepovedlo. Zkuste to znovu, nebo nám napište na"
 }

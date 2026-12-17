@@ -9,19 +9,39 @@ const SIZES = ['1–10', '11–50', '51–250', '250+']
 
 watch(demoOpen, async (open) => {
   document.body.classList.toggle('locked', open)
-  if (open) { sent.value = false; await nextTick(); setTimeout(() => form.value?.querySelector('input[name=name]')?.focus(), 250) }
+  if (open) { sent.value = false; failed.value = false; await nextTick(); setTimeout(() => form.value?.querySelector('input[name=name]')?.focus(), 250) }
 })
 const onKey = (e) => { if (e.key === 'Escape') closeDemo() }
 onMounted(() => document.addEventListener('keydown', onKey))
 onUnmounted(() => document.removeEventListener('keydown', onKey))
 
-function submit() {
-  if (!form.value.reportValidity()) return
+// Poptávka se posílá přes FormSubmit (statický web na GitHub Pages nemá vlastní server).
+// Při první poptávce přijde na info@blob.team e-mail s odkazem na aktivaci; od té chvíle chodí poptávky rovnou.
+const TO = 'info@blob.team'
+const sending = ref(false)
+const failed = ref(false)
+async function submit() {
+  if (!form.value.reportValidity() || sending.value) return
   const fd = new FormData(form.value)
-  const data = { ...Object.fromEntries(fd), area: fd.getAll('area'), lang: locale.value }
-  // TODO: odeslat na backend (např. POST /api/demo-request → e-mail + úkol v M.O.R.T.). Zatím se nic neodesílá.
-  console.info('demo request (not sent yet):', data)
-  sent.value = true
+  if (fd.get('_honey')) return
+  const data = {
+    name: fd.get('name'), company: fd.get('company'), email: fd.get('email'), phone: fd.get('phone') || '',
+    size: fd.get('size'), areas: fd.getAll('area').join(', '), message: fd.get('message') || '',
+    language: locale.value, page: location.href,
+    _subject: `echo – poptávka ukázky: ${fd.get('company')}`, _template: 'table', _replyto: fd.get('email'),
+  }
+  sending.value = true; failed.value = false
+  try {
+    const r = await fetch(`https://formsubmit.co/ajax/${TO}`, {
+      method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data),
+    })
+    if (!r.ok) throw new Error(r.status)
+    sent.value = true
+  } catch {
+    failed.value = true
+  } finally {
+    sending.value = false
+  }
 }
 </script>
 
@@ -50,7 +70,9 @@ function submit() {
         </div>
         <label class="f full fld"><span>{{ c.m_msg }}</span><textarea name="message" :placeholder="c.m_ph" /></label>
         <label class="consent fld"><input type="checkbox" name="consent" required><span>{{ c.m_consent }}</span></label>
-        <button class="btn orange fld" type="submit">{{ c.m_send }}</button>
+        <input type="text" name="_honey" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
+        <button class="btn orange fld" type="submit" :disabled="sending">{{ sending ? c.m_sending : c.m_send }}</button>
+        <p v-if="failed" class="ferr fld">{{ c.m_err }} <a :href="'mailto:' + TO">{{ TO }}</a></p>
         <div class="thanks"><div class="blob" /><h4>{{ c.m_thx }}</h4><p class="small" style="margin-top:6px;font-size:14px" v-html="fmt(c.m_thx_p)" /></div>
       </form>
     </div>
