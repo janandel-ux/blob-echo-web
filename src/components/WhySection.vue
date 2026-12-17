@@ -46,7 +46,6 @@ const MK = {
           </div>
         </div>
       </details>
-      <p class="small center" style="margin-top:10px">{{ c.w_note }}</p>
     </div>
   </section>
 </template>

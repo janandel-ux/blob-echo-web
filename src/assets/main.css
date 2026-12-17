@@ -405,3 +405,13 @@ details.cmpbox>summary::after{width:30px;height:30px;background:var(--orange);co
 details.cmpbox:not([open])>summary::after{animation:nudge 2.4s ease-in-out infinite}
 @keyframes nudge{0%,100%{box-shadow:0 0 0 0 rgba(243,147,47,.45)}50%{box-shadow:0 0 0 7px rgba(243,147,47,0)}}
 details.cmpbox[open]>summary::after{background:var(--cream);color:var(--ink)}
+
+/* od hardwaru po podporu: oba sloupce stejně vysoké, 3 řádky, ikona vedle textu */
+.partner{align-items:stretch}
+.runs{display:grid;grid-template-rows:repeat(3,1fr);gap:10px}
+.run{align-items:center;margin:0}
+.sup{grid-template-rows:repeat(3,1fr)}
+.sup>div{display:flex;gap:12px;align-items:center;padding:16px}
+.sup>div .ico{margin:0;--is:34px}
+.sup>div b{font-size:14.5px}
+@media(max-width:900px){.runs,.sup{grid-template-rows:none}}

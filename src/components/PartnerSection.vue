@@ -17,7 +17,7 @@ import { c, fmt, head } from '../composables/useCopy.js'
         </div>
         <div class="sup">
           <div v-for="([icon, title, text], i) in c.sup" :key="title" v-reveal="i % 2 || undefined">
-            <Icon :name="icon" lite /><b>{{ title }}</b><p v-html="fmt(text)" />
+            <Icon :name="icon" lite /><div><b>{{ title }}</b><p v-html="fmt(text)" /></div>
           </div>
         </div>
       </div>
