@@ -1,6 +1,14 @@
 <script setup>
 import { ref, onMounted, onUnmounted } from 'vue'
-import PhoneMock from './PhoneMock.vue'
+import PhotoPhone from './PhotoPhone.vue'
+import p1 from '../assets/phones/phone-1.webp'
+import p2 from '../assets/phones/phone-2.webp'
+import p3 from '../assets/phones/phone-3.webp'
+
+// Poloha zelené obrazovky ve fotkách (změřeno z pixelů, +2 px přesah přes okraj zelené).
+const S1 = { l: 36.5, t: 20.3, w: 34.0, h: 59.1, rx: 10.7, ry: 4.9 }
+const S2 = { l: 33.0, t: 16.5, w: 33.9, h: 59.1, rx: 10.6, ry: 4.8 }
+const S3 = { l: 28.1, t: 24.8, w: 29.8, h: 51.0, rx: 10.0, ry: 4.6 }
 import Wordmark from './Wordmark.vue'
 import { c, fmt, head } from '../composables/useCopy.js'
 import { onceVisible } from '../directives/reveal.js'
@@ -28,7 +36,7 @@ onUnmounted(() => clearInterval(timer))
       <div class="phones">
         <!-- 1 · zamykací obrazovka s notifikacemi -->
         <figure v-reveal>
-          <PhoneMock dark :time="c.po_time">
+          <PhotoPhone :src="p1" :screen="S1" dark :time="c.po_time">
             <div class="lock">
               <div class="lock-date">{{ c.po_date }}</div>
               <div class="lock-time">{{ c.po_time }}</div>
@@ -38,13 +46,13 @@ onUnmounted(() => clearInterval(timer))
                 <small>{{ when }}</small>
               </div>
             </div>
-          </PhoneMock>
+          </PhotoPhone>
           <figcaption><span>1</span>{{ c.po_cap[0] }}</figcaption>
         </figure>
 
         <!-- 2 · schválení faktury -->
         <figure v-reveal="1" class="mid">
-          <PhoneMock :time="c.po_time">
+          <PhotoPhone :src="p2" :screen="S2" :time="c.po_time">
             <div class="app-head"><Wordmark size="20px" /><span>{{ c.po_ap_t }}</span></div>
             <div class="inv">
               <small>{{ c.po_ap_sup }}</small>
@@ -57,19 +65,19 @@ onUnmounted(() => clearInterval(timer))
               <div v-if="!approved" key="ask" class="ap-btns"><span class="y">{{ c.po_ap_ok }}</span><span>{{ c.po_ap_no }}</span></div>
               <div v-else key="done" class="ap-done">✓ {{ c.po_ap_done }}</div>
             </Transition>
-          </PhoneMock>
+          </PhotoPhone>
           <figcaption><span>2</span>{{ c.po_cap[1] }}</figcaption>
         </figure>
 
         <!-- 3 · měsíční účtenka -->
         <figure v-reveal="2">
-          <PhoneMock :time="c.po_time">
+          <PhotoPhone :src="p3" :screen="S3" :time="c.po_time">
             <div class="app-head"><Wordmark size="20px" /><span>{{ c.po_rc_t }}</span></div>
             <div class="receipt">
               <div v-for="[k, v] in c.po_rc_rows" :key="k" class="rc-row"><span>{{ k }}</span><b>{{ v }}</b></div>
               <div class="rc-paid">✓ <span v-html="fmt(c.po_rc_paid)" /></div>
             </div>
-          </PhoneMock>
+          </PhotoPhone>
           <figcaption><span>3</span>{{ c.po_cap[2] }}</figcaption>
         </figure>
       </div>

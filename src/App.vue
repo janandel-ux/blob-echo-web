@@ -3,6 +3,7 @@ import AppNav from './components/AppNav.vue'
 import HeroScenes from './components/HeroScenes.vue'
 import DoneMarquee from './components/DoneMarquee.vue'
 import ProblemSection from './components/ProblemSection.vue'
+import TenXSection from './components/TenXSection.vue'
 import SetupSection from './components/SetupSection.vue'
 import PocketSection from './components/PocketSection.vue'
 import HowSection from './components/HowSection.vue'
@@ -28,6 +29,7 @@ import { locale } from './composables/useCopy.js'
     <HeroScenes />
     <DoneMarquee />
     <ProblemSection />
+    <TenXSection />
     <SetupSection />
     <PocketSection />
     <HowSection />

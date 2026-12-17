@@ -17,7 +17,7 @@
   "h_cta2": "See how it works",
   "proof": [
     "Does the work, not just the talk",
-    "Can run entirely in your office",
+    "Runs wherever you are, even on a ranch",
     "One week to map your company"
   ],
   "msg": [
@@ -66,8 +66,8 @@
     "Checked the server backups"
   ],
   "p_pill": "Sound familiar?",
-  "p_title": "How much of your company lives in your head?",
-  "p_lead": "Did that invoice get paid? When does the energy contract end? Is the van due for its inspection? None of it is hard. All of it adds up. echo handles it every day and only bothers you when it matters.",
+  "p_title": "Tired of holding the whole company in your head?",
+  "p_lead": "Invoices, contracts, the van, the cleaning rota, the bug on the website. None of it is hard. All of it adds up. echo takes it off your mind, so you can stay focused on what moves the company forward.",
   "tasks": [
     [
       "Pay this week's supplier invoices",
@@ -390,8 +390,8 @@
     ],
     [
       "big",
-      "It can live in your office.",
-      "We design, build and install the hardware. echo runs locally and your data never leaves the building. Not to the US, not to China, not anywhere.",
+      "It lives wherever you are.",
+      "In your office, at home or out on the ranch. We design, build and install the hardware and echo runs right there. Your data stays with you: not in the US, not in China, not in anyone else's cloud.",
       "Most AI tools only run in someone else's cloud."
     ],
     [
@@ -432,8 +432,8 @@
       "y"
     ],
     [
-      "Can run entirely in your office",
-      "On hardware we build for you",
+      "Runs wherever you are",
+      "Office, home or ranch, on our hardware",
       "n",
       "n",
       "y"
@@ -637,7 +637,7 @@
   "trust": [
     [
       "cpu",
-      "Can run entirely on-site"
+      "Runs at your place: office, home, ranch"
     ],
     [
       "lock",
@@ -687,8 +687,8 @@
     ],
     [
       "cpu",
-      "Entirely on-site",
-      "We design, build and install the hardware. Data never leaves the office.",
+      "Wherever you are",
+      "Office, home or ranch. We build and install the hardware, and your data never leaves.",
       "hi"
     ]
   ],
@@ -776,8 +776,8 @@
     ],
     [
       "cpu",
-      "We can put AI in your building",
-      "We build and run hardware. Most AI companies can only offer their cloud."
+      "We put AI where you are",
+      "Office, home or ranch. We build and run the hardware. Most AI companies can only offer their cloud."
     ],
     [
       "shield",
@@ -813,7 +813,7 @@
     ],
     [
       "Where does our data go?",
-      "Only where you choose: blob.team servers, your own server, or hardware we build in your office. Never to the US or China, and never used to train AI."
+      "Nowhere you did not choose. echo can run on blob.team servers, on your own server, or on hardware we build and install wherever you are: your office, your home or your ranch. Your data never goes to the US or China and is never used to train AI."
     ],
     [
       "Can echo really write code?",
@@ -995,27 +995,92 @@
     {
       "key": "field",
       "time": "12:15",
-      "place": "out on the job",
+      "place": "in the workshop",
       "title": "Cars, stock, workshop.",
       "sub": "echo keeps the business moving.",
       "who": "Fleet",
-      "msg": "The van's inspection is booked for Tuesday 9:00. The driver knows.",
+      "msg": "Van inspection booked for Tuesday 9:00. It's in your calendar.",
       "ask": 0,
-      "cap": "Cars, stock, workshop. echo keeps the business moving."
+      "cap": "Out on the job? echo has already booked the van in."
     },
     {
       "key": "home",
       "time": "19:00",
-      "place": "at home",
+      "place": "on the ranch",
       "title": "Evening at home.",
       "sub": "echo catches what slips through.",
       "who": "Home",
       "msg": "Your electricity price ends in April. I found a cheaper offer.",
       "ask": 1,
-      "cap": "Evening at home. echo catches what slips through."
+      "cap": "Evening on the ranch. echo runs right here, and your data never leaves home."
     }
   ],
   "sc_scroll": "Scroll",
   "sc_render": "render",
-  "h_claim": "The AI employee you can trust with the keys."
+  "h_claim": "The AI employee you can trust with the keys.",
+  "hero_claim": "Stay focused.",
+  "hero_mute": "We’ll handle the rest.",
+  "hero_sub": "The AI employee you can trust with the keys.",
+  "scan": [
+    [
+      "Did that invoice actually get paid?",
+      "Matched 48 payments to their invoices",
+      "receipt"
+    ],
+    [
+      "When does the energy contract end?",
+      "Found a cheaper energy deal before April",
+      "folder"
+    ],
+    [
+      "The van needs its inspection…",
+      "Booked the van in for Tuesday 9:00",
+      "car"
+    ],
+    [
+      "Who's cleaning this week?",
+      "Reminded Jana about Tuesday's cleaning",
+      "sparkle"
+    ],
+    [
+      "I still haven't written up Monday's meeting",
+      "Sent the meeting notes and 8 tasks",
+      "video"
+    ],
+    [
+      "There's a bug on the website again",
+      "Fixed the checkout bug, all tests pass",
+      "code"
+    ],
+    [
+      "Payroll data is due on Friday",
+      "Payroll data is ready for the accountant",
+      "users"
+    ],
+    [
+      "Did anyone answer that customer?",
+      "Answered 23 customers overnight",
+      "chat"
+    ]
+  ],
+  "tx_pill": "The 10X rule",
+  "tx_title": "Aim 10X higher.<br>echo takes the 10X action.",
+  "tx_lead": "The 10X rule says two things: set goals ten times bigger than you think you can reach, and take ten times more action than you think it takes. The biggest mistake is aiming too low. Massive action is the only way to your full potential. Until now, 10X more action meant 10X more people. Now it means echo.",
+  "tx_stats": [
+    [
+      "10X",
+      "goals",
+      "Set the target higher than feels comfortable."
+    ],
+    [
+      "10X",
+      "action",
+      "echo works 24/7 on everything that gets you there."
+    ],
+    [
+      "100X",
+      "with the crew",
+      "Every member of the echo crew multiplies it again."
+    ]
+  ]
 }

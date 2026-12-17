@@ -667,3 +667,86 @@ footer .wm{color:var(--ink)}
 .capfade-enter-from{opacity:0;transform:translateY(8px)}
 .capfade-leave-to{opacity:0;transform:translateY(-6px)}
 @media(max-width:900px){.sc-hold{bottom:150px}.sc-cap{font-size:15.5px}}
+
+/* v11: notifikace ukotvené v obrázku */
+.carousel{container-type:size}
+.sc-anchor{position:absolute;left:50%;top:50%;width:max(100cqw,177.78cqh);aspect-ratio:16/9;transform:translate(-50%,-50%);z-index:3;pointer-events:none}
+.sc-anchor .sc-note{position:absolute;left:var(--x);top:var(--y);right:auto;width:min(360px,26%);min-width:300px;align-items:flex-start}
+.carousel .sc-anchor .sc-note{transform:translateY(-12px) scale(.97)}
+.carousel .scene.on .sc-anchor .sc-note{transform:none}
+.sc-pin{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-100%) translateY(8px);opacity:0;transition:opacity .6s,transform .6s cubic-bezier(.2,.7,.2,1)}
+.carousel .scene.on .sc-pin{opacity:1;transform:translate(-50%,-100%);transition-delay:1s}
+.sc-pin::after{content:"";position:absolute;left:50%;bottom:-7px;width:2px;height:7px;background:rgba(255,255,255,.5);transform:translateX(-50%)}
+.live-m{display:none}
+.sc-hold .sc-title{max-width:720px}
+@media(max-width:900px){
+  .sc-anchor{width:max(100cqw,56.25cqh);aspect-ratio:9/16}
+  .sc-anchor .sc-note{left:16px!important;right:16px;top:88px!important;width:auto;min-width:0;position:fixed;position:absolute}
+  .sc-anchor{transform:none;left:0;top:0;width:100%;height:100%;aspect-ratio:auto}
+  .sc-pin{display:none}
+  .live-m{display:flex}
+}
+
+/* ================= v11: skener starostí (jako Sintra) ================= */
+.problem .split{align-items:center}
+.scan{position:relative;height:440px;overflow:hidden;-webkit-mask:linear-gradient(180deg,transparent 0,#000 14%,#000 86%,transparent 100%);mask:linear-gradient(180deg,transparent 0,#000 14%,#000 86%,transparent 100%)}
+.scan-layer{position:absolute;inset:0}
+.scan-layer.worry{clip-path:inset(0 0 50% 0)}
+.scan-layer.done{clip-path:inset(50% 0 0 0)}
+.scan-track{display:flex;flex-direction:column;gap:10px;animation:scandown 26s linear infinite}
+@keyframes scandown{from{transform:translateY(-50%)}to{transform:translateY(0)}}
+.scan:hover .scan-track{animation-play-state:paused}
+.scan-card{height:64px;flex:none;display:flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:0 16px;font-size:14px;font-weight:500;color:var(--ink2);box-shadow:0 10px 24px -20px rgba(15,29,51,.35)}
+.scan-card.ok{border:1.5px solid var(--mint-b);color:var(--ink);background:#fff}
+.sc-circle{width:22px;height:22px;border-radius:50%;border:1.5px solid #cfc7bb;flex:none}
+.sc-check{width:22px;height:22px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-size:12px;font-weight:800;flex:none}
+.sc-text{flex:1;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.scan-card .ico{--is:32px}
+.scan-line{position:absolute;left:-6%;right:-6%;top:50%;height:2px;background:linear-gradient(90deg,transparent,rgba(15,29,51,.55) 15%,rgba(15,29,51,.55) 85%,transparent);transform:translateY(-1px);z-index:2}
+.scan-line::after{content:"";position:absolute;left:0;right:0;top:-8px;height:18px;background:linear-gradient(180deg,transparent,rgba(243,147,47,.18),transparent)}
+.scan-badge{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:var(--ink);border-radius:12px;padding:6px 14px 8px;font-size:22px;box-shadow:0 10px 24px -10px rgba(15,29,51,.6)}
+.scan-badge .wm{color:#fff}
+
+/* ================= v11: 10X ================= */
+.tenx{overflow:hidden}
+.tenx-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:center;position:relative}
+.tenx-num{font:700 clamp(120px,17vw,250px)/.9 var(--head);letter-spacing:-.06em;color:transparent;-webkit-text-stroke:2px rgba(255,178,102,.85);text-align:center;user-select:none}
+.tenx-num span{display:inline-block;background:linear-gradient(180deg,rgba(255,178,102,.25),rgba(255,178,102,0));-webkit-background-clip:text;background-clip:text}
+.tx-enter-active,.tx-leave-active{transition:opacity .45s,transform .45s cubic-bezier(.2,.7,.2,1)}
+.tx-enter-from{opacity:0;transform:translateY(20px) scale(.96)}
+.tx-leave-to{opacity:0;transform:translateY(-20px) scale(1.04)}
+.tenx-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:28px}
+.tx-stat{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:var(--r-lg);padding:16px}
+.tx-stat b{font:700 30px var(--head);color:var(--amber);letter-spacing:-.03em;display:block;line-height:1}
+.tx-stat>span{display:block;font:600 13px var(--head);color:#fff;margin:4px 0 6px;text-transform:lowercase}
+.tx-stat p{font-size:12.5px;color:#c1cbd6}
+@media(max-width:900px){.tenx-grid{grid-template-columns:1fr;gap:10px}.tenx-num{font-size:120px}.tenx-stats{grid-template-columns:1fr}.scan{height:400px}.scan-card{font-size:13px}}
+
+/* ================= v11: telefony z fotek ================= */
+.pphone{position:relative;width:300px;max-width:100%;aspect-ratio:4/5;border-radius:24px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(15,29,51,.45)}
+.pphone>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.pp-screen{position:absolute;overflow:hidden;background:#000}
+.pp-inner{position:absolute;left:0;top:0;transform-origin:0 0;border:0!important;border-radius:0!important}
+.pp-inner::after{display:none}
+.pp-glass{position:absolute;inset:0;pointer-events:none;background:linear-gradient(118deg,rgba(255,255,255,.16) 0%,rgba(255,255,255,0) 32%),linear-gradient(0deg,rgba(0,0,0,.06),rgba(0,0,0,0));box-shadow:inset 0 0 0 1px rgba(0,0,0,.35)}
+.phones figure .pphone{transform:none!important}
+.phones figure.mid{margin-top:0}
+.phones{gap:22px}
+
+/* v11b: média scény (fotka + ukotvené notifikace) jako jeden celek */
+.sc-media{position:absolute;inset:0}
+.sc-anchor .sc-note{top:max(var(--y),calc(50% - 50cqh + 86px))}
+@media(min-width:901px){
+  /* porada: přiblížit a posunout, aby zařízení echo vyšlo vpravo od claimu */
+  .sc-meeting .sc-media{transform:scale(1.24);transform-origin:0% 58%}
+  .sc-meeting .sc-anchor .sc-note,.sc-meeting .sc-pin{scale:.81}
+  .sc-meeting .sc-pin{transform-origin:50% 100%}
+}
+
+.tenx h2,.tenx .pill{text-transform:none}
+.tenx h2{font-size:clamp(28px,3.2vw,42px)}
+
+.pp-zoom{position:absolute;inset:0}
+.pp-zoom>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.pphone{width:330px}
+@media(max-width:900px){.pphone{width:min(330px,86vw)}}

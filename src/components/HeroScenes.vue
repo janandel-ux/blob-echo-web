@@ -8,6 +8,14 @@ import { c, fmt, head } from '../composables/useCopy.js'
 import { openDemo } from '../composables/useDemo.js'
 
 const DURATION = 6500
+// Kde v obrázku (16:9) leží notifikace: levý horní roh v % šířky a výšky obrázku.
+// pin = místo pro ukazatel „echo poslouchá“ (nad zařízením echo na stole).
+const POS = {
+  office: { x: 69, y: 17 },
+  meeting: { x: 40.6, y: 24, pin: [48.4, 61] }, // fotka porady je přiblížená, viz .sc-meeting .sc-media
+  field: { x: 33, y: 9 },
+  home: { x: 5, y: 12 },
+}
 
 const files = import.meta.glob('../assets/scenes/*.{webp,jpg,jpeg,png,avif}', { eager: true, import: 'default' })
 function img(key, mobile = false) {
@@ -64,25 +72,33 @@ onUnmounted(() => { clearTimeout(timer); document.removeEventListener('visibilit
       v-for="s in scenes" :key="s.key" class="scene" :class="['sc-' + s.key, { on: s.i === active }]"
       aria-roledescription="slide" :aria-hidden="s.i !== active"
     >
+      <div class="sc-media">
       <picture v-if="s.src" class="sc-img">
         <source v-if="s.srcM" :srcset="s.srcM" media="(max-width: 700px)">
         <img :src="s.src" alt="" :loading="s.i === 0 ? 'eager' : 'lazy'" :fetchpriority="s.i === 0 ? 'high' : 'auto'">
       </picture>
       <div v-else class="sc-ph"><span class="ph-blob" /><span v-if="dev" class="ph-tag">{{ c.sc_render }} {{ s.i + 1 }} · {{ s.key }}</span></div>
-      <div class="sc-shade" />
 
-      <!-- zpráva od echa, jako notifikace iOS -->
-      <div class="sc-note" :class="'pos-' + s.key">
-        <div class="ios-notif">
-          <span class="ios-app"><span class="wm-dot" /></span>
-          <div class="ios-body">
-            <div class="ios-top"><b><Wordmark size="13px" /> · {{ s.who }}</b><span>{{ s.time }}</span></div>
-            <p>{{ s.msg }}</p>
-            <div v-if="s.ask" class="ios-acts"><span>{{ c.yes }}</span><span>{{ c.notnow }}</span></div>
+      <!-- Vrstva ve stejném poměru jako obrázek (object-fit: cover), takže notifikace sedí
+           na konkrétním místě fotky: na volné zdi, nad zařízením echo na stole apod. -->
+      <div class="sc-anchor">
+        <div class="sc-note" :style="{ '--x': POS[s.key].x + '%', '--y': POS[s.key].y + '%' }">
+          <div class="ios-notif">
+            <span class="ios-app"><span class="wm-dot" /></span>
+            <div class="ios-body">
+              <div class="ios-top"><b><Wordmark size="13px" /> · {{ s.who }}</b><span>{{ s.time }}</span></div>
+              <p>{{ s.msg }}</p>
+              <div v-if="s.ask" class="ios-acts"><span>{{ c.yes }}</span><span>{{ c.notnow }}</span></div>
+            </div>
           </div>
+          <div v-if="s.live" class="live live-m"><i /><i /><i /><i /><i /><span><Wordmark size="12px" light /> {{ s.live }}</span></div>
         </div>
-        <div v-if="s.live" class="live"><i /><i /><i /><i /><i /><span><Wordmark size="12px" light /> {{ s.live }}</span></div>
+        <div v-if="s.live && POS[s.key].pin" class="live sc-pin" :style="{ '--x': POS[s.key].pin[0] + '%', '--y': POS[s.key].pin[1] + '%' }">
+          <i /><i /><i /><i /><i /><span><Wordmark size="12px" light /> {{ s.live }}</span>
+        </div>
       </div>
+      </div>
+      <div class="sc-shade" />
 
     </article>
 
@@ -91,7 +107,7 @@ onUnmounted(() => { clearTimeout(timer); document.removeEventListener('visibilit
       <Transition name="capfade" mode="out-in">
         <div :key="'t' + active" class="sc-time"><span>{{ cur.time }}</span>{{ cur.place }}</div>
       </Transition>
-      <h1 class="sc-title"><Wordmark /> <span class="mute" v-html="head(c.h_claim)" /></h1>
+      <h1 class="sc-title"><Wordmark /> <span v-html="fmt(c.hero_claim)" /> <span class="mute" v-html="head(c.hero_mute)" /></h1>
       <Transition name="capfade" mode="out-in">
         <p :key="'c' + active" class="sc-cap" v-html="fmt(cur.cap)" />
       </Transition>

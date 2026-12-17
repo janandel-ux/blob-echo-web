@@ -17,7 +17,7 @@
   "h_cta2": "Jak to funguje",
   "proof": [
     "Práci udělá, nejen poradí",
-    "Může běžet celé u vás",
+    "Běží kdekoli, klidně i na ranči",
     "Za týden zmapujeme vaši firmu"
   ],
   "msg": [
@@ -66,8 +66,8 @@
     "Ověřené zálohy serverů"
   ],
   "p_pill": "Znáte to?",
-  "p_title": "Kolik věcí z firmy držíte v hlavě?",
-  "p_lead": "Zaplatila se ta faktura? Kdy končí smlouva na energie? Nemá dodávka STK? Nic z toho není těžké. Dohromady to ale zabere spoustu času. echo to hlídá každý den a ozve se, jen když je to důležité.",
+  "p_title": "Už vás nebaví držet celou firmu v hlavě?",
+  "p_lead": "Faktury, smlouvy, dodávka, rozpis úklidu, chyba na webu. Nic z toho není těžké. Dohromady to ale zabere spoustu času. echo vám to sundá z hlavy, abyste se mohli soustředit na to, co firmu posouvá.",
   "tasks": [
     [
       "Zaplatit faktury dodavatelům za tento týden",
@@ -390,8 +390,8 @@
     ],
     [
       "big",
-      "Může bydlet u vás.",
-      "Hardware navrhneme, postavíme a nainstalujeme. echo běží lokálně a data neopustí budovu. Ani do USA, ani do Číny, nikam.",
+      "Bydlí tam, kde jste vy.",
+      "V kanceláři, doma, nebo na ranči. Hardware navrhneme, postavíme a nainstalujeme a echo běží přímo u vás. Data zůstávají u vás: ani v USA, ani v Číně, ani v cizím cloudu.",
       "Většina AI nástrojů běží jen v cizím cloudu."
     ],
     [
@@ -432,8 +432,8 @@
       "y"
     ],
     [
-      "Může běžet celé u vás",
-      "Na hardwaru, který postavíme",
+      "Běží tam, kde jste",
+      "Kancelář, dům nebo ranč, na našem hardwaru",
       "n",
       "n",
       "y"
@@ -637,7 +637,7 @@
   "trust": [
     [
       "cpu",
-      "Může běžet celé u vás"
+      "Běží u vás: v kanceláři, doma, na ranči"
     ],
     [
       "lock",
@@ -687,8 +687,8 @@
     ],
     [
       "cpu",
-      "Celé u vás",
-      "Hardware navrhneme, postavíme a nainstalujeme. Data neopustí kancelář.",
+      "Tam, kde jste",
+      "Kancelář, dům nebo ranč. Hardware postavíme a nainstalujeme, data nikdy neodejdou.",
       "hi"
     ]
   ],
@@ -776,8 +776,8 @@
     ],
     [
       "cpu",
-      "AI vám dáme do budovy",
-      "Hardware stavíme a provozujeme. Většina AI firem nabídne jen svůj cloud."
+      "AI dáme tam, kde jste",
+      "Kancelář, dům nebo ranč. Hardware stavíme a provozujeme. Většina AI firem nabídne jen svůj cloud."
     ],
     [
       "shield",
@@ -813,7 +813,7 @@
     ],
     [
       "Kam jdou naše data?",
-      "Jen tam, kam určíte: na servery blob.team, na váš server, nebo na hardware, který vám postavíme v kanceláři. Nikdy do USA ani Číny a nikdy se na nich netrénuje AI."
+      "Jen tam, kam určíte. echo může běžet na serverech blob.team, na vašem serveru, nebo na hardwaru, který postavíme a nainstalujeme tam, kde jste: v kanceláři, doma nebo na ranči. Data nikdy nejdou do USA ani Číny a nikdy se na nich netrénuje AI."
     ],
     [
       "Umí echo opravdu programovat?",
@@ -995,27 +995,92 @@
     {
       "key": "field",
       "time": "12:15",
-      "place": "v terénu",
+      "place": "v dílně",
       "title": "Auta, sklad, dílna.",
       "sub": "echo drží provoz v chodu.",
       "who": "Vozový park",
-      "msg": "Dodávka má STK objednanou na úterý v 9:00. Řidič ví.",
+      "msg": "STK dodávky objednaná na úterý 9:00. Máte ji v kalendáři.",
       "ask": 0,
-      "cap": "Auta, sklad, dílna. echo drží provoz v chodu."
+      "cap": "Jste v terénu? echo už dodávku objednalo do servisu."
     },
     {
       "key": "home",
       "time": "19:00",
-      "place": "doma",
+      "place": "na ranči",
       "title": "Večer doma.",
       "sub": "echo pohlídá i to, co vám uteče.",
       "who": "Doma",
       "msg": "V dubnu končí fixace elektřiny. Mám levnější nabídku.",
       "ask": 1,
-      "cap": "Večer doma. echo pohlídá i to, co vám uteče."
+      "cap": "Večer na ranči. echo běží přímo tady a data nikdy neopustí váš dům."
     }
   ],
   "sc_scroll": "Dolů",
   "sc_render": "render",
-  "h_claim": "AI zaměstnanec, kterému svěříte klíče od firmy."
+  "h_claim": "AI zaměstnanec, kterému svěříte klíče od firmy.",
+  "hero_claim": "Soustřeďte se na podstatné.",
+  "hero_mute": "O zbytek se postaráme.",
+  "hero_sub": "AI zaměstnanec, kterému svěříte klíče od firmy.",
+  "scan": [
+    [
+      "Zaplatila se vůbec ta faktura?",
+      "Spárováno 48 plateb s fakturami",
+      "receipt"
+    ],
+    [
+      "Kdy nám končí smlouva na energie?",
+      "Nalezena levnější energie ještě před dubnem",
+      "folder"
+    ],
+    [
+      "Dodávka potřebuje STK…",
+      "Dodávka objednaná na úterý 9:00",
+      "car"
+    ],
+    [
+      "Kdo tento týden uklízí?",
+      "Jana má připomínku na úterní úklid",
+      "sparkle"
+    ],
+    [
+      "Ještě jsem nezapsal pondělní poradu",
+      "Zápis z porady a 8 úkolů odesláno",
+      "video"
+    ],
+    [
+      "Na webu je zase chyba",
+      "Chyba v košíku opravená, testy prošly",
+      "code"
+    ],
+    [
+      "V pátek se odevzdávají podklady na mzdy",
+      "Podklady pro mzdy jsou připravené",
+      "users"
+    ],
+    [
+      "Odpověděl někdo tomu zákazníkovi?",
+      "Přes noc vyřízeno 23 zákazníků",
+      "chat"
+    ]
+  ],
+  "tx_pill": "Pravidlo 10X",
+  "tx_title": "Miřte 10× výš.<br>echo udělá 10× víc.",
+  "tx_lead": "Pravidlo 10X říká dvě věci: dávejte si cíle desetkrát větší, než si myslíte, že zvládnete, a dělejte desetkrát víc, než si myslíte, že je potřeba. Největší chyba je mířit příliš nízko. Jen masivní akce vás dostane k vašemu skutečnému potenciálu. Dosud 10× víc akce znamenalo 10× víc lidí. Teď to znamená echo.",
+  "tx_stats": [
+    [
+      "10×",
+      "cíle",
+      "Cíl výš, než je vám pohodlné."
+    ],
+    [
+      "10×",
+      "akce",
+      "echo pracuje 24/7 na všem, co vás tam dostane."
+    ],
+    [
+      "100×",
+      "s crew",
+      "Každý člen echo crew to znásobí znovu."
+    ]
+  ]
 }
