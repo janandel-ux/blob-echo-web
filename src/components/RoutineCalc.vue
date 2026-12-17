@@ -1,68 +1,83 @@
 <script setup>
-// Kolik stojí rutina: lidé × hodiny týdně × cena hodiny × 46 pracovních týdnů.
-// Nic se neodesílá, vše se počítá v prohlížeči.
+// „Týden zpátky“: jak velký je tým a kolik z týdne tvoří rutina. Na týdnu (5 dní × 8 h)
+// se rutinní hodiny přesunou k echu; výsledek je čas a počet lidí, ne peníze.
 import { ref, computed } from 'vue'
 import { c, locale, fmt, head } from '../composables/useCopy.js'
 import { openDemo } from '../composables/useDemo.js'
 
 const WEEKS = 46
-const FT = 40 // hodin týdně na plný úvazek
-const people = ref(10)
-const hours = ref(8)
-const rate = ref(450)
+const TEAMS = [5, 10, 25, 50, 100]
+const SHARES = [20, 30, 40, 50]
+const team = ref(10)
+const share = ref(30)
+const handed = ref(true) // přepínač: rutina u lidí / u echa
 
 const nf = computed(() => new Intl.NumberFormat(locale.value === 'cs' ? 'cs-CZ' : 'en-US', { maximumFractionDigits: 0 }))
-const hy = computed(() => people.value * hours.value * WEEKS)
-const sum = computed(() => hy.value * (Number(rate.value) || 0))
-const fte = computed(() => hy.value / (FT * WEEKS))
-const fteTxt = computed(() => (Math.round(fte.value * 10) / 10).toLocaleString(locale.value === 'cs' ? 'cs-CZ' : 'en-US'))
-const seats = computed(() => Math.min(40, Math.ceil(fte.value)))
-const money = (v) => `${nf.value.format(v)} ${c.value.ca_cur}`
+const routineH = computed(() => Math.round(40 * share.value / 100)) // hodin z 40 v týdnu
+const hoursYear = computed(() => team.value * 40 * share.value / 100 * WEEKS)
+const people = computed(() => (team.value * share.value / 100))
+const peopleTxt = computed(() => (Math.round(people.value * 10) / 10).toLocaleString(locale.value === 'cs' ? 'cs-CZ' : 'en-US'))
 const t = (s, o) => s.replace(/\{(\w+)\}/g, (_, k) => o[k])
 
-const copied = ref(false)
-async function copy() {
-  const txt = t(c.value.ca_txt, { p: people.value, h: hours.value, r: nf.value.format(rate.value), w: WEEKS, sum: money(sum.value), hy: nf.value.format(hy.value), n: fteTxt.value })
-  try { await navigator.clipboard.writeText(txt); copied.value = true; setTimeout(() => { copied.value = false }, 1800) } catch { /* bez schránky nic */ }
-}
-const fill = (v, min, max) => ({ '--p': ((v - min) / (max - min)) * 100 + '%' })
+// 40 bloků týdne; rutina rozložená rovnoměrně do dnů (konec každého dne)
+const blocks = computed(() => {
+  const per = routineH.value / 5
+  return Array.from({ length: 5 }, (_, d) => {
+    const r = Math.round(per * (d + 1)) - Math.round(per * d)
+    return Array.from({ length: 8 }, (_, h) => h >= 8 - r)
+  })
+})
 </script>
 
 <template>
-  <div class="calc" v-reveal>
-    <div class="calc-head">
-      <h3 v-html="head(c.ca_title)" />
-      <p>{{ c.ca_lead }}</p>
+  <div class="wk" v-reveal>
+    <div class="wk-head">
+      <h3 v-html="head(c.wk_title)" />
+      <p v-html="fmt(c.wk_lead)" />
     </div>
-    <div class="calc-grid">
-      <div class="calc-in">
-        <label>
-          <span class="cl"><span>{{ c.ca_people }}</span><b>{{ people }} {{ c.ca_people_u }}</b></span>
-          <input v-model.number="people" type="range" min="1" max="100" :style="fill(people, 1, 100)">
-        </label>
-        <label>
-          <span class="cl"><span>{{ c.ca_hours }}</span><b>{{ hours }} {{ c.ca_hours_u }}</b></span>
-          <input v-model.number="hours" type="range" min="1" max="40" :style="fill(hours, 1, 40)">
-        </label>
-        <label class="rate">
-          <span class="cl"><span>{{ c.ca_rate }}</span></span>
-          <span class="rate-row"><input v-model.number="rate" type="number" min="0" step="10" inputmode="numeric"><small>{{ c.ca_rate_u }}</small></span>
-        </label>
-        <p class="calc-priv">{{ c.ca_priv }}</p>
+
+    <div class="wk-card">
+      <div class="wk-controls">
+        <div class="wk-q">
+          <span>{{ c.wk_team }}</span>
+          <div class="wk-chips">
+            <button v-for="n in TEAMS" :key="n" type="button" :class="{ on: team === n }" @click="team = n">{{ n }}</button>
+          </div>
+        </div>
+        <div class="wk-q">
+          <span>{{ c.wk_share }}</span>
+          <div class="wk-chips">
+            <button v-for="s in SHARES" :key="s" type="button" :class="{ on: share === s }" @click="share = s">{{ s }} %</button>
+          </div>
+        </div>
       </div>
 
-      <div class="calc-out" aria-live="polite">
-        <small>{{ c.ca_res }}</small>
-        <div class="calc-sum">{{ money(sum) }}</div>
-        <p class="calc-h">{{ t(c.ca_hours_y, { h: nf.format(hy), w: WEEKS }) }}</p>
-        <div class="calc-seats" aria-hidden="true">
-          <i v-for="i in seats" :key="i" class="seat out"><svg viewBox="0 0 16 16"><circle cx="8" cy="5" r="3" /><path d="M2.5 15a5.5 5 0 0 1 11 0z" /></svg></i>
+      <div class="wk-body">
+        <!-- týden jednoho člověka -->
+        <div class="wk-week" :class="{ handed }" aria-hidden="true">
+          <div v-for="(day, d) in blocks" :key="d" class="wk-day">
+            <small>{{ c.wk_days[d] }}</small>
+            <i v-for="(r, h) in day" :key="h" :class="{ r }" :style="{ transitionDelay: (d * 60 + h * 20) + 'ms' }" />
+          </div>
+          <div class="wk-leg">
+            <span><i /> {{ c.wk_leg[0] }}</span>
+            <span><i class="r" /> {{ handed ? c.wk_leg[2] : c.wk_leg[1] }}</span>
+          </div>
+          <button type="button" class="wk-toggle" @click="handed = !handed">
+            <span :class="{ on: !handed }">{{ c.wk_tog[0] }}</span><span :class="{ on: handed }">{{ c.wk_tog[1] }}</span>
+          </button>
         </div>
-        <p class="calc-fte">{{ t(c.ca_fte, { n: fteTxt }) }}</p>
-        <p class="calc-back" v-html="fmt(c.ca_back)" />
-        <div class="calc-btns">
-          <button type="button" class="btn" @click="openDemo()">{{ c.ca_demo }} →</button>
-          <button type="button" class="btn light" @click="copy">{{ copied ? '✓ ' + c.ca_copied : c.ca_copy }}</button>
+
+        <!-- výsledek v čase a lidech -->
+        <div class="wk-out" aria-live="polite">
+          <small>{{ c.wk_res }}</small>
+          <div class="wk-big">{{ nf.format(hoursYear) }} <span>{{ c.wk_h }}</span></div>
+          <p>{{ t(c.wk_sub, { r: routineH }) }}</p>
+          <div class="wk-people">
+            <b>≈ {{ peopleTxt }}</b><span>{{ c.wk_ppl }}</span>
+          </div>
+          <p class="wk-note">{{ c.wk_note }}</p>
+          <button type="button" class="btn orange" @click="openDemo()">{{ c.wk_cta }} →</button>
         </div>
       </div>
     </div>

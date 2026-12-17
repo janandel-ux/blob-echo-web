@@ -1074,36 +1074,39 @@ footer .wm{color:var(--ink)}
 .of-seats.wide{grid-template-columns:repeat(10,22px)}
 @media(max-width:900px){.of-seats{grid-template-columns:repeat(5,20px);gap:4px}.of-seats.wide{grid-template-columns:repeat(10,20px)}}
 
-/* v19: kalkulačka rutiny */
-.calc{margin:48px auto 0;max-width:1060px}
-.calc-head{text-align:center;margin-bottom:22px}
-.calc-head h3{font-size:clamp(24px,2.6vw,32px);margin:0 0 6px}
-.calc-head p{margin:0;color:var(--ink2)}
-.calc-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:18px;align-items:stretch}
-.calc-in,.calc-out{border-radius:26px;padding:26px}
-.calc-in{background:#fff;border:1px solid var(--line);display:flex;flex-direction:column;gap:26px}
-.calc-in label{display:flex;flex-direction:column;gap:12px}
-.cl{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font:600 15px var(--head);color:var(--ink)}
-.cl b{font:700 20px var(--head);white-space:nowrap;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-.calc input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:8px;border-radius:99px;background:linear-gradient(90deg,var(--ink),var(--orange,#f3932f)) 0/var(--p) 100% no-repeat,#ece6dc;outline:none;cursor:pointer}
-.calc input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;border-radius:50%;background:#fff;border:3px solid var(--ink);box-shadow:0 4px 12px -4px rgba(15,29,51,.5)}
-.calc input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:#fff;border:3px solid var(--ink)}
-.calc input[type=range]:focus-visible::-webkit-slider-thumb{outline:2px solid var(--orange);outline-offset:2px}
-.rate-row{display:flex;align-items:center;gap:12px}
-.rate-row input{width:130px;font:700 20px var(--head);color:var(--ink);padding:12px 14px;border:1.5px solid var(--line);border-radius:14px;background:#fbf8f3}
-.rate-row input:focus{outline:none;border-color:var(--orange,#f3932f)}
-.rate-row small{color:var(--ink2);font-size:13.5px}
-.calc-priv{margin:auto 0 0;padding-top:16px;border-top:1px dashed var(--line);font-size:12.5px;color:var(--ink3)}
-.calc-out{background:var(--grad);color:#fff;position:relative;overflow:hidden}
-.calc-out small{font-size:13px;color:#c1cbd6}
-.calc-sum{font:700 clamp(38px,4.6vw,58px)/1.05 var(--head);letter-spacing:-.03em;margin:6px 0 6px;color:#fff}
-.calc-h{margin:0 0 16px;color:#c1cbd6;font-size:14px}
-.calc-seats{display:flex;flex-wrap:wrap;gap:4px;min-height:22px}
-.calc-seats .seat{width:20px;background:transparent}
-.calc-fte{margin:10px 0 0;font-size:14px;color:#e6ebf1}
-.calc-back{margin:14px 0 18px;padding-top:14px;border-top:1px solid rgba(255,255,255,.14);font:600 17px var(--head);color:#fff}
-.calc-back .e{color:var(--amber)}
-.calc-btns{display:flex;flex-wrap:wrap;gap:8px}
-.calc-btns .btn{background:var(--orange,#f3932f);color:var(--ink)}
-.calc-btns .btn.light{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.25)}
-@media(max-width:900px){.calc-grid{grid-template-columns:1fr}.calc-in,.calc-out{padding:20px}}
+/* v20: „týden zpátky“ */
+.wk{margin:48px auto 0;max-width:1060px}
+.wk-head{text-align:center;margin-bottom:20px}
+.wk-head h3{font-size:clamp(24px,2.6vw,32px);margin:0 0 6px}
+.wk-head p{margin:0;color:var(--ink2)}
+.wk-card{border:1px solid var(--line);border-radius:28px;background:#fff;padding:22px;box-shadow:0 40px 80px -60px rgba(15,29,51,.4)}
+.wk-controls{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding-bottom:18px;border-bottom:1px dashed var(--line)}
+.wk-q{display:flex;flex-direction:column;gap:10px}
+.wk-q>span{font:600 14px var(--head);color:var(--ink)}
+.wk-chips{display:flex;flex-wrap:wrap;gap:6px}
+.wk-chips button{all:unset;cursor:pointer;padding:8px 14px;border-radius:999px;border:1px solid var(--line);font:600 14px var(--head);color:var(--ink2);background:#fbf8f3;transition:background .25s,color .25s,border-color .25s}
+.wk-chips button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.wk-chips button:focus-visible,.wk-toggle:focus-visible{outline:2px solid var(--orange);outline-offset:2px}
+.wk-body{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:center;padding-top:20px}
+.wk-week{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;position:relative}
+.wk-day{display:flex;flex-direction:column;gap:4px;align-items:stretch}
+.wk-day small{text-align:center;font:600 11px var(--head);color:var(--ink3);margin-bottom:2px}
+.wk-day i{height:22px;border-radius:6px;background:#e9e3d9;transition:background .45s,box-shadow .45s}
+.wk-day i.r{background:#fff;box-shadow:inset 0 0 0 1.5px rgba(201,106,18,.55);background-image:repeating-linear-gradient(135deg,rgba(243,147,47,.18) 0 5px,transparent 5px 10px)}
+.wk-week.handed .wk-day i.r{background:var(--grad);box-shadow:none}
+.wk-leg{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:14px;font-size:12.5px;color:var(--ink2);margin-top:6px}
+.wk-leg i{display:inline-block;width:14px;height:10px;border-radius:3px;background:#e9e3d9;vertical-align:0;margin-right:4px}
+.wk-leg i.r{background-image:repeating-linear-gradient(135deg,rgba(243,147,47,.35) 0 3px,transparent 3px 6px);box-shadow:inset 0 0 0 1.5px rgba(201,106,18,.55);background-color:#fff}
+.wk-week.handed .wk-leg i.r{background:var(--grad);box-shadow:none}
+.wk-toggle{all:unset;cursor:pointer;grid-column:1/-1;justify-self:start;display:inline-flex;background:#f3eee6;border-radius:999px;padding:4px;margin-top:6px}
+.wk-toggle span{padding:6px 14px;border-radius:999px;font:600 13px var(--head);color:var(--ink2);transition:background .25s,color .25s}
+.wk-toggle span.on{background:var(--ink);color:#fff}
+.wk-out small{font-size:13px;color:var(--ink3)}
+.wk-big{font:700 clamp(40px,4.8vw,60px)/1.05 var(--head);letter-spacing:-.03em;margin:4px 0 4px;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.wk-big span{font-size:.42em;letter-spacing:0}
+.wk-out>p{margin:0 0 14px;color:var(--ink2);font-size:14.5px}
+.wk-people{display:flex;gap:12px;align-items:center;padding:14px 16px;border-radius:16px;background:#fbf3ea;border:1px solid rgba(243,147,47,.35);margin-bottom:12px}
+.wk-people b{font:700 28px var(--head);color:var(--ink);white-space:nowrap}
+.wk-people span{font-size:13.5px;color:var(--ink2);line-height:1.35}
+.wk-out .wk-note{font-size:12px;color:var(--ink3);margin:0 0 14px}
+@media(max-width:900px){.wk-card{padding:16px}.wk-controls,.wk-body{grid-template-columns:1fr}.wk-day i{height:18px}}

@@ -1334,22 +1334,30 @@
   ],
   "of_note": "Illustrative model based on our estimates. Real numbers depend on your processes; we work them out with you.",
   "of_dec": ".",
-  "ca_title": "What does routine cost you today?",
-  "ca_lead": "Put in your own numbers.",
-  "ca_people": "How many people do the same routine work?",
-  "ca_people_u": "people",
-  "ca_hours": "Hours a week each of them spends on it?",
-  "ca_hours_u": "h",
-  "ca_rate": "What does an hour of their work cost you?",
-  "ca_rate_u": "CZK an hour, including payroll costs",
-  "ca_res": "Routine costs you every year",
-  "ca_hours_y": "{h} hours of work a year ({w} working weeks)",
-  "ca_fte": "That’s {n} people working full time on nothing but routine.",
-  "ca_back": "This is the work echo takes over.",
-  "ca_copy": "Copy the calculation",
-  "ca_copied": "Copied",
-  "ca_demo": "Go through the numbers in a demo",
-  "ca_priv": "Your numbers stay in your browser. We don’t send them anywhere.",
-  "ca_cur": "CZK",
-  "ca_txt": "Routine work: {p} people × {h} h a week × {r} CZK/h × {w} weeks = {sum} a year ({hy} hours, about {n} full-time people)."
+  "wk_title": "Get your week back.",
+  "wk_lead": "Pick your team size and how much of the week is routine. See what echo hands back.",
+  "wk_team": "How big is your team?",
+  "wk_share": "How much of the week is routine?",
+  "wk_days": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri"
+  ],
+  "wk_leg": [
+    "work that needs a person",
+    "routine",
+    "routine, now done by echo"
+  ],
+  "wk_tog": [
+    "today",
+    "with echo"
+  ],
+  "wk_res": "Your team gets back every year",
+  "wk_h": "hours",
+  "wk_sub": "{r} hours a week per person, handed to echo.",
+  "wk_ppl": "people’s worth of time, free for work that moves the company",
+  "wk_note": "A rough guide from your own two answers. We measure the real figure together.",
+  "wk_cta": "Find your routine with us"
 }
