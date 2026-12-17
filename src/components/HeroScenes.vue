@@ -18,6 +18,7 @@ const scenes = computed(() => c.value.sc.map((s, i) => ({ ...s, i, src: img(s.ke
 const dev = import.meta.env.DEV
 
 const active = ref(0)
+const cur = computed(() => scenes.value[active.value])
 const paused = ref(false)
 const cycle = ref(0) // mění se při každé změně snímku → restart animace průběhu
 const reduced = typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches
@@ -83,12 +84,18 @@ onUnmounted(() => { clearTimeout(timer); document.removeEventListener('visibilit
         <div v-if="s.live" class="live"><i /><i /><i /><i /><i /><span><Wordmark size="12px" light /> {{ s.live }}</span></div>
       </div>
 
-      <div class="sc-copy wrap">
-        <div class="sc-time"><span>{{ s.time }}</span>{{ s.place }}</div>
-        <h1 v-if="s.i === 0" class="sc-title"><Wordmark /> <span class="mute" v-html="head(s.sub)" /></h1>
-        <h2 v-else class="sc-title"><span v-html="fmt(s.title)" /> <span class="mute" v-html="head(s.sub)" /></h2>
-      </div>
     </article>
+
+    <!-- hlavní claim stojí pevně, mění se jen čas, místo a popisek scény -->
+    <div class="sc-hold wrap">
+      <Transition name="capfade" mode="out-in">
+        <div :key="'t' + active" class="sc-time"><span>{{ cur.time }}</span>{{ cur.place }}</div>
+      </Transition>
+      <h1 class="sc-title"><Wordmark /> <span class="mute" v-html="head(c.h_claim)" /></h1>
+      <Transition name="capfade" mode="out-in">
+        <p :key="'c' + active" class="sc-cap" v-html="fmt(cur.cap)" />
+      </Transition>
+    </div>
 
     <!-- stálé ovládání přes všechny snímky -->
     <div class="sc-ui wrap">

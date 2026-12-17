@@ -977,7 +977,8 @@
       "sub": "AI zaměstnanec, kterému svěříte klíče od firmy.",
       "who": "Faktury",
       "msg": "12 faktur je připraveno k zaplacení. 2 nesedí s objednávkou.",
-      "ask": 1
+      "ask": 1,
+      "cap": "Faktury zaplacené dřív, než dopijete kávu."
     },
     {
       "key": "meeting",
@@ -988,7 +989,8 @@
       "who": "Porada",
       "msg": "Zapsáno: 5 rozhodnutí, 8 úkolů. Marek má ukázku do pátku.",
       "ask": 0,
-      "live": "poslouchá"
+      "live": "poslouchá",
+      "cap": "Čtyři lidé mluví. echo poslouchá, zapíše to a rozdá úkoly."
     },
     {
       "key": "field",
@@ -998,7 +1000,8 @@
       "sub": "echo drží provoz v chodu.",
       "who": "Vozový park",
       "msg": "Dodávka má STK objednanou na úterý v 9:00. Řidič ví.",
-      "ask": 0
+      "ask": 0,
+      "cap": "Auta, sklad, dílna. echo drží provoz v chodu."
     },
     {
       "key": "home",
@@ -1008,9 +1011,11 @@
       "sub": "echo pohlídá i to, co vám uteče.",
       "who": "Doma",
       "msg": "V dubnu končí fixace elektřiny. Mám levnější nabídku.",
-      "ask": 1
+      "ask": 1,
+      "cap": "Večer doma. echo pohlídá i to, co vám uteče."
     }
   ],
   "sc_scroll": "Dolů",
-  "sc_render": "render"
+  "sc_render": "render",
+  "h_claim": "AI zaměstnanec, kterému svěříte klíče od firmy."
 }

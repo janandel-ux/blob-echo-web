@@ -977,7 +977,8 @@
       "sub": "The AI employee you can trust with the keys.",
       "who": "Invoices",
       "msg": "12 invoices are ready to pay. 2 don't match the order.",
-      "ask": 1
+      "ask": 1,
+      "cap": "Invoices paid before you've finished your coffee."
     },
     {
       "key": "meeting",
@@ -988,7 +989,8 @@
       "who": "Meeting",
       "msg": "Noted: 5 decisions, 8 tasks. Marek has the demo by Friday.",
       "ask": 0,
-      "live": "listening"
+      "live": "listening",
+      "cap": "Four people talk. echo listens, writes it up and hands out the tasks."
     },
     {
       "key": "field",
@@ -998,7 +1000,8 @@
       "sub": "echo keeps the business moving.",
       "who": "Fleet",
       "msg": "The van's inspection is booked for Tuesday 9:00. The driver knows.",
-      "ask": 0
+      "ask": 0,
+      "cap": "Cars, stock, workshop. echo keeps the business moving."
     },
     {
       "key": "home",
@@ -1008,9 +1011,11 @@
       "sub": "echo catches what slips through.",
       "who": "Home",
       "msg": "Your electricity price ends in April. I found a cheaper offer.",
-      "ask": 1
+      "ask": 1,
+      "cap": "Evening at home. echo catches what slips through."
     }
   ],
   "sc_scroll": "Scroll",
-  "sc_render": "render"
+  "sc_render": "render",
+  "h_claim": "The AI employee you can trust with the keys."
 }

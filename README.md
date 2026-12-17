@@ -23,7 +23,7 @@ Push do `main` automaticky nasadí web na GitHub Pages (`.github/workflows/deplo
 | Formulář „Domluvit ukázku“ | `src/components/DemoModal.vue` – zatím nic neodesílá, viz `TODO` |
 | Obrázky v úvodu | `src/assets/scenes/` (office, meeting, field, home) – prompty v `docs/image-prompts.md` |
 
-Jazyk se vybere podle `?lang=cs|en`, pak podle uložené volby a nakonec podle jazyka prohlížeče.
+Výchozí jazyk je vždy angličtina. Čeština se zapne přepínačem CZ nebo odkazem `?lang=cs`.
 Slovo „echo“ se v textech automaticky píše malým písmem a zvýrazní (`fmt()` v `src/composables/useCopy.js`), nadpisy nemají tečku na konci (`head()`).
 
 ## Před spuštěním naostro
