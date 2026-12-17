@@ -1020,7 +1020,33 @@
       "live": "listening",
       "cap": "Decisions and tasks reach the right people before the meeting ends.",
       "mute": "echo listens and takes the notes.",
-      "feed": []
+      "feed": [
+        [
+          "CRM · task for Marek",
+          "Prepare the demo for Alfa Ltd. Due Friday.",
+          0
+        ],
+        [
+          "Calendar",
+          "Follow-up with Alfa Ltd. booked for Thursday 10:00.",
+          0
+        ],
+        [
+          "CRM · deal",
+          "Alfa Ltd. moved to “proposal”. Value updated.",
+          0
+        ],
+        [
+          "Tasks · Jana",
+          "Send the price list to Novák Ltd. today.",
+          0
+        ],
+        [
+          "Email",
+          "Meeting notes sent to all 4 people.",
+          0
+        ]
+      ]
     },
     {
       "key": "field",

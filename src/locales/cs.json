@@ -1020,7 +1020,33 @@
       "live": "poslouchá",
       "cap": "Rozhodnutí a úkoly jsou u správných lidí dřív, než porada skončí.",
       "mute": "echo poslouchá a píše zápis.",
-      "feed": []
+      "feed": [
+        [
+          "CRM · úkol pro Marka",
+          "Připravit ukázku pro Alfa s.r.o. Termín pátek.",
+          0
+        ],
+        [
+          "Kalendář",
+          "Navazující schůzka s Alfa s.r.o. ve čtvrtek v 10:00.",
+          0
+        ],
+        [
+          "CRM · obchod",
+          "Alfa s.r.o. posunuta do fáze „nabídka“. Hodnota upravena.",
+          0
+        ],
+        [
+          "Úkoly · Jana",
+          "Ještě dnes poslat ceník firmě Novák s.r.o.",
+          0
+        ],
+        [
+          "E-mail",
+          "Zápis z porady odeslán všem 4 účastníkům.",
+          0
+        ]
+      ]
     },
     {
       "key": "field",

@@ -12,7 +12,7 @@ const DURATION = 12000
 // pin = místo pro ukazatel „echo poslouchá“ (nad zařízením echo na stole).
 const POS = {
   office: { x: 71, y: 24 }, // vpravo od telefonu v ruce
-  meeting: { pin: [48.4, 61] }, // jen „echo listening“ nad zařízením; fotka je přiblížená
+  meeting: { x: 40.6, y: 27, pin: [48.4, 61] }, // úkoly mezi hlavami + „echo listening“ nad zařízením (fotka je přiblížená)
   field: { x: 41.5, y: 33 }, // vlevo od telefonu u dodávky
   home: { x: 72, y: 17 }, // nad tabletem
 }

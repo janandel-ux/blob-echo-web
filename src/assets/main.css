@@ -988,3 +988,8 @@ footer .wm{color:var(--ink)}
   .day-v .vline li::before{content:"";position:absolute;left:0;right:0;top:33px;height:2px;background:rgba(15,29,51,.18)}
   .day-v .vline li:first-child::before{left:50%}.day-v .vline li:last-child::before{right:50%}
 }
+@media(max-width:900px){
+  .sc-meeting .sc-pin{top:84px!important}
+  .sc-meeting .sc-stack{top:126px!important}
+  .sc-meeting .sc-stack .ios-notif:nth-child(2){display:none}
+}
