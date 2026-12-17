@@ -7,7 +7,7 @@ import Wordmark from './Wordmark.vue'
 import { c, fmt, head } from '../composables/useCopy.js'
 import { openDemo } from '../composables/useDemo.js'
 
-const DURATION = 14000
+const DURATION = 12000
 // Kde v obrázku (16:9) leží notifikace: levý horní roh v % šířky a výšky obrázku.
 // pin = místo pro ukazatel „echo poslouchá“ (nad zařízením echo na stole).
 const POS = {
@@ -42,7 +42,7 @@ function feedStart() {
   const sc = scenes.value[active.value]
   // porada: věta ze schůzky, za chvíli pod ní akce echa (max. 2 výměny naráz)
   if (sc.talk && sc.talk.length) {
-    const list = sc.talk.slice(0, 4)
+    const list = sc.talk.slice(0, 2)
     const say = () => {
       if (fi >= list.length) { clearInterval(feedTimer); return }
       const it = { id: uid++, m: list[fi++], done: false }
@@ -56,9 +56,8 @@ function feedStart() {
   const feed = sc.feed || []
   if (!feed.length) return
   const push = () => {
-    if (fi >= feed.length) { clearInterval(feedTimer); return }
+    if (fi >= Math.min(feed.length, 3)) { clearInterval(feedTimer); return }
     stack.value.unshift({ id: uid++, m: feed[fi++] })
-    if (stack.value.length > 3) stack.value.pop()
   }
   startT = setTimeout(() => { push(); feedTimer = setInterval(push, 2700) }, 900)
 }
@@ -97,7 +96,6 @@ onUnmounted(() => { clearTimeout(timer); clearInterval(feedTimer); clearTimeout(
 <template>
   <section
     class="carousel" aria-roledescription="carousel" tabindex="0"
-    @mouseenter="setPaused(true)" @mouseleave="setPaused(false)"
     @touchstart.passive="onTouchStart" @touchend="onTouchEnd" @keydown="onKey"
   >
     <article
