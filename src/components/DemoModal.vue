@@ -18,6 +18,7 @@ onUnmounted(() => document.removeEventListener('keydown', onKey))
 // Poptávka se posílá přes FormSubmit (statický web na GitHub Pages nemá vlastní server).
 // Při první poptávce přijde na info@blob.team e-mail s odkazem na aktivaci; od té chvíle chodí poptávky rovnou.
 const TO = 'info@blob.team'
+const FORM_ID = '5735c1b6e92ca5cca6f24764987ac779' // alias adresy z aktivačního e-mailu FormSubmit
 const sending = ref(false)
 const failed = ref(false)
 async function submit() {
@@ -32,7 +33,7 @@ async function submit() {
   }
   sending.value = true; failed.value = false
   try {
-    const r = await fetch(`https://formsubmit.co/ajax/${TO}`, {
+    const r = await fetch(`https://formsubmit.co/ajax/${FORM_ID}`, {
       method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data),
     })
     if (!r.ok) throw new Error(r.status)
